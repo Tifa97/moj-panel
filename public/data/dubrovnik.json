@@ -1,8 +1,71 @@
 {
-  "generatedAt": "2026-11-28T19:05:32.049Z",
+  "generatedAt": "2026-11-29T00:46:20.420Z",
   "live": false,
   "city": "Dubrovnik",
   "items": [
+    {
+      "title": "Jugašice izgubile u finalu Kupa Hrvatske",
+      "link": "https://dulist.hr/jugasice-izgubile-u-finalu-kupa-hrvatske/1059423/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-11-28T21:32:00.000Z",
+      "summary": "Ženski vaterpolski klub Jug izgubio je u finalu Kupa Hrvatske protiv ŽAVK Mladost. Vaterpolistice Mladosti bile su bolje kroz cijeli susret i to potvrdile rezultatom visokim rezultatom…",
+      "image": ""
+    },
+    {
+      "title": "TRI MEČA, TRI POBJEDE Maksimalna pobjeda Pitura u 6. kolu Superlige",
+      "link": "https://dulist.hr/tri-meca-tri-pobjede-maksimalna-pobjeda-pitura-u-6-kolu-superlige/1059511/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-11-28T21:09:56.000Z",
+      "summary": "Stolnotenisači Libertas Marinkolora upisali su uvjerljivu pobjedu u derbiju 6. kola Superlige. U domaćem susretu svladali su STK Starr rezultatom 3:0. Do prvog boda za dubrovačku momčad…",
+      "image": ""
+    },
+    {
+      "title": "SQUARE UVJERLJIV PROTIV TORCIDE Dubrovčani slavili s 3:0 unatoč igraču manje",
+      "link": "https://dulist.hr/square-uvjerljiv-protiv-torcide-dubrovcani-slavili-s-30-unatoc-igracu-manje/1059449/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-11-28T20:39:40.000Z",
+      "summary": "Malonogometni klub Square odnio je pobjedu u Gospinom polju u utakmici protiv splitske Torcide rezultatom 3:0. U sedmom kolu SuperSport HMNL-a golove su zabili Mateo Kljunak, Andre-Luis…",
+      "image": ""
+    },
+    {
+      "title": "(FOTO) Silente koncertom na punom Stradunu zaokružio otvorenje Adventa u Gradu",
+      "link": "https://dulist.hr/foto-silente-koncertom-na-punom-stradunu-zaokruzio-otvorenje-adventa-u-gradu/1059488/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-11-28T20:19:48.000Z",
+      "summary": "Dubrovačka grupa Silente večeras je koncertom na Stradunu zaokružila program svečanog otvorenja ovogodišnjeg Adventa u Gradu. Stradun je bio popunjen, a brojni Dubrovčani okupili su se kako…",
+      "image": "https://cdn.dulist.hr/wp-content/uploads/2026/11/silente-stradun-otvaranje-adventa-1.jpg"
+    },
+    {
+      "title": "(FOTO) Na Stradunu večeras svega – od pjesme s prozora do gutača vatre",
+      "link": "https://dulist.hr/foto-na-stradunu-veceras-svega-od-pjesme-s-prozora-do-gutaca-vatre/1059452/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-11-28T19:41:23.000Z",
+      "summary": "Nakon paljenja prve adventske svijeće, blagdanski program preselio se na Stradun, gdje je Dubrovčane i njihove goste dočekalo svečano otvorenje Adventa u Gradu uz niz zanimljivih nastupa i…",
+      "image": "https://cdn.dulist.hr/wp-content/uploads/2026/11/otvorenje-adventa-gutaci-vatre-pjesma-s-prozora-1.jpg"
+    },
+    {
+      "title": "Grad je pun kao šipak – počinje najljepše doba godine, Silente rasplesao Stradun",
+      "link": "https://www.dubrovniknet.hr/grad-je-pun-kao-sipak-pocinje-najljepse-doba-godine/",
+      "source": "DubrovnikNet",
+      "sourceHome": "https://www.dubrovniknet.hr",
+      "publishedAt": "2026-11-28T19:36:21.000Z",
+      "summary": "Stradun je večeras najljepša pozornica svečanog otvorenja Adventa u Gradu! Paljenje prve adventske svijeće, tradicionalna kolenda, posebna glazbeno-scenska ceremonija i koncert grupe…",
+      "image": "https://www.dubrovniknet.hr/wp-content/uploads/2026/11/advent-1024x768.jpeg"
+    },
+    {
+      "title": "Gradonačelnik je upalio prvu adventsku svijeću ispred Kneževa dvora",
+      "link": "https://www.dubrovniknet.hr/gradonacelnik-je-upalio-prvu-adventsku-svijecu-ispred-knezeva-dvora/",
+      "source": "DubrovnikNet",
+      "sourceHome": "https://www.dubrovniknet.hr",
+      "publishedAt": "2026-11-28T19:11:38.000Z",
+      "summary": "Prvu adventsku svijeću upalio je večeras ispred Kneževa dvora gradonačelnik Mato Franković. Molitvu je predvodio župnik župe sv. Petra Boninovo uz nastup župnog zbora. Ovom lijepom činu je…",
+      "image": "https://www.dubrovniknet.hr/wp-content/uploads/2026/11/2ea7fc15-d0a7-471f-9a56-5e40ca4c4700-768x1024.jpeg"
+    },
     {
       "title": "(FOTO) UPALJENA PRVA ADVENTSKA SVIJEĆA Stradun zasjao u blagdanskom ruhu",
       "link": "https://dulist.hr/foto-upaljena-prva-adventska-svijeca-stradun-zasjao-u-blagdanskom-ruhu/1059427/",
@@ -155,198 +218,9 @@
       "publishedAt": "2026-11-28T13:13:44.000Z",
       "summary": "Voda na izvorištima i u vodoopskrbnim mrežama Šumeta i Zavrelja ponovno je ispravna za piće, izvijestili su danas iz Vodovoda Dubrovnik. Mutnoća vode na tim je područjima unutar dozvoljenih…",
       "image": ""
-    },
-    {
-      "title": "KUPNJA ODGOĐENA ZA 2027. Na ljetnikovcu Bonda-Majstorović hipoteka i pravo stanovanja",
-      "link": "https://dulist.hr/kupnja-odgodena-za-2027-na-ljetnikovcu-bonda-majstorovic-hipoteka-i-pravo-stanovanja/1059136/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-11-28T12:40:30.000Z",
-      "summary": "Grad Dubrovnik ove godine ipak neće kupiti ljetnikovac Bonda-Majstorović na Batali. Iako je rebalansom proračuna usvojenim 31. listopada za njegovu kupnju predviđeno dugoročno kreditno…",
-      "image": ""
-    },
-    {
-      "title": "Voda s izvora Šumet i Zavrelje može se piti, a na Palati zamućenje još traje. Evo rasporeda cisterni",
-      "link": "https://www.dubrovniknet.hr/voda-s-izvora-sumet-i-zavrelje-moze-se-piti-a-na-palati-zamucenje-jos-traje-evo-rasporeda-cisterni/",
-      "source": "DubrovnikNet",
-      "sourceHome": "https://www.dubrovniknet.hr",
-      "publishedAt": "2026-11-28T12:27:37.000Z",
-      "summary": "Vodovod Dubrovnik poslao je obavijest o prestanku zamućenja Šumeta i Zavrelja i nastavku zamućenju izvorišta Palata. Mutnoća vode na izvorištu i u vodoopskrbnim mrežama Šumeta i Zavrelja je…",
-      "image": ""
-    },
-    {
-      "title": "VIDEO/Hana Matić iz udruge malih iznajmljivača: Dubrovački plan upravljanja je najrestriktivniji i opasan",
-      "link": "https://www.dubrovniknet.hr/hana-matic-iz-udruge-malih-iznajmljivaca-dubrovacki-plan-upravljanja-je-najrestriktivniji-i-opasan/",
-      "source": "DubrovnikNet",
-      "sourceHome": "https://www.dubrovniknet.hr",
-      "publishedAt": "2026-11-28T12:12:09.000Z",
-      "summary": "Potpredsjednica Udruge Spasimo male obiteljske iznajmljivače SMOi Hana Matić danas je u Dubrovniku održala konferenciju za medije na kojoj je iznijela ključne primjedbe Udruge na Plan…",
-      "image": "https://www.dubrovniknet.hr/wp-content/uploads/2026/11/4f1d26fc-9ebe-4ea5-9b88-9937d3484f0e-768x1024.jpeg"
-    },
-    {
-      "title": "HANA MATIĆ PROZVALA FRANKOVIĆA (SMOi) Pod krinkom održivosti ne možete dovesti ljude na rub egzistencije!",
-      "link": "https://dulist.hr/hana-matic-prozvala-frankovica-smoi-pod-krinkom-odrzivosti-ne-mozete-dovesti-ljude-na-rub-egzistencije/1059319/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-11-28T11:28:45.000Z",
-      "summary": "Hoće li gradonačelnik Mato Franković donošenjem Plana upravljanja destinacijom do 2030. godine ukinuti čak 70 posto privatnog smještaja u Dubrovniku? Pitanje je to koje je jutros na…",
-      "image": "https://cdn.dulist.hr/wp-content/uploads/2026/11/hana-matic-2.jpg"
-    },
-    {
-      "title": "OGLASILA SE CROATIA AIRLINES Nisu mogli osigurati hranu i vodu jer je završilo radno vrijeme, policiju zvali zbog navodnih prijetnji djelatnicama",
-      "link": "https://dulist.hr/oglasila-se-croatia-airlines-nisu-mogli-osigurati-hranu-i-vodu-jer-je-zavrsilo-radno-vrijeme-policiju-zvali-zbog-navodnih-prijetnji-djelatnicama/1059317/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-11-28T10:59:40.000Z",
-      "summary": "Nakon mučnog iskustva putnika s petkovog večernjeg leta iz Zagreba za Dubrovnik, o kojem je za DuList svjedočio naš sugrađanin Hrvoje Jerković, oglasio se i nacionalni zračni prijevoznik…",
-      "image": ""
-    },
-    {
-      "title": "Franković o izostanku SDP-a i Srđevaca sa skorih izbora: Skrivaju se iza svega triju nezavisnih lista, kao da se srame imena svojih stranaka",
-      "link": "https://www.dubrovniknet.hr/frankovic-o-izostanku-sdp-a-i-srdevaca-sa-skorih-izbora-skrivaju-se-iza-svega-triju-nezavisnih-lista-kao-da-se-srame-imena-svojih-stranaka/",
-      "source": "DubrovnikNet",
-      "sourceHome": "https://www.dubrovniknet.hr",
-      "publishedAt": "2026-11-28T10:42:41.000Z",
-      "summary": "Nije trebalo dugo čekati na odgovor gradonačelnika i predsjednika dubrovačkog HDZ-a Mata Frankovića na izjavu predsjednice SDP-a o razlozima zbog kojih lista SDP-a i Srđ je Grad nema na…",
-      "image": ""
-    },
-    {
-      "title": "ZAUSTAVLJENI RADOVI NA GORICI Grad naredio obustavu gradnje i uklanjanje mehanizacije",
-      "link": "https://dulist.hr/zaustavljeni-radovi-na-gorici-grad-naredio-obustavu-gradnje-i-uklanjanje-mehanizacije/1059311/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-11-28T10:38:04.000Z",
-      "summary": "Nakon zaprimljenih prijava građana o izvođenju radova na Gorici sv. Vlaha, službenici Komunalnog i pomorskog redarstva Grada Dubrovnika izašli su jutros na teren i, kako izvještavaju iz…",
-      "image": "https://cdn.dulist.hr/wp-content/uploads/2026/11/gorica-radovi-1.jpg"
     }
   ],
   "events": [
-    {
-      "title": "Advent u Gradu",
-      "url": "https://experiencedubrovnik.com/dogadanja/8354-advent-u-gradu",
-      "start": "2026-11-28",
-      "end": "2027-01-03",
-      "category": "Ostala događanja",
-      "venue": "Dubrovnik",
-      "free": false,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Ostala događanja, Dubrovnik, 28.11."
-    },
-    {
-      "title": "VRTULJAK PILE",
-      "url": "https://experiencedubrovnik.com/dogadanja/8523-vrtuljak-pile",
-      "start": "2026-11-28",
-      "end": "2027-01-03",
-      "category": "Ostala događanja",
-      "venue": "Pile",
-      "free": false,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Ostala događanja, Pile, 28.11."
-    },
-    {
-      "title": "Subotnje zimsko jutro u Dubrovniku",
-      "url": "https://experiencedubrovnik.com/dogadanja/8718-subotnje-zimsko-jutro-u-dubrovniku",
-      "start": "2026-11-28T09:30:00+01:00",
-      "end": "2026-11-28",
-      "category": "Ostala događanja",
-      "venue": "Dubrovnik, TIC Pile",
-      "free": false,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Ostala događanja, Dubrovnik, TIC Pile, 28.11. u 09:30."
-    },
-    {
-      "title": "„KNJIGA, ŠKARE, GRANČICE“",
-      "url": "https://experiencedubrovnik.com/dogadanja/8443-knjiga-skare-grancice",
-      "start": "2026-11-28T10:00:00+01:00",
-      "end": "2026-11-28T11:00:00+01:00",
-      "category": "Ostala događanja",
-      "venue": "Narodna knjižnica Grad",
-      "free": false,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Ostala događanja, Narodna knjižnica Grad, 28.11. u 10:00."
-    },
-    {
-      "title": "Djed Mraz u Kneževom dvoru",
-      "url": "https://experiencedubrovnik.com/dogadanja/8532-djed-mraz-u-knezevom-dvoru",
-      "start": "2026-11-28T15:00:00+01:00",
-      "end": "2026-11-28",
-      "category": "Ostala događanja",
-      "venue": "Knežev dvor",
-      "free": false,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Ostala događanja, Knežev dvor, 28.11. u 15:00."
-    },
-    {
-      "title": "ODJECI SVJETLA, kreativne radionice i svjetlosna intervencija",
-      "url": "https://experiencedubrovnik.com/dogadanja/8698-odjeci-svjetla-kreativne-radionice-i-svjetlosna-intervencija",
-      "start": "2026-11-28T17:00:00+01:00",
-      "end": "2026-11-28T19:00:00+01:00",
-      "category": "Ostala događanja",
-      "venue": "Umjetnička galerija Dubrovnik",
-      "free": false,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Ostala događanja, Umjetnička galerija Dubrovnik, 28.11. u 17:00."
-    },
-    {
-      "title": "Winter Beats DJ ALEXG & Signature Cocktails",
-      "url": "https://experiencedubrovnik.com/dogadanja/8571-winter-beats-dj-alexg-signature-cocktails",
-      "start": "2026-11-28T18:00:00+01:00",
-      "end": "2026-11-28",
-      "category": "Ostala događanja",
-      "venue": "Heritage Hotel Lucia",
-      "free": true,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Ostala događanja, Heritage Hotel Lucia, 28.11. u 18:00."
-    },
-    {
-      "title": "Silente - Otvaranje Adventa u Gradu",
-      "url": "https://experiencedubrovnik.com/dogadanja/8398-silente-otvaranje-adventa-u-gradu",
-      "start": "2026-11-28T19:00:00+01:00",
-      "end": "2026-11-28",
-      "category": "Koncerti",
-      "venue": "Stradun",
-      "free": false,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Koncerti, Stradun, 28.11. u 19:00."
-    },
-    {
-      "title": "Paljenje prve adventske svijeće",
-      "url": "https://experiencedubrovnik.com/dogadanja/8522-paljenje-prve-adventske-svijece",
-      "start": "2026-11-28T19:00:00+01:00",
-      "end": "2026-11-28",
-      "category": "Ostala događanja",
-      "venue": "ispred Kneževog dvora",
-      "free": false,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Ostala događanja, ispred Kneževog dvora, 28.11. u 19:00."
-    },
     {
       "title": "Advent na Vojnoviću",
       "url": "https://experiencedubrovnik.com/dogadanja/8691-advent-na-vojnovicu",
@@ -360,6 +234,34 @@
       "cancelled": false,
       "ongoing": true,
       "summary": "Koncerti, Studentski dom, 27.11."
+    },
+    {
+      "title": "Advent u Gradu",
+      "url": "https://experiencedubrovnik.com/dogadanja/8354-advent-u-gradu",
+      "start": "2026-11-28",
+      "end": "2027-01-03",
+      "category": "Ostala događanja",
+      "venue": "Dubrovnik",
+      "free": false,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": true,
+      "summary": "Ostala događanja, Dubrovnik, 28.11."
+    },
+    {
+      "title": "VRTULJAK PILE",
+      "url": "https://experiencedubrovnik.com/dogadanja/8523-vrtuljak-pile",
+      "start": "2026-11-28",
+      "end": "2027-01-03",
+      "category": "Ostala događanja",
+      "venue": "Pile",
+      "free": false,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": true,
+      "summary": "Ostala događanja, Pile, 28.11."
     },
     {
       "title": "\"Nikola Tesla – Čovjek koji je rasvijetlio svijet\"",
@@ -400,36 +302,8 @@
       "price": 20,
       "currency": "EUR",
       "cancelled": false,
-      "ongoing": false,
+      "ongoing": true,
       "summary": "Koncerti, Club Lazareti, Dubrovnik, 28.11. u 21:00."
-    },
-    {
-      "title": "Kad bi bili - Tribute to Bijelo dugme",
-      "url": "https://experiencedubrovnik.com/dogadanja/8709-kad-bi-bili-tribute-to-bijelo-dugme",
-      "start": "2026-11-28T21:00:00+01:00",
-      "end": "2026-11-28T04:00:00+01:00",
-      "category": "Koncerti",
-      "venue": "Club Lazareti, Dubrovnik",
-      "free": false,
-      "price": 20,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Koncerti, Club Lazareti, Dubrovnik, 28.11. u 21:00."
-    },
-    {
-      "title": "KAZIN 02 | 28.11.",
-      "url": "https://experiencedubrovnik.com/dogadanja/8716-kazin-02-2811",
-      "start": "2026-11-28T22:30:00+01:00",
-      "end": "2026-11-28T05:30:00+01:00",
-      "category": "Ostala događanja",
-      "venue": "Culture Club Revelin",
-      "free": false,
-      "price": 25,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Ostala događanja, Culture Club Revelin, 28.11. u 22:30."
     },
     {
       "title": "Djed Mraz u Kneževom dvoru",
@@ -780,13 +654,139 @@
       "cancelled": false,
       "ongoing": false,
       "summary": "Gastronomija, Heritage Hotel Lucia, 4.12. u 20:00."
+    },
+    {
+      "title": "Subotnje zimsko jutro u Dubrovniku",
+      "url": "https://experiencedubrovnik.com/dogadanja/8721-subotnje-zimsko-jutro-u-dubrovniku-20261205-2zBa",
+      "start": "2026-12-05T09:30:00+01:00",
+      "end": "2026-12-05",
+      "category": "Ostala događanja",
+      "venue": "Dubrovnik, TIC Pile",
+      "free": false,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Ostala događanja, Dubrovnik, TIC Pile, 5.12. u 09:30."
+    },
+    {
+      "title": "St. Nicholas Kids Magic – Dolazak sv. Nikole za djecu",
+      "url": "https://experiencedubrovnik.com/dogadanja/8577-st-nicholas-kids-magic-dolazak-sv-nikole-za-djecu",
+      "start": "2026-12-05T10:00:00+01:00",
+      "end": "2026-12-05T12:00:00+01:00",
+      "category": "Ostala događanja",
+      "venue": "Heritage Hotel Lucia",
+      "free": true,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Ostala događanja, Heritage Hotel Lucia, 5.12. u 10:00."
+    },
+    {
+      "title": "STAZOM DEVA - KORAK IZNAD",
+      "url": "https://experiencedubrovnik.com/dogadanja/8717-stazom-deva-korak-iznad",
+      "start": "2026-12-05T11:00:00+01:00",
+      "end": "2026-12-05T13:00:00+01:00",
+      "category": "Sport",
+      "venue": "magistrala - srđ (trail uspon)",
+      "free": false,
+      "price": 30,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Sport, magistrala - srđ (trail uspon), 5.12. u 11:00."
+    },
+    {
+      "title": "Cvilidreta",
+      "url": "https://experiencedubrovnik.com/dogadanja/8429-cvilidreta",
+      "start": "2026-12-05T18:00:00+01:00",
+      "end": "2026-12-05",
+      "category": "Kazališna predstava",
+      "venue": "Kazalište Marina Držića",
+      "free": false,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Kazališna predstava, Kazalište Marina Držića, 5.12. u 18:00."
+    },
+    {
+      "title": "Winter Beats DJ ALEXG & Signature Cocktails",
+      "url": "https://experiencedubrovnik.com/dogadanja/8695-winter-beats-dj-alexg-signature-cocktails-20261205-LJxb",
+      "start": "2026-12-05T18:00:00+01:00",
+      "end": "2026-12-05",
+      "category": "Ostala događanja",
+      "venue": "Heritage Hotel Lucia",
+      "free": true,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Ostala događanja, Heritage Hotel Lucia, 5.12. u 18:00."
+    },
+    {
+      "title": "DANTE – The Exclusive Dinner & Show",
+      "url": "https://experiencedubrovnik.com/dogadanja/8710-dante-the-exclusive-dinner-show-20261205-q5IK",
+      "start": "2026-12-05T20:00:00+01:00",
+      "end": "2026-12-05",
+      "category": "Gastronomija",
+      "venue": "Heritage Hotel Lucia",
+      "free": false,
+      "price": 100,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Gastronomija, Heritage Hotel Lucia, 5.12. u 20:00."
+    },
+    {
+      "title": "Tragom Olivera",
+      "url": "https://experiencedubrovnik.com/dogadanja/8399-tragom-olivera",
+      "start": "2026-12-05T21:00:00+01:00",
+      "end": "2026-12-05",
+      "category": "Koncerti",
+      "venue": "Stradun",
+      "free": false,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Koncerti, Stradun, 5.12. u 21:00."
+    },
+    {
+      "title": "Koncert; Balkalar",
+      "url": "https://experiencedubrovnik.com/dogadanja/8536-koncert-balkalar",
+      "start": "2026-12-05T22:00:00+01:00",
+      "end": "2026-12-05T23:30:00+01:00",
+      "category": "Koncerti",
+      "venue": "Art radionica Lazareti",
+      "free": false,
+      "price": 9,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Koncerti, Art radionica Lazareti, 5.12. u 22:00."
+    },
+    {
+      "title": "Top od the Pops by Miro",
+      "url": "https://experiencedubrovnik.com/dogadanja/8771-top-od-the-pops-by-miro",
+      "start": "2026-12-05T23:00:00+01:00",
+      "end": "2026-12-06",
+      "category": "Ostala događanja",
+      "venue": "Club Lazareti Dubrovnik",
+      "free": false,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Ostala događanja, Club Lazareti Dubrovnik, 5.12. u 23:00."
     }
   ],
   "counts": {
     "total": 24,
-    "today": 24,
+    "today": 0,
     "events": 40,
-    "eventsToday": 15
+    "eventsToday": 9
   },
   "sources": [
     {
@@ -806,7 +806,7 @@
       "home": "https://dubrovnikdanas.com/kalendar-dogadanja-dubrovnik/",
       "ok": true,
       "count": 40,
-      "note": "77 u kalendaru, 40 od danas nadalje"
+      "note": "70 u kalendaru, 40 od danas nadalje"
     }
   ]
 }
