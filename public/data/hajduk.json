@@ -1,8 +1,17 @@
 {
-  "generatedAt": "2026-11-29T00:46:20.420Z",
+  "generatedAt": "2026-11-29T08:23:59.118Z",
   "live": false,
   "club": "HNK Hajduk Split",
   "news": [
+    {
+      "title": "Bijeli dočekuju momčad koja je smijenila Dinamovog trenera, evo koga Garcia šalje na teren",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/bijeli-docekuju-momcad-koja-je-smijenila-dinamovog-trenera-evo-koga-garcia-salje-na-teren-1592966",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-11-29T07:29:19.000Z",
+      "summary": "Utakmica za zaborav. Možemo slobodno kazati i – srećom bez publike. Osim onih 8.000 djece koji su zdušno navijali. I bilo im je dobro bez obzira na to što se rezultati…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/11/28/32928883.jpg"
+    },
     {
       "title": "DOZNAJEMO Hajduk zbog baklji igra bez navijača, a zaštitarske tvrtke dobivaju milijun eura godišnje. Evo svih detalja",
       "link": "https://slobodnadalmacija.hr/sport/hajduk/doznajemo-hajduk-zbog-baklji-igra-bez-navijaca-a-zastitarske-sluzbe-dobivaju-milijun-eura-godisnje-evo-svih-detalja-1592925",
@@ -31,6 +40,15 @@
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/11/28/32928896.jpg"
     },
     {
+      "title": "Hajduk u nedjelju igra protiv Rudeša na Poljudu",
+      "link": "https://hajduk.hr/vijest/hajduk-u-nedjelju-igra-protiv-rudesa-na-poljudu/18731",
+      "source": "hajduk.hr",
+      "official": true,
+      "publishedAt": "2026-11-28T14:26:00.000Z",
+      "summary": "Utakmica 15. kola SuperSport HNL",
+      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-11-28-16-29-5652-.jpg"
+    },
+    {
       "title": "Livajin donedavni suigrač o insinuacijama na račun kapetana Bijelih: ‘Ja uopće ne sumnjam u to...‘",
       "link": "https://slobodnadalmacija.hr/sport/hajduk/livajin-donedavni-suigrac-odbacuje-insinuacije-na-racun-napadaca-bijelih-da-je-bio-u-stanju-1592884",
       "source": "Slobodna Dalmacija",
@@ -38,6 +56,15 @@
       "publishedAt": "2026-11-28T13:40:00.000Z",
       "summary": "Hajduk u 4. kolu KL-a poražen od belgijskog Sint-Truidnsea s 0:2. Jedna od tema koja se potencirala u javnosti nakon utakmice je i ona vezana za Marka Livaju. Naime…",
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/11/28/32928476.jpg"
+    },
+    {
+      "title": "Poraz Hajduka II od Neretve, pioniri I kadeti II donose bodove iz Varaždina",
+      "link": "https://hajduk.hr/vijest/poraz-hajduka-ii-od-neretve-pioniri-i-kadeti-ii-donose-bodove-iz-varazdina/18730",
+      "source": "hajduk.hr",
+      "official": true,
+      "publishedAt": "2026-11-28T13:24:00.000Z",
+      "summary": "Dvostruki strijelac za pionire bio je Bjeloš",
+      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-11-28-16-05-9529-.jpeg"
     },
     {
       "title": "Hajduk je nedavno nadigrao Ajax na Poljudu, a trener im otvoreno progovorio o svom problemu: ‘Ne sramim se toga...‘",
@@ -121,6 +148,15 @@
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/11/27/32931673.jpg"
     },
     {
+      "title": "Hajduk II dočekuje Neretvu, pioniri i kadeti II gostuju u Varaždinu",
+      "link": "https://hajduk.hr/vijest/hajduk-ii-docekuje-neretvu-pioniri-i-kadeti-ii-gostuju-u-varazdinu/18729",
+      "source": "hajduk.hr",
+      "official": true,
+      "publishedAt": "2026-11-27T17:25:00.000Z",
+      "summary": "Igra se u subotu",
+      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-11-27-19-35-6981-.JPG"
+    },
+    {
       "title": "Bivši trener Dinama: ‘Imam insajderske informacije. Livaja? Kad igrač ima ozlijeđena leđa, znači da nije ozlijeđen...‘",
       "link": "https://slobodnadalmacija.hr/sport/domaci-nogomet/bivsi-trener-dinama-imam-insajderske-informacije-livaja-kad-igrac-ima-ozlijedena-leda-znaci-da-nije-ozlijeden-1592746",
       "source": "Slobodna Dalmacija",
@@ -130,58 +166,22 @@
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/11/27/32928476.jpg"
     },
     {
-      "title": "Ovo svijet ne pamti: ‘Male glave, velika srca‘; stižu kadrovi Hvarana, Višana, iz Dugog Rata...; čudesno",
-      "link": "https://slobodnadalmacija.hr/split-i-zupanija/split/ovo-svijet-ne-pamti-male-glave-velika-srca-stizu-kadrovi-hvarana-visana-iz-dugog-rata-cudesno-1592673",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-11-27T10:33:46.000Z",
-      "summary": "Ovo je za pamćenje. U cijeloj je Splitsko-dalmatinskoj županiji tema dana - Hajduk. Ma kakva škola, kakvi bakrači... Ovo št se dogodilo sinoć na Poljudu jedinstvena je…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/11/27/32930506.jpg"
+      "title": "Dario Marešić: Nema potrebe za negativom, idemo dalje",
+      "link": "https://hajduk.hr/vijest/dario-maresic-nema-potrebe-za-negativom-idemo-dalje/18728",
+      "source": "hajduk.hr",
+      "official": true,
+      "publishedAt": "2026-11-27T13:04:00.000Z",
+      "summary": "Stoper Bijelih nakon poraza od Sint-Truidensea na Poljudu",
+      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-11-27-15-05-8972-.JPG"
     },
     {
-      "title": "Spektakl na Gripama: danas se igra prvi malonogometni derbi Hajduka i Dinama u povijesti!",
-      "link": "https://slobodnadalmacija.hr/sport/ostalo/spektakl-na-gripama-danas-se-igra-prvi-malonogometni-derbi-hajduka-i-dinama-u-povijesti-1592653",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-11-27T09:26:16.000Z",
-      "summary": "Hajduk i Futsal Dinamo danas će ispisati povijest futsala u Hrvatskoj. Naime, ova dva kluba večeras će se prvi put susresti u službenoj utakmici. Derbi se igra na…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/11/26/31451872.jpg"
-    },
-    {
-      "title": "Hajduk razočarao, evo što su objavili nakon prospavane noći",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/hajduk-razocarao-evo-sto-su-objavili-nakon-prospavane-noci-1592643",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-11-27T08:54:00.000Z",
-      "summary": "Belgijski Sint.Truidense pobijedio je Hajduk u četvrtom kolu Konferencijske lige (2:0). Lako su Belgijci slavili na Poljudu, golovima Baždara i Shinakawe gosti su…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/11/27/32929106.jpg"
-    },
-    {
-      "title": "Hajduk sve ima u svojim rukama, sljedeći europski protivnik velika je enigma. Bijeli moraju pronaći recept",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/hajduk-sve-ima-u-svojim-rukama-sljedeci-europski-protivnik-velika-je-enigma-bijeli-moraju-pronaci-recept-1592634",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-11-27T08:02:00.000Z",
-      "summary": "Set prve faze ligaškog dijela Konferencijske lige Hajduk će završiti protiv dva Danca. Pritom, sasvim je jasno da je Nordsjaelland na Poljudu pobjediviji no što će to…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/11/27/32928650.jpg"
-    },
-    {
-      "title": "Trener gostiju otkrio kako su pobijedili Hajduk: ‘Bilo je trenutaka kad su bili opasni, ali nismo im dozvolili...‘",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/trener-gostiju-otkrio-kako-su-pobijedili-hajduk-bilo-je-trenutaka-kad-su-bili-opasni-ali-nismo-im-dozvolili-1592609",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-11-26T22:54:06.000Z",
-      "summary": "Sint-Truidense nosi s Poljuda tri boda. Slavili su Belgijci protiv Hajduka s 2:0, a trener gostiju Jonas de Roeck prokomentirao je susret u Splitu. - Mislim da je prvih…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/11/26/32928693.jpg"
-    },
-    {
-      "title": "Marešić: ‘Nema potrebe za negativom! Pa nismo mi Real, ako nismo na sto posto, nećemo nikoga pobijediti‘",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/maresic-nema-potrebe-za-negativom-pa-nismo-mi-real-ako-nismo-na-sto-posto-necemo-nikoga-pobijediti-1592608",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-11-26T22:50:00.000Z",
-      "summary": "St. Truidense pobijedio je Hajduk s 2:0 u četvrtom kolu Konferencijske lige. Lako su Belgijci slavili na Poljudu, a djeca na istočnoj tribini nisu imala što vidjeti od…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/11/26/32928699.jpg"
+      "title": "Trener Gonzalo Garcia nakon poraza od Sint-Truidensea",
+      "link": "https://hajduk.hr/vijest/trener-gonzalo-garcia-nakon-poraza-od-sint-truidensea/18727",
+      "source": "hajduk.hr",
+      "official": true,
+      "publishedAt": "2026-11-27T12:58:00.000Z",
+      "summary": "Konferencija za medije nakon četvrte utakmice ligaške faze Konferencijske lige",
+      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-11-27-14-59-4119-.JPG"
     }
   ],
   "nextMatch": {
@@ -1104,14 +1104,14 @@
       "name": "hajduk.hr",
       "home": "https://hajduk.hr",
       "ok": true,
-      "count": 0
+      "count": 35
     },
     {
       "name": "Slobodna Dalmacija",
       "home": "https://www.slobodnadalmacija.hr",
       "ok": true,
-      "count": 1,
-      "note": "1 od 50 članaka spominje Hajduk"
+      "count": 2,
+      "note": "2 od 50 članaka spominje Hajduk"
     },
     {
       "name": "hajduk.hr/raspored",
