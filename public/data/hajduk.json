@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T23:18:00.725Z",
+  "generatedAt": "2026-11-30T04:26:43.906Z",
   "live": false,
   "club": "HNK Hajduk Split",
   "news": [
@@ -58,6 +58,15 @@
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/11/29/32943915.jpg"
     },
     {
+      "title": "Split: Hajduk - Rudeš 4:1",
+      "link": "https://hajduk.hr/vijest/split-hajduk--rudes-4-1/18734",
+      "source": "hajduk.hr",
+      "official": true,
+      "publishedAt": "2026-11-29T17:45:00.000Z",
+      "summary": "Uvjerljiva pobjeda u 15. kolu SuperSpor HNL",
+      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-11-29-21-38-8239-.JPG"
+    },
+    {
       "title": "Bura ‘otpuhala‘ navijače s tribina: pogledajte kakva je atmosfera na Poljudu, došli su samo hrabri...",
       "link": "https://slobodnadalmacija.hr/sport/hajduk/bura-otpuhala-navijace-s-tribina-pogledajte-kakva-je-atmosfera-na-poljudu-dosli-su-samo-hrabri-1593059",
       "source": "Slobodna Dalmacija",
@@ -112,6 +121,15 @@
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/11/28/32928883.jpg"
     },
     {
+      "title": "Hajduk danas od 18 sati igra protiv Rudeša na Poljudu!",
+      "link": "https://hajduk.hr/vijest/hajduk-danas-od-18-sati-igra-protiv-rudesa-na-poljudu-/18733",
+      "source": "hajduk.hr",
+      "official": true,
+      "publishedAt": "2026-11-29T05:51:00.000Z",
+      "summary": "Ajmo Bijeli!",
+      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-11-29-11-54-7953-.JPG"
+    },
+    {
       "title": "DOZNAJEMO Hajduk zbog baklji igra bez navijača, a zaštitarske tvrtke dobivaju milijun eura godišnje. Evo svih detalja",
       "link": "https://slobodnadalmacija.hr/sport/hajduk/doznajemo-hajduk-zbog-baklji-igra-bez-navijaca-a-zastitarske-sluzbe-dobivaju-milijun-eura-godisnje-evo-svih-detalja-1592925",
       "source": "Slobodna Dalmacija",
@@ -148,15 +166,6 @@
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/11/28/32928896.jpg"
     },
     {
-      "title": "Hajduk u nedjelju igra protiv Rudeša na Poljudu",
-      "link": "https://hajduk.hr/vijest/hajduk-u-nedjelju-igra-protiv-rudesa-na-poljudu/18731",
-      "source": "hajduk.hr",
-      "official": true,
-      "publishedAt": "2026-11-28T14:26:00.000Z",
-      "summary": "Utakmica 15. kola SuperSport HNL",
-      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-11-28-16-29-5652-.jpg"
-    },
-    {
       "title": "Livajin donedavni suigrač o insinuacijama na račun kapetana Bijelih: ‘Ja uopće ne sumnjam u to...‘",
       "link": "https://slobodnadalmacija.hr/sport/hajduk/livajin-donedavni-suigrac-odbacuje-insinuacije-na-racun-napadaca-bijelih-da-je-bio-u-stanju-1592884",
       "source": "Slobodna Dalmacija",
@@ -173,15 +182,6 @@
       "publishedAt": "2026-11-28T13:24:00.000Z",
       "summary": "Dvostruki strijelac za pionire bio je Bjeloš",
       "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-11-28-16-05-9529-.jpeg"
-    },
-    {
-      "title": "Hajduk je nedavno nadigrao Ajax na Poljudu, a trener im otvoreno progovorio o svom problemu: ‘Ne sramim se toga...‘",
-      "link": "https://slobodnadalmacija.hr/sport/strani-nogomet/hajduk-je-nedavno-nadigrao-ajax-na-poljudu-a-trener-im-otvoreno-progovorio-o-svom-problemu-ne-sramim-se-toga-1592851",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-11-28T09:51:00.000Z",
-      "summary": "Sigurno je navijačima Hajduka jedna od ljepših večeri, ako zanemarimo onaj ispad navijača, u životu ona pobjeda Bijelih protiv Ajaxa na Poljudu u povratničkoj utakmici…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/11/28/32673686.jpg"
     }
   ],
   "nextMatch": {
@@ -539,6 +539,22 @@
   "results": [
     {
       "home": "Hajduk",
+      "away": "Rudeš",
+      "homeScore": 4,
+      "awayScore": 1,
+      "isHome": true,
+      "opponent": "Rudeš",
+      "outcome": "W",
+      "note": "Split",
+      "friendly": false,
+      "id": "18734",
+      "link": "https://hajduk.hr/vijest/split-hajduk--rudes-4-1/18734",
+      "playedAt": "2026-11-29T17:45:00.000Z",
+      "detail": "Uvjerljiva pobjeda u 15. kolu SuperSpor HNL",
+      "source": "hajduk.hr"
+    },
+    {
+      "home": "Hajduk",
       "away": "Sint-Truidense",
       "homeScore": 0,
       "awayScore": 2,
@@ -652,23 +668,6 @@
       "link": "https://hajduk.hr/vijest/x/18622",
       "playedAt": "2026-10-23T16:37:00.000Z",
       "detail": "Pobjeda Bijelih u Švicarskoj...",
-      "source": "hajduk.hr",
-      "backfilled": true
-    },
-    {
-      "home": "Hajduk",
-      "away": "Varaždin",
-      "homeScore": 1,
-      "awayScore": 0,
-      "isHome": true,
-      "opponent": "Varaždin",
-      "outcome": "W",
-      "note": "Split",
-      "friendly": false,
-      "id": "18608",
-      "link": "https://hajduk.hr/vijest/x/18608",
-      "playedAt": "2026-10-18T16:03:00.000Z",
-      "detail": "Pobjeda protiv Varaždina u 10. kolu SuperSport HNL...",
       "source": "hajduk.hr",
       "backfilled": true
     }
@@ -1090,7 +1089,7 @@
       "name": "hajduk.hr",
       "home": "https://hajduk.hr",
       "ok": true,
-      "count": 0
+      "count": 35
     },
     {
       "name": "Slobodna Dalmacija",

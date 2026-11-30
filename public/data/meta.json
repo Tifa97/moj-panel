@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-29T23:18:00.725Z",
+  "generatedAt": "2026-11-30T04:26:43.906Z",
   "live": false,
-  "version": "202611292318",
+  "version": "202611300426",
   "tabs": [
     {
       "id": "dubrovnik",
@@ -11,7 +11,7 @@
     {
       "id": "hajduk",
       "label": "Hajduk",
-      "count": 48
+      "count": 49
     },
     {
       "id": "vrijeme",
@@ -43,7 +43,7 @@
       "name": "hajduk.hr",
       "home": "https://hajduk.hr",
       "ok": true,
-      "count": 0
+      "count": 35
     },
     {
       "name": "Slobodna Dalmacija",
