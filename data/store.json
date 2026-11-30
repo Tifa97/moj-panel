@@ -1,6 +1,222 @@
 {
   "dubrovnikNews": [
     {
+      "title": "Od utorka radovi na Viktoriji, uređenje nogostupa i obnova kolnika vrijedni više od 411 tisuća eura",
+      "link": "https://dulist.hr/od-utorka-radovi-na-viktoriji-uredenje-nogostupa-i-obnova-kolnika-vrijedni-vise-od-411-tisuca-eura/1059701/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-11-30T15:59:00.000Z",
+      "summary": "U Ulici Petra Krešimira IV. u utorak, 1. prosinca, počinju radovi na uređenju nogostupa i obnovi kolnika na 450 metara dugoj dionici od Turističke i ugostiteljske škole do okretišta na…",
+      "image": ""
+    },
+    {
+      "title": "Pezo: U ovom mandatu izgradit ćemo i više od tisuću komunalnih vezova",
+      "link": "https://dulist.hr/pezo-u-ovom-mandatu-izgradit-cemo-i-vise-od-tisucu-komunalnih-vezova/1059695/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-11-30T15:16:12.000Z",
+      "summary": "U kojoj je fazi projekt izgradnje komunalne lučice u Opuzenu, za čije je idejno rješenje Dubrovačko-neretvanska županija osigurala sredstva, zanimalo je na sjednici Županijske skupštine…",
+      "image": ""
+    },
+    {
+      "title": "FOTO: Gradi se novi sustav oborinske odvodnje Montovjerna – Batala, obnavlja komunalna infrastruktura",
+      "link": "https://www.dubrovniknet.hr/foto-gradi-se-novi-sustav-oborinske-odvodnje-montovjerna-batala-obnavlja-komunalna-infrastruktura/",
+      "source": "DubrovnikNet",
+      "sourceHome": "https://www.dubrovniknet.hr",
+      "publishedAt": "2026-11-30T14:49:32.000Z",
+      "summary": "U tijeku je realizacija značajnog infrastrukturnog projekta izgradnje oko 800 metara novog sustava oborinske odvodnje Montovjerna – Batala, kojim će se unaprijediti prikupljanje i odvodnja…",
+      "image": "https://www.dubrovniknet.hr/wp-content/uploads/2026/11/VS108520-1024x683.jpg"
+    },
+    {
+      "title": "Ovo su nove cijene goriva",
+      "link": "https://www.dubrovniknet.hr/ovo-su-nove-cijene-goriva-5/",
+      "source": "DubrovnikNet",
+      "sourceHome": "https://www.dubrovniknet.hr",
+      "publishedAt": "2026-11-30T14:36:33.000Z",
+      "summary": "Danas je održana sjednica Vlade Republike Hrvatske na kojoj su donesene uredbe kojima Vlada nastavlja regulirati cijene goriva, donosi N1. U odnosu na prethodno sedmodnevno razdoblje…",
+      "image": ""
+    },
+    {
+      "title": "‘TKO JE VANI?’ Dubrovački student Petar Grbić osmislio aplikaciju LAKAT koja okuplja ekipu",
+      "link": "https://dulist.hr/tko-je-vani-dubrovacki-student-petar-grbic-osmislio-aplikaciju-lakat-koja-okuplja-ekipu/1059752/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-11-30T14:35:46.000Z",
+      "summary": "Umjesto beskrajnog dopisivanja u grupnim razgovorima i dobro poznatih pitanja ‘Tko je vani?’ i ‘Gdje ste?’, uz novu aplikaciju dovoljno je pogledati kartu i odmah doznati gdje je ekipa…",
+      "image": "https://cdn.dulist.hr/wp-content/uploads/2026/11/lakat-aplikacija13-copy-554x1200.jpg"
+    },
+    {
+      "title": "ZAISKRILO NA FACEBOOKU Bupić doveo u pitanje Frankovićev uspjeh u Saboru, gradonačelnik otvorio priču o Hladnici",
+      "link": "https://dulist.hr/zaiskrilo-na-facebooku-bupic-doveo-u-pitanje-frankovicev-uspjeh-u-saboru-gradonacelnik-otvorio-pricu-o-hladnici/1059791/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-11-30T14:13:26.000Z",
+      "summary": "Objava dubrovačkog gradonačelnika i saborskog zastupnika Mata Frankovića o prihvaćanju njegova ključnog amandmana na Zakon o ugostiteljskoj djelatnosti izazvala je žestoku polemiku na…",
+      "image": "https://cdn.dulist.hr/wp-content/uploads/2020/02/hladnica-reportaza-1.jpg"
+    },
+    {
+      "title": "Počinju radovi na izgradnji novog nogostupa od Turističke škole do Viktorije",
+      "link": "https://www.dubrovniknet.hr/pocinju-radovi-na-izgradnji-novog-nogostupa-od-turisticke-skole-do-viktorije/",
+      "source": "DubrovnikNet",
+      "sourceHome": "https://www.dubrovniknet.hr",
+      "publishedAt": "2026-11-30T14:05:11.000Z",
+      "summary": "Grad Dubrovnik obavještava građane da u utorak, 1. prosinca 2026. godine, počinju radovi na uređenju nogostupa u Ulici Petra Krešimira IV. Radovi će se izvoditi na dionici dugoj 450 metara…",
+      "image": ""
+    },
+    {
+      "title": "PROŠAO FRANKOVIĆEV AMANDMAN Rok za usklađivanje apartmana s novim zakonskim uvjetima skraćen s deset na pet godina",
+      "link": "https://dulist.hr/prosao-frankovicev-amandman-rok-za-uskladivanje-apartmana-s-novim-zakonskim-uvjetima-skracen-s-deset-na-pet-godina/1059774/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-11-30T13:15:03.000Z",
+      "summary": "Vlada je danas, tijekom izjašnjavanja o amandmanima na Konačni prijedlog Zakona o ugostiteljskoj djelatnosti u Hrvatskom saboru, prihvatila ključni amandman dubrovačkog gradonačelnika i…",
+      "image": ""
+    },
+    {
+      "title": "Do 17 sati bez vode Stupa, Ošlje, Smokovljani i PGM Rauga",
+      "link": "https://www.dubrovniknet.hr/do-17-sati-bez-vode-stupa-oslje-smokovljani-i-pgm-rauga/",
+      "source": "DubrovnikNet",
+      "sourceHome": "https://www.dubrovniknet.hr",
+      "publishedAt": "2026-11-30T13:08:41.000Z",
+      "summary": "Zbog puknuća na vodoopskrbnoj mreži trenutno su bez vode Stupa, Ošlje, Smokovljani i pogoni PGM Ragusa. Dovršetak sanacije očekuje se do 17.00 sati, obavijestili su iz Vodovoda Dubrovnik…",
+      "image": ""
+    },
+    {
+      "title": "Vlada prihvatila jedan od deset Frankovićevih amandmana na Zakon o ugostiteljskoj djelatnosti",
+      "link": "https://www.dubrovniknet.hr/vlada-prihvatila-jedan-frankovicev-amandman-na-zakon-o-ugostiteljskoj-djelatnosti/",
+      "source": "DubrovnikNet",
+      "sourceHome": "https://www.dubrovniknet.hr",
+      "publishedAt": "2026-11-30T13:01:40.000Z",
+      "summary": "Hrvatska Vlada prihvatila je tek dva od 48 amandmana na Zakon o ugostiteljskoj djelatnosti – one Odbora za zakonodavstvo i HDZ-ova zastupnika Mata Frankovića, koji se odnosi na rokove za…",
+      "image": ""
+    },
+    {
+      "title": "VIJEĆNIČKA PITANJA: Kada će se graditi novi domovi za starije, što je s brzom cestom i što Županija poduzima zbog planiranih projekata u Trebinju?",
+      "link": "https://www.dubrovniknet.hr/vijecnicka-pitanja-kada-ce-se-graditi-novi-domovi-za-starije-sto-je-s-brzom-cestom-i-sto-zupanija-poduzima-zbog-planiranih-projekata-u-trebinju/",
+      "source": "DubrovnikNet",
+      "sourceHome": "https://www.dubrovniknet.hr",
+      "publishedAt": "2026-11-30T12:59:40.000Z",
+      "summary": "Na aktualnom satu Županijske skupštine vijećnici su županu Pezu uputili niz pitanja o važnim temama za stanovnike Dubrovačko-neretvanske županije. Zanimalo ih je kada će se graditi novi…",
+      "image": "https://www.dubrovniknet.hr/wp-content/uploads/2026/11/image-2-1024x720.png"
+    },
+    {
+      "title": "Od utorka jeftiniji benzin, dizel i plavi dizel",
+      "link": "https://dulist.hr/od-utorka-jeftiniji-benzin-dizel-i-plavi-dizel/1059747/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-11-30T12:43:02.000Z",
+      "summary": "Od utorka, 1. prosinca, vozači će gorivo plaćati nešto manje nego proteklih sedam dana. Vlada Republike Hrvatske na današnjoj je sjednici donijela nove uredbe kojima nastavlja regulirati…",
+      "image": ""
+    },
+    {
+      "title": "UHVAĆENA NA KARASOVIĆIMA Francuskinja u automobilu skrivala više od dva kilograma kokaina",
+      "link": "https://dulist.hr/uhvacena-na-karasovicima-francuskinja-u-automobilu-skrivala-vise-od-dva-kilograma-kokaina/1059739/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-11-30T12:16:25.000Z",
+      "summary": "Više od dva kilograma kokaina pronađeno je u automobilu francuskih registarskih oznaka na graničnom prijelazu Karasovići, a zbog pokušaja krijumčarenja uhićena je 45-godišnja francuska…",
+      "image": "https://video.dulist.hr/178160e1-74b7-417b-9a15-3103e2aec2c0/play_720p.mp4"
+    },
+    {
+      "title": "Knežević upozorila na moguće posljedice projekata u BiH, Pezo tvrdi da je učinio sve što je mogao",
+      "link": "https://dulist.hr/knezevic-upozorila-na-moguce-posljedice-projekata-u-bih-pezo-tvrdi-da-je-ucinio-sve-sto-je-mogao/1059711/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-11-30T12:11:15.000Z",
+      "summary": "Što je Dubrovačko-neretvanska županija konkretno poduzela kako bi se Dubrovnik zaštitio od potencijalno štetnih posljedica projekata koji se planiraju u susjednoj Bosni i Hercegovini…",
+      "image": ""
+    },
+    {
+      "title": "SUNCE RADI ZA VAS Posjetite Dane otvorenih vrata JB Energije u Gružu!",
+      "link": "https://dulist.hr/sunce-radi-za-vas-posjetite-dane-otvorenih-vrata-jb-energije-u-gruzu/1059706/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-11-30T12:05:35.000Z",
+      "summary": "Muče vas visoki računi za struju? Želite proizvoditi vlastitu električnu energiju, ostvariti dugoročnu uštedu i iskoristiti nadolazeće poticaje? JB Energija nudi rješenja! A kako biste…",
+      "image": "https://cdn.dulist.hr/wp-content/uploads/2026/11/jb-energija-4.jpg"
+    },
+    {
+      "title": "Čestitamo dubrovačkim najdoktorima!",
+      "link": "https://www.dubrovniknet.hr/cestitamo-dubrovackim-najdoktorima/",
+      "source": "DubrovnikNet",
+      "sourceHome": "https://www.dubrovniknet.hr",
+      "publishedAt": "2026-11-30T12:04:49.000Z",
+      "summary": "Portal Najdoktor.com je objavio tradicionalni godišnji popis najboljih liječnica i liječnika te stomatologa u Hrvatskoj, sastavljen na temelju iskustava i ocjena pacijenata. Riječ je o 13…",
+      "image": ""
+    },
+    {
+      "title": "Dok se ne izgradi brza cesta, radit će se na rješavanju crnih točaka na magistrali kroz Župu",
+      "link": "https://dulist.hr/dok-se-ne-izgradi-brza-cesta-radit-ce-se-na-rjesavanju-crnih-tocaka-na-magistrali-kroz-zupu/1059704/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-11-30T11:39:57.000Z",
+      "summary": "Nakon što je u listopadu predstavljena nova trasa brze ceste od Osojnika do Zračne luke Ruđer Bošković, vijećnika Nikšu Sentića (HDZ) zanimalo je na sjednici Županijske skupštine koji su…",
+      "image": ""
+    },
+    {
+      "title": "FRANKOVIĆ SE OPROSTIO OD ŽIKE Iza ratničke hrabrosti stajao je čovjek velikog srca, koji je platio visoku cijenu slobode",
+      "link": "https://dulist.hr/frankovic-se-oprostio-od-zike-iza-ratnicke-hrabrosti-stajao-je-covjek-velikog-srca-koji-je-platio-visoku-cijenu-slobode/1059698/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-11-30T11:23:29.000Z",
+      "summary": "Od Željka Gustina – Žike, dubrovačkog branitelja i jednog od heroja obrane Srđa, oprostio se i dubrovački gradonačelnik Mato Franković, uputivši izraze sućuti njegovoj obitelji…",
+      "image": ""
+    },
+    {
+      "title": "FOTO/VIDEO Na Karasovićima pokušala u vozilu prošvercati dva kilograma kokaina",
+      "link": "https://www.dubrovniknet.hr/foto-video-na-karasovicima-pokusala-u-vozilu-prosvercati-dva-kilograma-kokaina/",
+      "source": "DubrovnikNet",
+      "sourceHome": "https://www.dubrovniknet.hr",
+      "publishedAt": "2026-11-30T11:17:32.000Z",
+      "summary": "Francuska državljanka je pokušala prijeći državnu granicu s Crnom Gorom, no policijski službenici i carinici otkrili su posebno preinačen prostor u kojem su bila skrivena dva paketa droge…",
+      "image": "https://dubrovacko-neretvanska-policija.gov.hr/UserDocsImages/PU_DN/2026/Karasovi%C4%87i%20-%20kokain/VID-20261128-WA0001.mp4"
+    },
+    {
+      "title": "Drogiran i bez položenog vozačkog ispita sjeo za volan, policija tražila 60 dana zatvora, sud ga pustio na slobodu",
+      "link": "https://dulist.hr/drogiran-i-bez-polozenog-vozackog-ispita-sjeo-za-volan-policija-trazila-60-dana-zatvora-sud-ga-pustio-na-slobodu/1059696/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-11-30T11:17:18.000Z",
+      "summary": "Novčanom kaznom od 2.640 eura kažnjen je 45-godišnjak kojeg je metkovska policija zatekla za volanom automobila bez položenog vozačkog ispita, a preliminarni test na droge pokazao je da je…",
+      "image": ""
+    },
+    {
+      "title": "PRATITE UŽIVO NA DULISTU Na dnevnom redu proračun za 2027., turistička pristojba i niz koncesija",
+      "link": "https://dulist.hr/pratite-uzivo-na-dulistu-na-dnevnom-redu-proracun-za-2027-turisticka-pristojba-i-niz-koncesija/1059599/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-11-30T10:45:00.000Z",
+      "summary": "Deveta sjednica Županijske skupštine Dubrovačko-neretvanske županije održat će se danas, 30. studenoga, s početkom u 12 sati u Velikoj vijećnici u Dubrovniku, a građani će je moći pratiti i…",
+      "image": ""
+    },
+    {
+      "title": "VIDEO-UŽIVO: 9. sjednica Skupštine Dubrovačko-neretvanske županije",
+      "link": "https://dubrovniktv.net/?id=4547#gVideo",
+      "source": "DubrovnikNet",
+      "sourceHome": "https://www.dubrovniknet.hr",
+      "publishedAt": "2026-11-30T10:43:06.000Z",
+      "summary": "Objava VIDEO-UŽIVO: 9. sjednica Skupštine Dubrovačko-neretvanske županije pojavila se prvi puta na DubrovnikNet .",
+      "image": ""
+    },
+    {
+      "title": "ALEN KRKIĆ, DIREKTOR RIBA MLJETA Turizam završava sa sezonom, proizvodnja ostaje cijele godine",
+      "link": "https://dulist.hr/alen-krkic-direktor-riba-mljeta-turizam-zavrsava-sa-sezonom-proizvodnja-ostaje-cijele-godine/1059632/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-11-30T10:35:10.000Z",
+      "summary": "Dok se na Mljetu završetkom turističke sezone zatvara većina poslovnih objekata, u uzgajalištima Riba Mljeta posao ne prestaje. O važnosti proizvodnje hrane, izazovima domaćih uzgajivača i…",
+      "image": "https://cdn.dulist.hr/wp-content/uploads/2026/11/riba-mljet-promo.jpg"
+    },
+    {
+      "title": "RODEA U MINČETI Španjolski šarm kojem je teško odoljeti",
+      "link": "https://dulist.hr/rodea-u-minceti-spanjolski-sarm-kojem-je-tesko-odoljeti/1059620/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-11-30T09:35:19.000Z",
+      "summary": "Mediteranski karakter, autentičan dizajn i kvaliteta izrade obilježja su španjolskog brenda Pikolinos, koji već desetljećima uspješno spaja estetiku i udobnost. Kvalitetna koža, pažljivo…",
+      "image": "https://cdn.dulist.hr/wp-content/uploads/2026/11/noem-cipele.jpg"
+    },
+    {
       "title": "ZAGREBAČKA PROMOCIJA MONOGRAFIJE O ‘GROFOVIMA’ Trajni spomen na branitelje hrvatskog juga",
       "link": "https://dulist.hr/zagrebacka-promocija-monografije-o-grofovima-trajni-spomen-na-branitelje-hrvatskog-juga/1059574/",
       "source": "DuList",
@@ -503,225 +719,36 @@
       "publishedAt": "2026-11-28T13:25:18.000Z",
       "summary": "Sve što se godinama uči o higijeni hrane, temperaturama skladištenja i pravilnicima o tome gdje se smije paliti vatra ne vrijedi ništa pred čovjekom koji ima ražanj, žeravicu i nešto što…",
       "image": ""
-    },
-    {
-      "title": "35 GODINA OD TURNIRA PRKOSA Dubrovački šahisti ponovno igraju za vodu, kruh i mlijeko",
-      "link": "https://dulist.hr/35-godina-od-turnira-prkosa-dubrovacki-sahisti-ponovno-igraju-za-vodu-kruh-i-mlijeko/1059346/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-11-28T13:24:56.000Z",
-      "summary": "U Studentskom centru Dubrovnik otvoren je 35. memorijalni šahovski turnir ‘Voda, kruh i mlijeko’, kojim dubrovački šahisti čuvaju uspomenu na ratnu 1991. godinu i turnir održan u opkoljenom…",
-      "image": "https://cdn.dulist.hr/wp-content/uploads/2026/11/sah-kruh-voda-mlijeko-1.jpg"
-    },
-    {
-      "title": "VODA U ZATONU, VRBICI I ŠTIKOVICI I DALJE ZAMUĆENA Donosimo raspored dolaska cisterne",
-      "link": "https://dulist.hr/voda-u-zatonu-vrbici-i-stikovici-i-dalje-zamucena-donosimo-raspored-dolaska-cisterne/1059344/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-11-28T13:13:44.000Z",
-      "summary": "Voda na izvorištima i u vodoopskrbnim mrežama Šumeta i Zavrelja ponovno je ispravna za piće, izvijestili su danas iz Vodovoda Dubrovnik. Mutnoća vode na tim je područjima unutar dozvoljenih…",
-      "image": ""
-    },
-    {
-      "title": "KUPNJA ODGOĐENA ZA 2027. Na ljetnikovcu Bonda-Majstorović hipoteka i pravo stanovanja",
-      "link": "https://dulist.hr/kupnja-odgodena-za-2027-na-ljetnikovcu-bonda-majstorovic-hipoteka-i-pravo-stanovanja/1059136/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-11-28T12:40:30.000Z",
-      "summary": "Grad Dubrovnik ove godine ipak neće kupiti ljetnikovac Bonda-Majstorović na Batali. Iako je rebalansom proračuna usvojenim 31. listopada za njegovu kupnju predviđeno dugoročno kreditno…",
-      "image": ""
-    },
-    {
-      "title": "Voda s izvora Šumet i Zavrelje može se piti, a na Palati zamućenje još traje. Evo rasporeda cisterni",
-      "link": "https://www.dubrovniknet.hr/voda-s-izvora-sumet-i-zavrelje-moze-se-piti-a-na-palati-zamucenje-jos-traje-evo-rasporeda-cisterni/",
-      "source": "DubrovnikNet",
-      "sourceHome": "https://www.dubrovniknet.hr",
-      "publishedAt": "2026-11-28T12:27:37.000Z",
-      "summary": "Vodovod Dubrovnik poslao je obavijest o prestanku zamućenja Šumeta i Zavrelja i nastavku zamućenju izvorišta Palata. Mutnoća vode na izvorištu i u vodoopskrbnim mrežama Šumeta i Zavrelja je…",
-      "image": ""
-    },
-    {
-      "title": "VIDEO/Hana Matić iz udruge malih iznajmljivača: Dubrovački plan upravljanja je najrestriktivniji i opasan",
-      "link": "https://www.dubrovniknet.hr/hana-matic-iz-udruge-malih-iznajmljivaca-dubrovacki-plan-upravljanja-je-najrestriktivniji-i-opasan/",
-      "source": "DubrovnikNet",
-      "sourceHome": "https://www.dubrovniknet.hr",
-      "publishedAt": "2026-11-28T12:12:09.000Z",
-      "summary": "Potpredsjednica Udruge Spasimo male obiteljske iznajmljivače SMOi Hana Matić danas je u Dubrovniku održala konferenciju za medije na kojoj je iznijela ključne primjedbe Udruge na Plan…",
-      "image": "https://www.dubrovniknet.hr/wp-content/uploads/2026/11/4f1d26fc-9ebe-4ea5-9b88-9937d3484f0e-768x1024.jpeg"
-    },
-    {
-      "title": "HANA MATIĆ PROZVALA FRANKOVIĆA (SMOi) Pod krinkom održivosti ne možete dovesti ljude na rub egzistencije!",
-      "link": "https://dulist.hr/hana-matic-prozvala-frankovica-smoi-pod-krinkom-odrzivosti-ne-mozete-dovesti-ljude-na-rub-egzistencije/1059319/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-11-28T11:28:45.000Z",
-      "summary": "Hoće li gradonačelnik Mato Franković donošenjem Plana upravljanja destinacijom do 2030. godine ukinuti čak 70 posto privatnog smještaja u Dubrovniku? Pitanje je to koje je jutros na…",
-      "image": "https://cdn.dulist.hr/wp-content/uploads/2026/11/hana-matic-2.jpg"
-    },
-    {
-      "title": "OGLASILA SE CROATIA AIRLINES Nisu mogli osigurati hranu i vodu jer je završilo radno vrijeme, policiju zvali zbog navodnih prijetnji djelatnicama",
-      "link": "https://dulist.hr/oglasila-se-croatia-airlines-nisu-mogli-osigurati-hranu-i-vodu-jer-je-zavrsilo-radno-vrijeme-policiju-zvali-zbog-navodnih-prijetnji-djelatnicama/1059317/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-11-28T10:59:40.000Z",
-      "summary": "Nakon mučnog iskustva putnika s petkovog večernjeg leta iz Zagreba za Dubrovnik, o kojem je za DuList svjedočio naš sugrađanin Hrvoje Jerković, oglasio se i nacionalni zračni prijevoznik…",
-      "image": ""
-    },
-    {
-      "title": "Franković o izostanku SDP-a i Srđevaca sa skorih izbora: Skrivaju se iza svega triju nezavisnih lista, kao da se srame imena svojih stranaka",
-      "link": "https://www.dubrovniknet.hr/frankovic-o-izostanku-sdp-a-i-srdevaca-sa-skorih-izbora-skrivaju-se-iza-svega-triju-nezavisnih-lista-kao-da-se-srame-imena-svojih-stranaka/",
-      "source": "DubrovnikNet",
-      "sourceHome": "https://www.dubrovniknet.hr",
-      "publishedAt": "2026-11-28T10:42:41.000Z",
-      "summary": "Nije trebalo dugo čekati na odgovor gradonačelnika i predsjednika dubrovačkog HDZ-a Mata Frankovića na izjavu predsjednice SDP-a o razlozima zbog kojih lista SDP-a i Srđ je Grad nema na…",
-      "image": ""
-    },
-    {
-      "title": "ZAUSTAVLJENI RADOVI NA GORICI Grad naredio obustavu gradnje i uklanjanje mehanizacije",
-      "link": "https://dulist.hr/zaustavljeni-radovi-na-gorici-grad-naredio-obustavu-gradnje-i-uklanjanje-mehanizacije/1059311/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-11-28T10:38:04.000Z",
-      "summary": "Nakon zaprimljenih prijava građana o izvođenju radova na Gorici sv. Vlaha, službenici Komunalnog i pomorskog redarstva Grada Dubrovnika izašli su jutros na teren i, kako izvještavaju iz…",
-      "image": "https://cdn.dulist.hr/wp-content/uploads/2026/11/gorica-radovi-1.jpg"
-    },
-    {
-      "title": "Građani prijavili sinoćnje radove na Gorici sv. Vlaha, Grad zaustavio radove i naredio vlasnici Radmili Petričević i obrtu Car da uklone građevinsku mehanizaciju",
-      "link": "https://www.dubrovniknet.hr/gradani-prijavili-sinocnje-radove-na-gorici-sv-vlaha-grad-zaustavio-radove-i-naredio-vlasnici-radmili-petricevic-i-obrtu-car-da-uklone-gradevinsku-mehanizaciju/",
-      "source": "DubrovnikNet",
-      "sourceHome": "https://www.dubrovniknet.hr",
-      "publishedAt": "2026-11-28T09:54:08.000Z",
-      "summary": "Nakon prijave građana o sinoćnjim radova na Gorici sv. Vlaha, Grad Dubrovnik je zaustavio radove, te izvijestio javnost o svojim postupcima. –Nastavno na zaprimljene prijave građana vezane…",
-      "image": ""
-    },
-    {
-      "title": "Slatka novost u Župi dubrovačkoj: Otvorena slastičarnica Melo, novo mjesto za ljubitelje slastica!",
-      "link": "https://dulist.hr/slatka-novost-u-zupi-dubrovackoj-otvorena-slasticarnica-melo-novo-mjesto-za-ljubitelje-slastica/1059267/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-11-28T09:04:00.000Z",
-      "summary": "Župa dubrovačka dobila je novo slatko odredište! U petak navečer u Srebrenom je otvorena Melo, nova kavana i slastičarnica smještena u prizemlju Sub Star Community Squarea, preko puta…",
-      "image": "https://cdn.dulist.hr/wp-content/uploads/2026/11/melo-14-800x1200.jpeg"
-    },
-    {
-      "title": "Nema nijedne SDP-ove liste za gradske kotareve i mjesne odbore. Predsjednica tvrdi: ljudi se boje!",
-      "link": "https://www.dubrovniknet.hr/nema-nijedne-sdp-ove-liste-za-gradske-kotareve-i-mjesne-odbore-predsjednica-tvrdi-ljudi-se-boje/",
-      "source": "DubrovnikNet",
-      "sourceHome": "https://www.dubrovniknet.hr",
-      "publishedAt": "2026-11-28T09:03:56.000Z",
-      "summary": "Ove godine članovi SDP-a na izbore za gradske kotare i mjesne odbore idu zajedno sa svojim susjedima, na građanskim listama, bez stranačkog predznaka. Tu odluku donijeli smo nakon dugog…",
-      "image": ""
-    },
-    {
-      "title": "ODJECI SVJETLA Katarina Ivanišin vodi radionice za sve uzraste",
-      "link": "https://dulist.hr/odjeci-svjetla-katarina-ivanisin-vodi-radionice-za-sve-uzraste/1059263/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-11-28T08:54:34.000Z",
-      "summary": "Umjetnička galerija Dubrovnik u sklopu Adventa u Gradu 2026. organizira program ‘Odjeci svjetla’ koji objedinjuje kreativne radionice za sve uzraste, zajedničku svjetlosnu instalaciju…",
-      "image": ""
-    },
-    {
-      "title": "AGONIJA NA LETU ZA DUBROVNIK Doletjeli do Šipana, vratili ih u Zagreb i ostavili bez hrane, vode i smještaja",
-      "link": "https://dulist.hr/agonija-na-letu-za-dubrovnik-doletjeli-do-sipana-vratili-ih-u-zagreb-i-ostavili-bez-hrane-vode-i-smjestaja/1059266/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-11-28T08:44:49.000Z",
-      "summary": "Dok Dubrovčani posljednjih dana ponovno raspravljaju o paprenim cijenama zrakoplovnih karata Croatia Airlinesa, tijekom noći redakciji DuLista iz zagrebačke se zračne luke javio ogorčeni…",
-      "image": "https://i.ytimg.com/vi/ORbxsiPCxkQ/maxresdefault.jpg"
-    },
-    {
-      "title": "Od dubrovačkog gina do kulture uživanja: Habitat je puno više od destilerije",
-      "link": "https://dulist.hr/od-dubrovackog-gina-do-kulture-uzivanja-habitat-je-puno-vise-od-destilerije/1059163/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-11-28T08:14:26.000Z",
-      "summary": "Od proizvodnje dubrovačkog gina do suvremene destilerije, kreativnih radionica i prostora koji okuplja ljubitelje vrhunske kave, čajeva i dobrog društva, Habitat je u nekoliko godina razvio…",
-      "image": "https://cdn.dulist.hr/wp-content/uploads/2026/11/habitat-x-hotel-palace-4.jpg"
-    },
-    {
-      "title": "VIDEO/ Ovaj događaj otvara niz ozbiljnih pitanja: Je li nova flota Croatia Airlinesa operativno adekvatna za specifične meteorološke uvjete Dubrovnika?",
-      "link": "https://www.dubrovniknet.hr/ovaj-dogadaj-otvara-niz-ozbiljnih-pitanja-je-li-nova-flota-croatia-airlinesa-operativno-adekvatna-za-specificne-meteoroloske-uvjete-dubrovnika/",
-      "source": "DubrovnikNet",
-      "sourceHome": "https://www.dubrovniknet.hr",
-      "publishedAt": "2026-11-28T07:33:38.000Z",
-      "summary": "Hrvoje Jerković, jedan od putnika sa sinoćnjeg leta zrakoplova Croatia Airlinesa koji se sinoć nije uspio spustiti u Čilipe te se vratio za Zagreb, otvara niz posve opravdanih i suvislih…",
-      "image": "https://www.dubrovniknet.hr/wp-content/uploads/2026/11/zld.mp4"
-    },
-    {
-      "title": "“OLUJNI OBLAK” VRATIO IH SINOĆ U ZAGREB: Croatia Airlines, vi ste sramota!",
-      "link": "https://www.dubrovniknet.hr/olujni-oblak-vratio-ih-sinoc-u-zagreb-croatia-airlines-vi-ste-sramota/",
-      "source": "DubrovnikNet",
-      "sourceHome": "https://www.dubrovniknet.hr",
-      "publishedAt": "2026-11-28T07:19:22.000Z",
-      "summary": "Putnici koji su se sinoć našli na posljednjem letu Criatia Airlines iz Zagreba za Dubrovnik nisu štedjeli riječi bijesa i ljutnje zbog tretmana kompanije koja ih je zbog “olujnog oblaka”…",
-      "image": ""
-    },
-    {
-      "title": "VAPE POŠAST MEĐU DJECOM Puše od 7. osnovne, i ranije. Roditelji testirajte ih!",
-      "link": "https://dulist.hr/vape-posast-medu-djecom-puse-od-7-osnovne-i-ranije-roditelji-testirajte-ih/1059180/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-11-28T07:00:01.000Z",
-      "summary": "Na svakom koraku po Gradu već se mogu vidjeti osnovnoškolci s takozvanim vapeovima. Otkako su se na tržištu pojavili ti naizgled bezazleni uređaji koji privlačno izgledaju, ne smrde poput…",
-      "image": "https://cdn.dulist.hr/wp-content/uploads/2026/11/pusilice1.jpg"
-    },
-    {
-      "title": "S riječi na djela po hitnoj proceduri: Od nove godine stižu veće potpore za bebe i branitelje, ali i doživotni zatvor",
-      "link": "https://dulist.hr/s-rijeci-na-djela-po-hitnoj-proceduri-od-nove-godine-stizu-vece-potpore-za-bebe-i-branitelje-ali-i-dozivotni-zatvor/1058840/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-11-28T05:43:54.000Z",
-      "summary": "O mnogim se od ovih promjena u javnosti već mjesecima govorilo i raspravljalo, no sada vladajući očito kreću s riječi na djela – i to po hitnom postupku kako bi nova pravila stupila na…",
-      "image": ""
-    },
-    {
-      "title": "Magazin rasplesao i raspjevao publiku ispred Studentskog doma",
-      "link": "https://www.dubrovniknet.hr/magazin-rasplesao-i-raspjevao-publiku-ispred-studentskog-doma/",
-      "source": "DubrovnikNet",
-      "sourceHome": "https://www.dubrovniknet.hr",
-      "publishedAt": "2026-11-27T21:52:41.000Z",
-      "summary": "Popularne skladbe Magazina rasplesale su i raspjevale brojnu publiku koja i ove godine hrli ispred Studentskog doma gdje su dobre zabave već postale navika svim generacijama Dubrovčana…",
-      "image": "https://www.dubrovniknet.hr/wp-content/uploads/2026/11/20261127_211749-1-577x1024.jpg"
-    },
-    {
-      "title": "IZLOŽBA UZ ROĐENDAN Petnaest godina Kolarina kroz plakate i programske knjižice",
-      "link": "https://dulist.hr/izlozba-uz-rodendan-petnaest-godina-kolarina-kroz-plakate-i-programske-knjizice/1059146/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-11-27T21:30:41.000Z",
-      "summary": "Kazališna družina Kolarin svojih će prvih petnaest godina obilježiti izložbom plakata i programskih knjižica. Izložba pod nazivom ‘Prvih petnaest godina Kolarina’ bit će otvorena u…",
-      "image": ""
-    },
-    {
-      "title": "FOTO /Dubrovnik je dobio bajkovito mjesto za druženje: Otvoren je Lucia Advent Garden",
-      "link": "https://www.dubrovniknet.hr/dubrovnik-je-dobio-bajkovito-mjesto-za-druzenje-otvoren-je-lucia-advent-garden/",
-      "source": "DubrovnikNet",
-      "sourceHome": "https://www.dubrovniknet.hr",
-      "publishedAt": "2026-11-27T21:26:20.000Z",
-      "summary": "Uz koncert Dina Petrića svečano je večeras otvoren Lucia Advent Garden na taraci Heritage Hotela Lucia u neposrednoj blizini Grada, a posjetiteljima i prolaznicima svakako su pažnju…",
-      "image": "https://www.dubrovniknet.hr/wp-content/uploads/2026/11/IMG_20261127_204558-1024x768.jpg"
-    },
-    {
-      "title": "Nakon 25 godina ukida se smanjenje mirovina za vojsku, policiju, vatrogasce i dio umjetnika",
-      "link": "https://dulist.hr/nakon-25-godina-ukida-se-smanjenje-mirovina-za-vojsku-policiju-vatrogasce-i-dio-umjetnika/1059121/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-11-27T20:41:14.000Z",
-      "summary": "Od 1. siječnja 2027. godine u Hrvatskoj se nakon punih 25 godina ukida trajno progresivno smanjenje mirovina uvedeno još 1. siječnja 2002. godine. Riječ je o zakonskim izmjenama koje je…",
-      "image": ""
-    },
-    {
-      "title": "Usvojen europski zakon o kritičnim lijekovima, jako važan za Hrvatsku",
-      "link": "https://dulist.hr/usvojen-europski-zakon-o-kriticnim-lijekovima-jako-vazan-za-hrvatsku/1058988/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-11-27T19:47:25.000Z",
-      "summary": "Europski parlament na plenarnoj je sjednici u Strasbourgu velikom većinom glasova (592 za, 35 protiv i 30 suzdržanih) usvojio Akt o kritičnim lijekovima, dio sveobuhvatne reforme europskog…",
-      "image": ""
     }
   ],
   "hajdukNews": [
+    {
+      "title": "Hajduku na ljeto priredio težak poraz u Europi, sada dobio otkaz",
+      "link": "https://slobodnadalmacija.hr/sport/strani-nogomet/hajduku-na-ljeto-priredio-tezak-poraz-u-europi-sada-dobio-otkaz-1593216",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-11-30T15:29:13.000Z",
+      "summary": "Ciparski Pafos u ponedjeljak je službeno raskinuo suradnju s portugalskim trenerom Ricardom Sa Pintom (54) i njegovim stručnim stožerom. Portugalac, koji je ovog ljeta…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/11/30/32190525.jpg"
+    },
+    {
+      "title": "Budući Hajdukov kamp izgleda bajkovito; pogledali smo ga iz drugačije perspektive, susjedi su im preslatki",
+      "link": "https://slobodnadalmacija.hr/split-i-zupanija/split/buduci-hajdukov-kamp-izgleda-bajkovito-pogledali-smo-ga-iz-drugacije-perspektive-susjedi-su-im-preslatki-1593180",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-11-30T12:31:00.000Z",
+      "summary": "Veliki korak ka realizaciji jednog od najvažnijih pitanja Hajdukove infrastrukture napravljen je na sjednici Vlade u rujnu. Donijela se dugo čekana odluka o osnivanju…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/11/30/32947119.jpg"
+    },
+    {
+      "title": "Šego: Četvrtak nam je dao do znanja da moramo puno bolje, danas smo pokazali što možemo",
+      "link": "https://hajduk.hr/vijest/sego-cetvrtak-nam-je-dao-do-znanja-da-moramo-puno-bolje-danas-smo-pokazali-sto-mozemo/18735",
+      "source": "hajduk.hr",
+      "official": true,
+      "publishedAt": "2026-11-29T21:02:00.000Z",
+      "summary": "Dvostruki strijelac u uvjerljivoj pobjedi protiv Rudeša",
+      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-11-29-23-03-5887-.JPG"
+    },
     {
       "title": "Michele Šego: Odlučio sam ga ja uzeti i zabiti, Marešić mi je dao loptu i podršku",
       "link": "https://slobodnadalmacija.hr/sport/hajduk/michele-sego-odlucio-sam-ga-ja-uzeti-i-zabiti-maresic-mi-je-dao-loptu-i-podrsku-1593086",
@@ -775,6 +802,15 @@
       "publishedAt": "2026-11-29T18:51:00.000Z",
       "summary": "Hajduk se u 15. kolu domaćeg prvenstva lako obračunao s Rudešom na Poljudu (4:1). Bila je to jednosmjerna ulica za Bijele koji su od početka zagospodarili terenom…",
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/11/29/32943915.jpg"
+    },
+    {
+      "title": "Trener Gonzalo Garcia nakon pobjede protiv Rudeša na Poljudu",
+      "link": "https://hajduk.hr/vijest/trener-gonzalo-garcia-nakon-pobjede-protiv-rudesa-na-poljudu/18736",
+      "source": "hajduk.hr",
+      "official": true,
+      "publishedAt": "2026-11-29T18:33:00.000Z",
+      "summary": "Konferencija za medije nakon utakmice 15. kola SuperSport HNL",
+      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-11-30-12-03-8192-.JPG"
     },
     {
       "title": "Split: Hajduk - Rudeš 4:1",
@@ -1405,42 +1441,6 @@
       "publishedAt": "2026-11-23T15:11:17.000Z",
       "summary": "Nisam sigurna za ostatak Hrvatske, ali postoji nekoliko pa i više splitskih, božeprosti, svetinja: Hajduk, Gospe moja i bila boja, Marjan, pašticada, Slobodna... I kava…",
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/11/23/32913698.png"
-    },
-    {
-      "title": "Hajduk - Sint-Truidense: Važne informacije za dolazak djece i pratitelja na Poljud",
-      "link": "https://hajduk.hr/vijest/hajduk--sint-truidense-vazne-informacije-za-dolazak-djece-i-pratitelja-na-poljud-/18718",
-      "source": "hajduk.hr",
-      "official": true,
-      "publishedAt": "2026-11-23T14:10:00.000Z",
-      "summary": "",
-      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-11-23-16-13-7965-.jpg"
-    },
-    {
-      "title": "U prodaji ulaznice za utakmicu Hajduk - Rudeš",
-      "link": "https://hajduk.hr/vijest/u-prodaji-ulaznice-za-utakmicu-hajduk--rudes/18717",
-      "source": "hajduk.hr",
-      "official": true,
-      "publishedAt": "2026-11-23T09:49:00.000Z",
-      "summary": "Utakmica 15. kola SuperSport HNL igra se u nedjelju s početkom u 18 sati",
-      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-11-23-11-57-5647-.jpeg"
-    },
-    {
-      "title": "Pobjeda hajdučica protiv gradskog rivala",
-      "link": "https://hajduk.hr/vijest/pobjeda-hajducica-protiv-gradskog-rivala/18716",
-      "source": "hajduk.hr",
-      "official": true,
-      "publishedAt": "2026-11-22T12:52:00.000Z",
-      "summary": "Rezultat je bio 1:5",
-      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-11-22-14-52-6875-.jpg"
-    },
-    {
-      "title": "Khalil Fayad: Bilo je teško, ostali smo mirni i uspjeli",
-      "link": "https://hajduk.hr/vijest/khalil-fayad-bilo-je-tesko-ostali-smo-mirni-i-uspjeli/18715",
-      "source": "hajduk.hr",
-      "official": true,
-      "publishedAt": "2026-11-21T19:45:00.000Z",
-      "summary": "Veznjak Bijelih nakon pobjede protiv Lokomotive",
-      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-11-21-21-46-6540-.JPG"
     }
   ],
   "hajdukFixtures": [
@@ -4611,6 +4611,48 @@
   ],
   "events": [
     {
+      "title": "MOJIH PRVIH PET Dubrovnik Jazz Outbreak kroz objektiv Vedrana Levija",
+      "url": "https://experiencedubrovnik.com/dogadanja/8637-mojih-prvih-pet-dubrovnik-jazz-outbreak-kroz-objektiv-vedrana-levija-20261130-JlnB",
+      "start": "2026-11-30T09:00:00+01:00",
+      "end": "2026-11-30T15:00:00+01:00",
+      "category": "Izložbe",
+      "venue": "Lazareti, lađa IV",
+      "free": true,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Izložbe, Lazareti, lađa IV, 30.11. u 09:00."
+    },
+    {
+      "title": "Izložba u Galeriji Otok; Davor Lucianović - Poklonstvo Otoku",
+      "url": "https://experiencedubrovnik.com/dogadanja/8760-izlozba-u-galeriji-otok-davor-lucianovic-poklonstvo-otoku-20261130-r19J",
+      "start": "2026-11-30T11:00:00+01:00",
+      "end": "2026-11-30T18:00:00+01:00",
+      "category": "Izložbe",
+      "venue": "Art radionica Lazareti",
+      "free": true,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Izložbe, Art radionica Lazareti, 30.11. u 11:00."
+    },
+    {
+      "title": "Djed Mraz u Kneževom dvoru",
+      "url": "https://experiencedubrovnik.com/dogadanja/8773-djed-mraz-u-knezevom-dvoru-20261130-G6Rd",
+      "start": "2026-11-30T15:00:00+01:00",
+      "end": "2026-11-30",
+      "category": "Ostala događanja",
+      "venue": "Knežev dvor",
+      "free": false,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Ostala događanja, Knežev dvor, 30.11. u 15:00."
+    },
+    {
       "title": "Advent na Vojnoviću",
       "url": "https://experiencedubrovnik.com/dogadanja/8691-advent-na-vojnovicu",
       "start": "2026-11-27",
@@ -4682,48 +4724,6 @@
     },
     {
       "title": "MOJIH PRVIH PET Dubrovnik Jazz Outbreak kroz objektiv Vedrana Levija",
-      "url": "https://experiencedubrovnik.com/dogadanja/8637-mojih-prvih-pet-dubrovnik-jazz-outbreak-kroz-objektiv-vedrana-levija-20261130-JlnB",
-      "start": "2026-11-30T09:00:00+01:00",
-      "end": "2026-11-30T15:00:00+01:00",
-      "category": "Izložbe",
-      "venue": "Lazareti, lađa IV",
-      "free": true,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Izložbe, Lazareti, lađa IV, 30.11. u 09:00."
-    },
-    {
-      "title": "Izložba u Galeriji Otok; Davor Lucianović - Poklonstvo Otoku",
-      "url": "https://experiencedubrovnik.com/dogadanja/8760-izlozba-u-galeriji-otok-davor-lucianovic-poklonstvo-otoku-20261130-r19J",
-      "start": "2026-11-30T11:00:00+01:00",
-      "end": "2026-11-30T18:00:00+01:00",
-      "category": "Izložbe",
-      "venue": "Art radionica Lazareti",
-      "free": true,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Izložbe, Art radionica Lazareti, 30.11. u 11:00."
-    },
-    {
-      "title": "Djed Mraz u Kneževom dvoru",
-      "url": "https://experiencedubrovnik.com/dogadanja/8773-djed-mraz-u-knezevom-dvoru-20261130-G6Rd",
-      "start": "2026-11-30T15:00:00+01:00",
-      "end": "2026-11-30",
-      "category": "Ostala događanja",
-      "venue": "Knežev dvor",
-      "free": false,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Ostala događanja, Knežev dvor, 30.11. u 15:00."
-    },
-    {
-      "title": "MOJIH PRVIH PET Dubrovnik Jazz Outbreak kroz objektiv Vedrana Levija",
       "url": "https://experiencedubrovnik.com/dogadanja/8638-mojih-prvih-pet-dubrovnik-jazz-outbreak-kroz-objektiv-vedrana-levija-20261201-ckrB",
       "start": "2026-12-01T09:00:00+01:00",
       "end": "2026-12-01T15:00:00+01:00",
@@ -4749,6 +4749,20 @@
       "cancelled": false,
       "ongoing": false,
       "summary": "Izložbe, Art radionica Lazareti, 1.12. u 11:00."
+    },
+    {
+      "title": "Radionice utorkom u Art radionici Lazareti",
+      "url": "https://experiencedubrovnik.com/dogadanja/9190-radionice-utorkom-u-art-radionici-lazareti",
+      "start": "2026-12-01T18:00:00+01:00",
+      "end": "2026-12-01T19:30:00+01:00",
+      "category": "Ostala događanja",
+      "venue": "Art radionica Lazareti",
+      "free": true,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Ostala događanja, Art radionica Lazareti, 1.12. u 18:00."
     },
     {
       "title": "Izložba u Galeriji Otok; Davor Lucianović - Poklonstvo Otoku",
@@ -5101,74 +5115,60 @@
       "summary": "Koncerti, Art radionica Lazareti, 5.12. u 22:00."
     },
     {
-      "title": "Top od the Pops by Miro",
-      "url": "https://experiencedubrovnik.com/dogadanja/8771-top-od-the-pops-by-miro",
-      "start": "2026-12-05T23:00:00+01:00",
-      "end": "2026-12-06",
-      "category": "Ostala događanja",
-      "venue": "Club Lazareti Dubrovnik",
-      "free": false,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Ostala događanja, Club Lazareti Dubrovnik, 5.12. u 23:00."
-    },
-    {
-      "title": "Top od the Pops by Miro",
-      "url": "https://experiencedubrovnik.com/dogadanja/8771-top-od-the-pops-by-miro",
-      "start": "2026-12-05T23:00:00+01:00",
-      "end": "2026-12-06",
-      "category": "Ostala događanja",
-      "venue": "Club Lazareti Dubrovnik",
-      "free": false,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Ostala događanja, Club Lazareti Dubrovnik, 5.12. u 23:00."
-    },
-    {
-      "title": "Christmas Ceramics Atelier & Bubbles & Bites – Slatko kao Cukar",
-      "url": "https://experiencedubrovnik.com/dogadanja/8579-christmas-ceramics-atelier-bubbles-bites-slatko-kao-cukar",
-      "start": "2026-12-06T17:00:00+01:00",
-      "end": "2026-12-06T19:00:00+01:00",
-      "category": "Ostala događanja",
-      "venue": "Heritage Hotel Lucia",
-      "free": false,
-      "price": 45,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Ostala događanja, Heritage Hotel Lucia, 6.12. u 17:00."
-    },
-    {
-      "title": "Koncert povodom Dana dubrovačkih branitelja - Miroslav Škoro",
-      "url": "https://experiencedubrovnik.com/dogadanja/9006-koncert-povodom-dana-dubrovackih-branitelja-miroslav-skoro",
-      "start": "2026-12-06T20:00:00+01:00",
-      "end": "2026-12-06",
+      "title": "NOSTALGIJA I 05.12.",
+      "url": "https://experiencedubrovnik.com/dogadanja/9311-nostalgija-i-0512",
+      "start": "2026-12-05T22:30:00+01:00",
+      "end": "2026-12-05T05:30:00+01:00",
       "category": "Koncerti",
-      "venue": "Stradun",
+      "venue": "Culture Club Revelin",
       "free": false,
       "price": null,
       "currency": "EUR",
       "cancelled": false,
       "ongoing": false,
-      "summary": "Koncerti, Stradun, 6.12. u 20:00."
+      "summary": "Koncerti, Culture Club Revelin, 5.12. u 22:30."
     },
     {
-      "title": "Izložba SAX! THE STORY",
-      "url": "https://experiencedubrovnik.com/dogadanja/8829-izlozba-sax-the-story-20261207-ZQxu",
-      "start": "2026-12-07T09:00:00+01:00",
-      "end": "2026-12-07T15:00:00+01:00",
-      "category": "Izložbe",
-      "venue": "Lazareti, lađe IV i V",
-      "free": true,
+      "title": "NOSTALGIJA I 05.12.",
+      "url": "https://experiencedubrovnik.com/dogadanja/9311-nostalgija-i-0512",
+      "start": "2026-12-05T22:30:00+01:00",
+      "end": "2026-12-05T05:30:00+01:00",
+      "category": "Koncerti",
+      "venue": "Culture Club Revelin",
+      "free": false,
       "price": null,
       "currency": "EUR",
       "cancelled": false,
       "ongoing": false,
-      "summary": "Izložbe, Lazareti, lađe IV i V, 7.12. u 09:00."
+      "summary": "Koncerti, Culture Club Revelin, 5.12. u 22:30."
+    },
+    {
+      "title": "Top od the Pops by Miro",
+      "url": "https://experiencedubrovnik.com/dogadanja/8771-top-od-the-pops-by-miro",
+      "start": "2026-12-05T23:00:00+01:00",
+      "end": "2026-12-06",
+      "category": "Ostala događanja",
+      "venue": "Club Lazareti Dubrovnik",
+      "free": false,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Ostala događanja, Club Lazareti Dubrovnik, 5.12. u 23:00."
+    },
+    {
+      "title": "Top od the Pops by Miro",
+      "url": "https://experiencedubrovnik.com/dogadanja/8771-top-od-the-pops-by-miro",
+      "start": "2026-12-05T23:00:00+01:00",
+      "end": "2026-12-06",
+      "category": "Ostala događanja",
+      "venue": "Club Lazareti Dubrovnik",
+      "free": false,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Ostala događanja, Club Lazareti Dubrovnik, 5.12. u 23:00."
     }
   ],
   "hajdukScorers": [
