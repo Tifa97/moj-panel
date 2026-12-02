@@ -1,8 +1,26 @@
 {
-  "generatedAt": "2026-12-01T07:11:30.425Z",
+  "generatedAt": "2026-12-02T04:52:45.312Z",
   "live": false,
   "club": "HNK Hajduk Split",
   "news": [
+    {
+      "title": "Geza je živio za Hajduk, bio vrstan igrač i direktor, a Zlatka je učio kako vješto padati u šesnaestercu",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/geza-je-zivio-za-hajduk-bio-vrstan-igrac-i-direktor-a-zlatka-je-ucio-kako-vjesto-padati-u-sesnaestercu-1593445",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-01T20:02:00.000Z",
+      "summary": "Znate li koji je prvi nogometaš Hajduka osvojio duplu krunu? Zagonetka, pitalica krije i malu prevaru, jer ne radi se o duploj kruni u dresu Hajduka... Pa odgovor točan…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/01/1329493.jpg"
+    },
+    {
+      "title": "Šuta se oglasio, gotovo je, Poljud će ‘preživjeti‘! Ali kakav? Evo što to znači za novi stadion Hajduka, ovo su koraci",
+      "link": "https://slobodnadalmacija.hr/split-i-zupanija/split/suta-se-oglasio-gotovo-je-poljud-ce-prezivjeti-ali-kakav-evo-sto-to-znaci-za-novi-stadion-hajduka-ovo-su-koraci-1593430",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-01T18:46:00.000Z",
+      "summary": "Kako stvari stoje, Hajduk će ostati na Poljudu. Splitski gradonačelnik Tomislav Šuta objavio je najnovije informacije, ne pristaje na sanaciju nego se ide u…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/01/32368797.jpg"
+    },
     {
       "title": "Nesportski potez Hajdukovog idućeg europskog protivnika razbjesnio je mnoge, trener se morao ispričavati",
       "link": "https://slobodnadalmacija.hr/sport/hajduk/nesportski-potez-hajdukovog-iduceg-europskog-protivnika-razbjesnio-je-mnoge-trener-se-morao-ispricavati-1593290",
@@ -164,24 +182,6 @@
       "publishedAt": "2026-11-29T17:04:00.000Z",
       "summary": "Hajduk i Rudeš od 18 sati igraju utakmicu 15. kola domaćeg prvenstva, a kako sada stvari stoje broj gledatelja neće biti peteroznamenkasti. Vjerojatno ni blizu. Bura i…",
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/11/29/32943357.jpg"
-    },
-    {
-      "title": "Dinamo uvjerljivo slavio u Gorici i nastavio utrku za Hajdukom",
-      "link": "https://slobodnadalmacija.hr/sport/domaci-nogomet/dinamo-uvjerljivo-slavio-u-gorici-i-nastavio-utrku-za-hajdukom-1593044",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-11-29T15:41:00.000Z",
-      "summary": "U susretu 15. kola hrvatskog nogometnog prvenstva Dinamo je na gostovanju pobijedio Goricu s 3-0. Dva gola zabio je Arber Hoxha (21, 83), uz dvije asistencije Dania…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/11/29/32942626.jpg"
-    },
-    {
-      "title": "Titov izaslanik dao je pokal Holceru, a navijači su ga zasuli s tribina... Ovo je priča o Hajdukovih 5 uzastopnih kupova",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/titov-izaslanik-dao-je-pokal-holceru-a-navijaci-su-ga-zasuli-s-tribina-ovo-je-prica-o-hajdukovih-5-uzastopnih-kupova-1593039",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-11-29T15:19:10.000Z",
-      "summary": "Ohladio je hajdukovce europski poraz od St. Truidena (0:2). Upamtit će to ime, ostaje urezan u pamćenje svetac zaštitnik tog flamanskog grada u Belgiji: Trudo ili Tron…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/11/28/26570580.jpg"
     }
   ],
   "nextMatch": {
@@ -1089,14 +1089,14 @@
       "name": "hajduk.hr",
       "home": "https://hajduk.hr",
       "ok": true,
-      "count": 35
+      "count": 0
     },
     {
       "name": "Slobodna Dalmacija",
       "home": "https://www.slobodnadalmacija.hr",
       "ok": true,
-      "count": 4,
-      "note": "4 od 50 članaka spominje Hajduk"
+      "count": 2,
+      "note": "2 od 50 članaka spominje Hajduk"
     },
     {
       "name": "hajduk.hr/raspored",
