@@ -1,8 +1,26 @@
 {
-  "generatedAt": "2026-12-04T14:30:04.676Z",
+  "generatedAt": "2026-12-04T22:09:03.423Z",
   "live": false,
   "club": "HNK Hajduk Split",
   "news": [
+    {
+      "title": "Hajdukologija: Znate li tko je Pluton i Šekspir, a povezao je i Fabjana i Luku Kaliternu?",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/hajdukologija-znate-li-tko-je-pluton-i-sekspir-a-povezao-je-i-fabjana-i-luku-kaliternu-1594044",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-04T20:39:00.000Z",
+      "summary": "Boro Šekspir. A da udarim glavom o zid, bi li pomoglo – legendarna je izjava Bore Primorca ispred svlačionice „bijelih”, a nakon što je bio tragičar utakmice…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/04/32130113.jpg"
+    },
+    {
+      "title": "Spas Poljuda - propast biznisa! Otpadaju hotel s 230 soba i ‘mall‘, Hajduku ‘vise‘ desetci milijuna, evo što je u igri",
+      "link": "https://slobodnadalmacija.hr/split-i-zupanija/split/spas-poljuda-propast-biznisa-otpadaju-hotel-s-230-soba-i-mall-hajduku-vise-desetci-milijuna-evo-sto-je-u-igri-1594026",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-04T18:28:55.000Z",
+      "summary": "Samo za trenutak izgledalo je da su problemi riješeni. To je samo Mišo mogao. Privukao je Plenkovića, Šutu, HNK Hajduk i Torcidu na Poljud. U taj tren kao da se…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/03/32966576.jpg"
+    },
     {
       "title": "Garcia otkrio o igraču Hajduka: ‘Osobno sam tražio da njega zadržimo‘",
       "link": "https://slobodnadalmacija.hr/sport/hajduk/garcia-otkrio-o-igracu-hajduka-osobno-sam-trazio-da-njega-zadrzimo-1593962",
@@ -164,24 +182,6 @@
       "publishedAt": "2026-12-02T13:21:00.000Z",
       "summary": "",
       "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-12-02-15-34-2211-.jpg"
-    },
-    {
-      "title": "Požega: Slavonija Požega - Hajduk 0:4",
-      "link": "https://hajduk.hr/vijest/pozega-slavonija-pozega--hajduk-0-4/18744",
-      "source": "hajduk.hr",
-      "official": true,
-      "publishedAt": "2026-12-02T12:45:00.000Z",
-      "summary": "Hajduk se plasirao u četvrtfinale SuperSport Hrvatskog nogometnog kupa",
-      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-12-02-15-07-4507-.jpeg"
-    },
-    {
-      "title": "Hajduk danas od 13 sati igra protiv Slavonije u Požegi",
-      "link": "https://hajduk.hr/vijest/hajduk-danas-od-13-sati-igra-protiv-slavonije-u-pozegi-/18742",
-      "source": "hajduk.hr",
-      "official": true,
-      "publishedAt": "2026-12-02T08:18:00.000Z",
-      "summary": "Utakmica 1/8 finala SuperSport Hrvatskog nogometnog kupa",
-      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-12-02-10-19-5701-.jpeg"
     }
   ],
   "nextMatch": {
@@ -1080,8 +1080,8 @@
       "name": "Slobodna Dalmacija",
       "home": "https://www.slobodnadalmacija.hr",
       "ok": true,
-      "count": 3,
-      "note": "3 od 50 članaka spominje Hajduk"
+      "count": 2,
+      "note": "2 od 50 članaka spominje Hajduk"
     },
     {
       "name": "hajduk.hr/raspored",
