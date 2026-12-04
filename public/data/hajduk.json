@@ -1,8 +1,53 @@
 {
-  "generatedAt": "2026-12-04T05:46:47.266Z",
+  "generatedAt": "2026-12-04T14:30:04.676Z",
   "live": false,
   "club": "HNK Hajduk Split",
   "news": [
+    {
+      "title": "Garcia otkrio o igraču Hajduka: ‘Osobno sam tražio da njega zadržimo‘",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/garcia-otkrio-o-igracu-hajduka-osobno-sam-trazio-da-njega-zadrzimo-1593962",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-04T12:49:00.000Z",
+      "summary": "Nogometaši Hajduka u subotu od 18 sati gostuju kod Slaven Belupa, u sklopu 16. kola SuperSport Hrvatske nogometne lige. Bijeli u Koprivnicu putuju kao vodeća momčad…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/04/32923043.jpg"
+    },
+    {
+      "title": "Svi gade splitski Advent, a hvale zagrebački? Otiša san u metropolu, kad ono...; bezvezarija, dosada...",
+      "link": "https://slobodnadalmacija.hr/split-i-zupanija/split/svi-gade-splitski-advent-a-hvale-zagrebacki-otisa-san-u-metropolu-kad-ono-bezvezarija-dosada-1593954",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-04T12:25:36.000Z",
+      "summary": "Tema ove sedmice bit će Poljud, odnosno obnova, rekonstrukcija, sanacija ili šta već, najpoznatijega i najvridnijega hrvatskoga stadiona. Ali to je ćorak. Osim šta je…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/02/32948159.jpg"
+    },
+    {
+      "title": "Garcia otkrio kakva je situacija s Livajom: ‘To nije nešto što mogu kontrolirati...‘",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/pred-hajdukom-je-gostovanje-u-koprivnici-garcia-najavljuje-utakmicu-protiv-slaven-belupa-1593935",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-04T11:48:00.000Z",
+      "summary": "Nogometaši Hajduka u subotu od 18 sati gostuju kod Slaven Belupa, u sklopu 16. kola SuperSport Hrvatske nogometne lige. Bijeli u Koprivnicu putuju kao vodeća momčad…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/04/32923136.jpg"
+    },
+    {
+      "title": "Trener Gonzalo Garcia uoči utakmice Slaven Belupo - Hajduk",
+      "link": "https://hajduk.hr/vijest/trener-gonzalo-garcia-uoci-utakmice-slaven-belupo--hajduk/18750",
+      "source": "hajduk.hr",
+      "official": true,
+      "publishedAt": "2026-12-04T11:37:00.000Z",
+      "summary": "Konferencija za medije uoči 16. kola SuperSport HNL",
+      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-12-04-13-40-9011-.JPG"
+    },
+    {
+      "title": "Hajduk u subotu igra protiv Slaven Belupa u Koprivnici",
+      "link": "https://hajduk.hr/vijest/hajduk-u-subotu-igra-protiv-slaven-belupa-u-koprivnici/18749",
+      "source": "hajduk.hr",
+      "official": true,
+      "publishedAt": "2026-12-04T11:27:00.000Z",
+      "summary": "Utakmica 16. kola SuperSport HNL",
+      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-12-04-13-28-7341-.jpg"
+    },
     {
       "title": "Večeras je posebna noć hajdukologije za pamćenje, 3. prosinac 1978. godine...",
       "link": "https://slobodnadalmacija.hr/sport/hajduk/veceras-je-posebna-noc-hajdukologije-za-pamcenje-3-prosinac-1978-godine-1593838",
@@ -29,6 +74,15 @@
       "publishedAt": "2026-12-03T18:34:00.000Z",
       "summary": "Nogometaši Dinama pobijedili su Rijeku s 2:1 (0:1) u odgođenoj utakmici drugog kola HNL-a, koja je u četvrtak odigrana na riječkom stadionu na Rujevici i tako su…",
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/03/32963246.jpg"
+    },
+    {
+      "title": "Pogodak Modrića za U-17 reprezentaciju",
+      "link": "https://hajduk.hr/vijest/pogodak-modrica-za-u-17-reprezentaciju/18748",
+      "source": "hajduk.hr",
+      "official": true,
+      "publishedAt": "2026-12-03T14:06:00.000Z",
+      "summary": "Hrvatska je poražena od Argentine",
+      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-12-03-17-07-5238-.jpg"
     },
     {
       "title": "Vremeplov: Kako se Hajduk nije plasirao na mundijal u Argentini, ali zato Luštica jest",
@@ -128,60 +182,6 @@
       "publishedAt": "2026-12-02T08:18:00.000Z",
       "summary": "Utakmica 1/8 finala SuperSport Hrvatskog nogometnog kupa",
       "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-12-02-10-19-5701-.jpeg"
-    },
-    {
-      "title": "Geza je živio za Hajduk, bio vrstan igrač i direktor, a Zlatka je učio kako vješto padati u šesnaestercu",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/geza-je-zivio-za-hajduk-bio-vrstan-igrac-i-direktor-a-zlatka-je-ucio-kako-vjesto-padati-u-sesnaestercu-1593445",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-01T20:02:00.000Z",
-      "summary": "Znate li koji je prvi nogometaš Hajduka osvojio duplu krunu? Zagonetka, pitalica krije i malu prevaru, jer ne radi se o duploj kruni u dresu Hajduka... Pa odgovor točan…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/01/1329493.jpg"
-    },
-    {
-      "title": "Šuta se oglasio, gotovo je, Poljud će ‘preživjeti‘! Ali kakav? Evo što to znači za novi stadion Hajduka, ovo su koraci",
-      "link": "https://slobodnadalmacija.hr/split-i-zupanija/split/suta-se-oglasio-gotovo-je-poljud-ce-prezivjeti-ali-kakav-evo-sto-to-znaci-za-novi-stadion-hajduka-ovo-su-koraci-1593430",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-01T18:46:00.000Z",
-      "summary": "Kako stvari stoje, Hajduk će ostati na Poljudu. Splitski gradonačelnik Tomislav Šuta objavio je najnovije informacije, ne pristaje na sanaciju nego se ide u…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/01/32368797.jpg"
-    },
-    {
-      "title": "MEGGLE je postao novi sponzor Hajduka",
-      "link": "https://hajduk.hr/vijest/meggle-je-postao-novi-sponzor-hajduka-/18741",
-      "source": "hajduk.hr",
-      "official": true,
-      "publishedAt": "2026-12-01T15:04:00.000Z",
-      "summary": "HNK Hajduk želi MEGGLE-u dobrodošlicu među sponzore Kluba",
-      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-12-01-17-06-7815-.jpeg"
-    },
-    {
-      "title": "Kadeti i juniori igraju u finalu Županijskog kupa",
-      "link": "https://hajduk.hr/vijest/kadeti-i-juniori-igraju-u-finalu-zupanijskog-kupa/18743",
-      "source": "hajduk.hr",
-      "official": true,
-      "publishedAt": "2026-12-01T13:44:00.000Z",
-      "summary": "Gostuju u Solinu i Kaštel Gomilici",
-      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-12-02-11-53-6323-.jpg"
-    },
-    {
-      "title": "Od srijede u prodaji ulaznice za utakmicu Hajduk - Nordsjælland",
-      "link": "https://hajduk.hr/vijest/od-srijede-u-prodaji-ulaznice-za-utakmicu-hajduk--nordsjaelland/18740",
-      "source": "hajduk.hr",
-      "official": true,
-      "publishedAt": "2026-12-01T09:44:00.000Z",
-      "summary": "Utakmica 5. kola ligaške faze Konferencijske lige igra se 10. prosinca na Poljudu",
-      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-12-01-11-50-5696-.jpeg"
-    },
-    {
-      "title": "Nesportski potez Hajdukovog idućeg europskog protivnika razbjesnio je mnoge, trener se morao ispričavati",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/nesportski-potez-hajdukovog-iduceg-europskog-protivnika-razbjesnio-je-mnoge-trener-se-morao-ispricavati-1593290",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-01T07:05:00.000Z",
-      "summary": "Nordsjaelland, sljedeći protivnik Hajduka u Konferencijskoj ligi, poražen je u danskom prvenstvu na gostovanju kod Odensea (2:1). Domaćini su poveli autogolom Noaha…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/01/32334984.jpg"
     }
   ],
   "nextMatch": {
