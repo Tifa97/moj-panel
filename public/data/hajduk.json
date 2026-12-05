@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T22:09:03.423Z",
+  "generatedAt": "2026-12-05T03:44:37.939Z",
   "live": false,
   "club": "HNK Hajduk Split",
   "news": [
@@ -38,6 +38,15 @@
       "publishedAt": "2026-12-04T12:25:36.000Z",
       "summary": "Tema ove sedmice bit će Poljud, odnosno obnova, rekonstrukcija, sanacija ili šta već, najpoznatijega i najvridnijega hrvatskoga stadiona. Ali to je ćorak. Osim šta je…",
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/02/32948159.jpg"
+    },
+    {
+      "title": "Hajduk II gostuje u Vodicama, četiri utakmice mlađih selekcija na Poljudu",
+      "link": "https://hajduk.hr/vijest/hajduk-ii-gostuje-u-vodicama-cetiri-utakmice-mladih-selekcija-na-poljudu/18751",
+      "source": "hajduk.hr",
+      "official": true,
+      "publishedAt": "2026-12-04T12:09:00.000Z",
+      "summary": "Pioniri i kadeti II dočekuju Solin",
+      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-12-04-14-15-5537-.jpg"
     },
     {
       "title": "Garcia otkrio kakva je situacija s Livajom: ‘To nije nešto što mogu kontrolirati...‘",
@@ -173,15 +182,6 @@
       "publishedAt": "2026-12-02T14:16:00.000Z",
       "summary": "Plasirali su se u četvrtfinale Kupa Hrvatske",
       "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-12-02-16-22-9213-.jpg"
-    },
-    {
-      "title": "Na Poljudu održana Edukacija Akademije „Luka Kaliterna“ za naše klubove-partnere",
-      "link": "https://hajduk.hr/vijest/na-poljudu-odrzana-edukacija-akademije-luka-kaliterna-za-nase-klubove-partnere/18745",
-      "source": "hajduk.hr",
-      "official": true,
-      "publishedAt": "2026-12-02T13:21:00.000Z",
-      "summary": "",
-      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-12-02-15-34-2211-.jpg"
     }
   ],
   "nextMatch": {

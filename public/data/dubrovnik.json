@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T22:09:03.423Z",
+  "generatedAt": "2026-12-05T03:44:37.939Z",
   "live": false,
   "city": "Dubrovnik",
   "items": [
@@ -222,76 +222,6 @@
   ],
   "events": [
     {
-      "title": "Izložba SAX! THE STORY",
-      "url": "https://experiencedubrovnik.com/dogadanja/8819-izlozba-sax-the-story",
-      "start": "2026-12-04T09:00:00+01:00",
-      "end": "2026-12-04T15:00:00+01:00",
-      "category": "Izložbe",
-      "venue": "Lazareti, lađe IV i V",
-      "free": true,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Izložbe, Lazareti, lađe IV i V, 4.12. u 09:00."
-    },
-    {
-      "title": "Izložba u Galeriji Otok; Davor Lucianović - Poklonstvo Otoku",
-      "url": "https://experiencedubrovnik.com/dogadanja/8764-izlozba-u-galeriji-otok-davor-lucianovic-poklonstvo-otoku-20261204-iLmv",
-      "start": "2026-12-04T11:00:00+01:00",
-      "end": "2026-12-04T18:00:00+01:00",
-      "category": "Izložbe",
-      "venue": "Art radionica Lazareti",
-      "free": true,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Izložbe, Art radionica Lazareti, 4.12. u 11:00."
-    },
-    {
-      "title": "DUBROVNIK – studeni, prosinac 1991. – obrana slobode Grada",
-      "url": "https://experiencedubrovnik.com/dogadanja/9552-dubrovnik-studeni-prosinac-1991-obrana-slobode-grada",
-      "start": "2026-12-04T17:30:00+01:00",
-      "end": "2027-12-01",
-      "category": "Izložbe",
-      "venue": "Muzej Domovinskog rata Dubrovnik",
-      "free": true,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Izložbe, Muzej Domovinskog rata Dubrovnik, 4.12. u 17:30."
-    },
-    {
-      "title": "IVAN PL. ZAJC: NIKOLA ŠUBIĆ ZRINSKI, IZBOR OPERNIH ARIJA",
-      "url": "https://experiencedubrovnik.com/dogadanja/8403-ivan-pl-zajc-nikola-subic-zrinski-izbor-opernih-arija",
-      "start": "2026-12-04T20:00:00+01:00",
-      "end": "2026-12-04",
-      "category": "Koncerti",
-      "venue": "Kazalište Marina Držića",
-      "free": true,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Koncerti, Kazalište Marina Držića, 4.12. u 20:00."
-    },
-    {
-      "title": "DANTE – The Exclusive Dinner & Show",
-      "url": "https://experiencedubrovnik.com/dogadanja/8574-dante-the-exclusive-dinner-show",
-      "start": "2026-12-04T20:00:00+01:00",
-      "end": "2026-12-04",
-      "category": "Gastronomija",
-      "venue": "Heritage Hotel Lucia",
-      "free": false,
-      "price": 100,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Gastronomija, Heritage Hotel Lucia, 4.12. u 20:00."
-    },
-    {
       "title": "Advent na Vojnoviću",
       "url": "https://experiencedubrovnik.com/dogadanja/8691-advent-na-vojnovicu",
       "start": "2026-11-27",
@@ -346,6 +276,20 @@
       "cancelled": false,
       "ongoing": true,
       "summary": "Izložbe, Hala Kontakti TUP, 2.10. u 10:00."
+    },
+    {
+      "title": "DUBROVNIK – studeni, prosinac 1991. – obrana slobode Grada",
+      "url": "https://experiencedubrovnik.com/dogadanja/9552-dubrovnik-studeni-prosinac-1991-obrana-slobode-grada",
+      "start": "2026-12-04T17:30:00+01:00",
+      "end": "2027-12-01",
+      "category": "Izložbe",
+      "venue": "Muzej Domovinskog rata Dubrovnik",
+      "free": true,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": true,
+      "summary": "Izložbe, Muzej Domovinskog rata Dubrovnik, 4.12. u 17:30."
     },
     {
       "title": "Faust Vrančić – Machinae novae",
@@ -780,13 +724,69 @@
       "cancelled": false,
       "ongoing": false,
       "summary": "Koncerti, Kazalište Marina Držića, 10.12. u 20:00."
+    },
+    {
+      "title": "Lucia Live Sessions – Laura John & Green Tea Band",
+      "url": "https://experiencedubrovnik.com/dogadanja/8580-lucia-live-sessions-laura-john-green-tea-band",
+      "start": "2026-12-10T20:00:00+01:00",
+      "end": "2026-12-10",
+      "category": "Koncerti",
+      "venue": "Heritage Hotel Lucia",
+      "free": true,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Koncerti, Heritage Hotel Lucia, 10.12. u 20:00."
+    },
+    {
+      "title": "Izložba SAX! THE STORY",
+      "url": "https://experiencedubrovnik.com/dogadanja/8833-izlozba-sax-the-story-20261211-A4gX",
+      "start": "2026-12-11T09:00:00+01:00",
+      "end": "2026-12-11T15:00:00+01:00",
+      "category": "Izložbe",
+      "venue": "Lazareti, lađe IV i V",
+      "free": true,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Izložbe, Lazareti, lađe IV i V, 11.12. u 09:00."
+    },
+    {
+      "title": "Vilina špilja iznad izvora Omble – svetište, stanište i mjesto pokopavanja",
+      "url": "https://experiencedubrovnik.com/dogadanja/9488-vilina-spilja-iznad-izvora-omble-svetiste-staniste-i-mjesto-pokopavanja-20261211-v08S",
+      "start": "2026-12-11T09:00:00+01:00",
+      "end": "2026-12-11T16:00:00+01:00",
+      "category": "Izložbe",
+      "venue": "Knežev dvor",
+      "free": false,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Izložbe, Knežev dvor, 11.12. u 09:00."
+    },
+    {
+      "title": "Izložba u Galeriji Otok; Davor Lucianović - Poklonstvo Otoku",
+      "url": "https://experiencedubrovnik.com/dogadanja/8769-izlozba-u-galeriji-otok-davor-lucianovic-poklonstvo-otoku-20261211-f56m",
+      "start": "2026-12-11T11:00:00+01:00",
+      "end": "2026-12-11T18:00:00+01:00",
+      "category": "Izložbe",
+      "venue": "Art radionica Lazareti",
+      "free": true,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Izložbe, Art radionica Lazareti, 11.12. u 11:00."
     }
   ],
   "counts": {
     "total": 24,
-    "today": 24,
+    "today": 0,
     "events": 40,
-    "eventsToday": 10
+    "eventsToday": 18
   },
   "sources": [
     {
@@ -806,7 +806,7 @@
       "home": "https://dubrovnikdanas.com/kalendar-dogadanja-dubrovnik/",
       "ok": true,
       "count": 40,
-      "note": "78 u kalendaru, 40 od danas nadalje"
+      "note": "82 u kalendaru, 40 od danas nadalje"
     }
   ]
 }
