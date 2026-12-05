@@ -1,8 +1,170 @@
 {
-  "generatedAt": "2026-12-05T03:44:37.939Z",
+  "generatedAt": "2026-12-05T13:02:02.911Z",
   "live": false,
   "city": "Dubrovnik",
   "items": [
+    {
+      "title": "FOTO: Veselo i razigrano jutro u „Malim gusarima“",
+      "link": "https://www.dubrovniknet.hr/foto-veselo-i-razigrano-jutro-u-malim-gusarima/",
+      "source": "DubrovnikNet",
+      "sourceHome": "https://www.dubrovniknet.hr",
+      "publishedAt": "2026-12-05T13:00:00.000Z",
+      "summary": "U dubrovačkoj igraonici Mali gusari jutros je vladalo pravo blagdansko raspoloženje ispunjeno smijehom, dječjom maštom i sjajnom energijom. Na radionici je bilo iznimno kreativno i veselo…",
+      "image": "https://www.dubrovniknet.hr/wp-content/uploads/2026/12/IMG-20261205-WA0021.jpg"
+    },
+    {
+      "title": "Sveti Nikola stiže na Vojnović! Najmlađe u nedjelju očekuje blagdanska čarolija, slatkiši i zabava",
+      "link": "https://dulist.hr/sveti-nikola-stize-na-vojnovic-najmlade-u-nedjelju-ocekuje-blagdanska-carolija-slatkisi-i-zabava/1061064/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-12-05T12:32:00.000Z",
+      "summary": "Advent na Vojnoviću i ove nedjelje donosi razlog za obiteljsko druženje i veselje najmlađih. U nedjelju, 6. prosinca, posjetitelje očekuje posebno blagdansko jutro ispunjeno mađioničarskim…",
+      "image": "https://cdn.dulist.hr/wp-content/uploads/2026/12/djecji-program-06-12-1-960x1200.png"
+    },
+    {
+      "title": "TV INTERVJU “Nikad nikome nisam ispričao sve što sam proživio u Morinju”",
+      "link": "https://dubrovniktv.net/?id=4550#gVideo",
+      "source": "DubrovnikNet",
+      "sourceHome": "https://www.dubrovniknet.hr",
+      "publishedAt": "2026-12-05T11:59:28.000Z",
+      "summary": "Branitelju i bivšem zatočeniku logora u Morinju, Rikardu Kužninu glas je zadrhtao dok se prisjećao junaka sa Srđa. “Da tog 6. prosinca oni nisu obranili Grad, sigurno bismo i mi u Morinju…",
+      "image": ""
+    },
+    {
+      "title": "VEČERAS DIVERSO & LOVE BAR POP-UP Zagarantirana dobra zabava uz vrhunski street food!",
+      "link": "https://dulist.hr/veceras-diverso-love-bar-pop-up-zagarantirana-dobra-zabava-uz-vrhunski-street-food/1061090/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-12-05T11:52:36.000Z",
+      "summary": "Ako još nemate plan kako provesti subotu večer, imamo prijedlog za vas! Ekipa Diversa i Love Bara udružuje snage i večeras, 5. prosinca, na taraci Love Bara u Gružu priprema pravi street…",
+      "image": "https://cdn.dulist.hr/wp-content/uploads/2026/12/love-bar-i-diverso.jpg"
+    },
+    {
+      "title": "Dubrovkinja Iva Oberan peta na Grand Slamu u Tokiju! Treći put zaredom izborila finalni blok",
+      "link": "https://dulist.hr/dubrovkinja-iva-oberan-peta-na-grand-slamu-u-tokiju-treci-put-zaredom-izborila-finalni-blok/1061026/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-12-05T11:43:00.000Z",
+      "summary": "Oberan je u Tokiju još jednom pokazala kvalitetu i kontinuitet, a do borbe za odličje stigla je nakon dvije vrijedne pobjede. Kao nositeljica bila je slobodna u prvom kolu, dok je u drugom…",
+      "image": ""
+    },
+    {
+      "title": "ODRŽANA HUMANITARNA UTRKA ‘STAZOM DEVA 2026.’: Trčalo se za ‘Posebnog prijatelja’",
+      "link": "https://dulist.hr/odrzana-humanitarna-utrka-stazom-deva-2026-trcalo-se-za-posebnog-prijatelja/1061068/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-12-05T10:54:08.000Z",
+      "summary": "Brojni sudionici okupili su se danas na humanitarnoj utrci ‘Stazom Deva 2026.’, koja je i ove godine spojila sport, zajedništvo i humanost. Usponom na Srđ sudionici su dali svoj doprinos…",
+      "image": "https://cdn.dulist.hr/wp-content/uploads/2026/12/utrka-stazom-deva-1.jpg"
+    },
+    {
+      "title": "UOČI DANA DUBROVAČKIH BRANITELJA Položeni vijenci i odana počast za one koji su branili Dubrovnik",
+      "link": "https://dulist.hr/uoci-dana-dubrovackih-branitelja-polozeni-vijenci-i-odana-pocast-za-one-koji-su-branili-dubrovnik/1061028/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-12-05T10:22:00.000Z",
+      "summary": "Uoči Dana dubrovačkih branitelja i 35. obljetnice najtežeg napada na Dubrovnik, koji se dogodio 6. prosinca 1991. godine, danas je odana počast poginulim braniteljima i civilnim žrtvama…",
+      "image": "https://cdn.dulist.hr/wp-content/uploads/2026/12/polaganje-vijenaca-5-1-1200x900.jpg"
+    },
+    {
+      "title": "UOČI DANA DUBROVAČKIH BRANITELJA Polaganjem vijenaca na spomenicima na području Grada odana počast svim poginulim braniteljima",
+      "link": "https://www.dubrovniknet.hr/uoci-dana-dubrovackih-branitelja-polaganjem-vijenaca-na-spomenicima-na-podrucju-grada-odana-pocast-svim-poginulim-braniteljima/",
+      "source": "DubrovnikNet",
+      "sourceHome": "https://www.dubrovniknet.hr",
+      "publishedAt": "2026-12-05T09:57:24.000Z",
+      "summary": "Uoči Dana dubrovačkih branitelja i obljetnice najtežeg napada na Dubrovnik 6. prosinca 1991. godine predstavnici Grada Dubrovnika danas su položili vijence i zapalili svijeće na…",
+      "image": "https://www.dubrovniknet.hr/wp-content/uploads/2026/12/19120-1536x1152.jpg"
+    },
+    {
+      "title": "U Dubrovniku izložena djela nepravedno zaboravljene hrvatske slikarice: Stigla vrijedna donacija od 21 slike",
+      "link": "https://dulist.hr/u-dubrovniku-izlozena-djela-nepravedno-zaboravljene-hrvatske-slikarice-stigla-vrijedna-donacija-od-21-slike/1060734/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-12-05T09:47:00.000Z",
+      "summary": "U Galeriji Dulčić Masle Pulitika otvorena je izložba „Nevenka Đorđević-Tomašević (1899. – 1975.): Donirane slike“, koja prvi put javnosti predstavlja vrijednu donaciju Umjetničkoj galeriji…",
+      "image": "https://cdn.dulist.hr/wp-content/uploads/2026/12/nevenka-dordevic-tomasevic-6-1200x895.jpg"
+    },
+    {
+      "title": "Mladi Konavljanin osigurao budućnost na Poljudu: Čupić potpisao dvogodišnji ugovor s Hajdukom",
+      "link": "https://dulist.hr/mladi-konavljanin-osigurao-buducnost-na-poljudu-cupic-potpisao-dvogodisnji-ugovor-s-hajdukom/1061018/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-12-05T09:02:37.000Z",
+      "summary": "Još jedno lijepo priznanje za konavoski nogomet stiže iz Splita. Mladi nogometaš Mateo Čupić, koji je svoje prve nogometne korake napravio u akademiji Konavala, potpisao je dvogodišnji…",
+      "image": ""
+    },
+    {
+      "title": "Ardiaei pred domaćom publikom traži nove bodove: U Gospino polje stiže premijerligaš Spačva!",
+      "link": "https://dulist.hr/ardiaei-pred-domacom-publikom-trazi-nove-bodove-u-gospino-polje-stize-premijerligas-spacva/1061004/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-12-05T08:44:00.000Z",
+      "summary": "Pred dubrovačkim rukometašima tri su važne utakmice na domaćem parketu, a prva je na rasporedu ove subote. RK Ardiaei u 12. kolu Paket24 Premijer lige u Gospinom polju dočekuje iskusnu…",
+      "image": ""
+    },
+    {
+      "title": "Vlasnici stanova imaju rok do kraja godine: Ako ne potpišu, mogli bi plaćati čak pet puta veću pričuvu",
+      "link": "https://www.dubrovniknet.hr/vlasnici-stanova-imaju-rok-do-kraja-godine-ako-ne-potpisu-mogli-bi-placati-cak-pet-puta-vecu-pricuvu/",
+      "source": "DubrovnikNet",
+      "sourceHome": "https://www.dubrovniknet.hr",
+      "publishedAt": "2026-12-05T08:30:37.000Z",
+      "summary": "Zakon propisuje da su suvlasnici, ako nije donesen godišnji odnosno višegodišnji program održavanja zgrade, dužni uplaćivati pet puta veći iznos posljednje usvojene zajedničke pričuve. U…",
+      "image": ""
+    },
+    {
+      "title": "Zbog uklanjanja dizalice u Mokošici privremeno se zabranjuje parkiranje kraj osnovne škole",
+      "link": "https://dulist.hr/zbog-uklanjanja-dizalice-u-mokosici-privremeno-se-zabranjuje-parkiranje-kraj-osnovne-skole/1060727/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-12-05T07:46:00.000Z",
+      "summary": "U ponedjeljak, 7. prosinca, planirano je uklanjanje kranske dizalice s gradilišta Osnovne škole Mokošica, zbog čega će biti potrebna privremena regulacija parkiranja. Kako bi se…",
+      "image": ""
+    },
+    {
+      "title": "Led i magla u unutrašnjosti, sunce na Jadranu: Evo kada stiže promjena vremena",
+      "link": "https://www.dubrovniknet.hr/led-i-magla-u-unutrasnjosti-sunce-na-jadranu-evo-kada-stize-promjena-vremena/",
+      "source": "DubrovnikNet",
+      "sourceHome": "https://www.dubrovniknet.hr",
+      "publishedAt": "2026-12-05T07:14:08.000Z",
+      "summary": "Sibirska i azorska anticiklona utječu na vrijeme nad srednjom i zapadnom Europom. Ciklonalna aktivnost prisutna je nad Egejskim i Crnim morem, a sredozemni pojas nalazi se pod utjecajem…",
+      "image": ""
+    },
+    {
+      "title": "Asfaltiran dio Janjevske ulice, radovi vrijedni gotovo 29 tisuća eura",
+      "link": "https://dulist.hr/asfaltiran-dio-janjevske-ulice-radovi-vrijedni-gotovo-29-tisuca-eura/1060840/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-12-05T06:52:00.000Z",
+      "summary": "Završeni su radovi na obnovi kolnika u dijelu Janjevske ulice, gdje je postavljen novi asfaltni sloj. Radovi su obuhvatili uklanjanje starog asfalta, iskop i zamjenu tamponskog sloja te…",
+      "image": "https://cdn.dulist.hr/wp-content/uploads/2026/12/janjevska-1-1200x800.jpg"
+    },
+    {
+      "title": "Policajci u Pločama prošli edukaciju iz prve pomoći, uvježbavali i praktične postupke",
+      "link": "https://dulist.hr/policajci-u-plocama-prosli-edukaciju-iz-prve-pomoci-uvjezbavali-i-prakticne-postupke/1060403/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-12-05T05:56:00.000Z",
+      "summary": "Policijski službenici Policijske postaje Ploče obnovili su znanja i praktične vještine iz pružanja prve pomoći, s ciljem što bolje pripremljenosti za izvanredne i nepredvidive situacije u…",
+      "image": "https://cdn.dulist.hr/wp-content/uploads/2026/12/edukacija-prve-pomoci-pp-ploce-1.jpg"
+    },
+    {
+      "title": "Izložba radova nastalih u zatvorima",
+      "link": "https://www.dubrovniknet.hr/izlozba-radova-nastalih-u-zatvorima/",
+      "source": "DubrovnikNet",
+      "sourceHome": "https://www.dubrovniknet.hr",
+      "publishedAt": "2026-12-05T05:55:07.000Z",
+      "summary": "Otvorenje izložbe radova nastalih u okviru programa „Pitanje kulture III” će se održati u ponedjeljak, 7. prosinca 2026. u 10 sati, u Centru za djecu, mlade i obitelj Dubrovnik, Ulica…",
+      "image": ""
+    },
+    {
+      "title": "Za koncert duhovne glazbe „Mreža ljubavi“ ulaznice su u prodaji",
+      "link": "https://www.dubrovniknet.hr/za-koncert-duhovne-glazbe-mreza-ljubavi-ulaznice-su-u-prodaji/",
+      "source": "DubrovnikNet",
+      "sourceHome": "https://www.dubrovniknet.hr",
+      "publishedAt": "2026-12-05T05:51:22.000Z",
+      "summary": "U prodaji su ulaznice za donacijski koncert duhovne glazbe „Mreža ljubavi“,koji će se održati 3. siječnja 2027. u Sportskoj dvorani u Gospinom polju s početkom u 19:30 sati. Na pozornici će…",
+      "image": ""
+    },
     {
       "title": "FOTO/ VIDEO: Koncert Klape Intrade na Adventu na Vojnoviću",
       "link": "https://www.dubrovniknet.hr/foto-video-koncert-klape-intrade-na-adventu-na-vojnovicu/",
@@ -56,171 +218,51 @@
       "publishedAt": "2026-12-04T19:47:33.000Z",
       "summary": "Deutsche Welle predstavio Dubrovnik kao primjer dobre prakse u razvoju zelenog i pametnog turizma Dubrovnik i finski Tampere u fokusu su novog članka uglednog međunarodnog medija Deutsche…",
       "image": "https://www.dubrovnik.hr/uploads/1796394208.png"
-    },
-    {
-      "title": "Ove su ulice u subotu bez vode",
-      "link": "https://www.dubrovniknet.hr/ove-su-ulice-u-subotu-bez-vode/",
-      "source": "DubrovnikNet",
-      "sourceHome": "https://www.dubrovniknet.hr",
-      "publishedAt": "2026-12-04T19:36:19.000Z",
-      "summary": "“Zbog radova na vodoopskrbnoj mreži 5. prosinca bez vode će biti kućni broj 1 u Ulici Vladimira Nazora i INA pod dubom u vremenu od 8.30 do 14.00 sati”. Objava Ove su ulice u subotu bez…",
-      "image": ""
-    },
-    {
-      "title": "Matušić: ‘Voda koju u gradu pijemo je jako dobra, ona u bocama je gora’",
-      "link": "https://dulist.hr/matusic-voda-koju-u-gradu-pijemo-je-jako-dobra-ona-u-bocama-je-gora/1060991/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-12-04T19:35:09.000Z",
-      "summary": "Voda koju u gradu pijemo je jako dobra, ja je osobno pijem i dao Bog sreće da je i drugi piju, da ne kupuju vodu u bocama. Ta je voda u bocama gora – rekao je predsjednik Uprave Vodovoda…",
-      "image": ""
-    },
-    {
-      "title": "Uz Dan dubrovačkih branitelja Stradun osvijetljen u motivu zastave Hrvatske",
-      "link": "https://www.dubrovniknet.hr/uz-dan-dubrovackih-branitelja-stradun-osvijetljen-u-motivu-zastave-hrvatske/",
-      "source": "DubrovnikNet",
-      "sourceHome": "https://www.dubrovniknet.hr",
-      "publishedAt": "2026-12-04T19:26:36.000Z",
-      "summary": "“Povodom Dana dubrovačkih branitelja Stradun će ove godine biti na poseban način osvijetljen”, u objavi na društvenim mrežama napisao je gradonačelnik Mato Franković. Objava Uz Dan…",
-      "image": ""
-    },
-    {
-      "title": "Cavtat domaćin regate „Kup Cavtatske luke 2026“: U akvatoriju će se natjecati i jedriličari iz Dalmacije",
-      "link": "https://dulist.hr/cavtat-domacin-regate-kup-cavtatske-luke-2026-u-akvatoriju-ce-se-natjecati-i-jedrilicari-iz-dalmacije/1060637/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-12-04T19:20:00.000Z",
-      "summary": "Akvatorij Cavtata ove će subote, 5. prosinca, biti domaćin regate „Kup Cavtatske luke 2026“, koju organizira Jedriličarski klub Cavtat. Natjecanje u klasi Dragon Force 65 okupit će…",
-      "image": ""
-    },
-    {
-      "title": "PO MJERI GRAĐANA Tjedni pregled gradskih projekata",
-      "link": "https://dulist.hr/po-mjeri-gradana-tjedni-pregled-gradskih-projekata-343/1060876/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-12-04T18:53:00.000Z",
-      "summary": "MONTOVJERNA – BATALA Gradi se novi sustav oborinske odvodnje, obnavlja komunalna infrastruktura U tijeku je realizacija značajnog infrastrukturnog projekta izgradnje oko 800 metara novog…",
-      "image": "https://cdn.dulist.hr/wp-content/uploads/2026/12/montovjerna-batala-radovi-1.jpg"
-    },
-    {
-      "title": "Velika umjetnost u malom formatu: šesta Međunarodna izložba minijatura Dubrovačkih knjižnica",
-      "link": "https://www.dubrovniknet.hr/velika-umjetnost-u-malom-formatu-sesta-medunarodna-izlozba-minijatura-dubrovackih-knjiznica/",
-      "source": "DubrovnikNet",
-      "sourceHome": "https://www.dubrovniknet.hr",
-      "publishedAt": "2026-12-04T18:21:25.000Z",
-      "summary": "U sklopu ovogodišnjeg programa Advent u Gradu Dubrovačke knjižnice šestu godinu zaredom organiziraju tradicionalnu Međunarodnu izložbu minijatura čije će se otvorenje održati u ponedjeljak…",
-      "image": ""
-    },
-    {
-      "title": "Oliverove pjesme, Giuliano, Matija Cvek i bogat adventski program: Evo što vas očekuje u drugom tjednu Adventa u Gradu",
-      "link": "https://dulist.hr/oliverove-pjesme-giuliano-matija-cvek-i-bogat-adventski-program-evo-sto-vas-ocekuje-u-drugom-tjednu-adventa-u-gradu/1060644/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-12-04T18:19:00.000Z",
-      "summary": "Koncerti poznatih glazbenih imena, dječje predstave, kreativne radionice, izložbe, klizanje i brojni drugi sadržaji obilježit će drugi tjedan Adventa u Gradu. Dubrovnik i ove godine donosi…",
-      "image": ""
-    },
-    {
-      "title": "LIBERTAS Vijećnici traže povratak starih linija, Milković: ‘Idemo malim koracima’",
-      "link": "https://dulist.hr/libertas-vijecnici-traze-povratak-starih-linija-milkovic-idemo-malim-koracima/1060935/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-12-04T18:15:43.000Z",
-      "summary": "Libertas više nema problema s nedostatkom vozača, a s trenutačnih 196 vozača i još četvoricom na obuci stvorili su se preduvjeti za postupno vraćanje pojedinih autobusnih linija. Istaknuo…",
-      "image": ""
-    },
-    {
-      "title": "(FOTO) U Muzeju Domovinskog rata otvorena izložba o obrani Dubrovnika, predstavljena i monografija ‘1995.’",
-      "link": "https://dulist.hr/foto-u-muzeju-domovinskog-rata-otvorena-izlozba-o-obrani-dubrovnika-predstavljena-i-monografija-1995/1060929/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-12-04T17:49:21.000Z",
-      "summary": "U sklopu obilježavanja 35. obljetnice obrane Dubrovnika i Dana dubrovačkih branitelja, u Muzeju Domovinskog rata otvorena je tematska izložba ‘Dubrovnik – studeni, prosinac 1991. – obrana…",
-      "image": "https://video.dulist.hr/c5fb3649-7ca7-415c-a3d0-c15f9bab98b8/play_720p.mp4"
-    },
-    {
-      "title": "Gdje ove godine na konavosku zelenu menestru? Šest domaćinstava otvara svoja vrata",
-      "link": "https://www.dubrovniknet.hr/gdje-ove-godine-na-konavosku-zelenu-menestru-sest-domacinstava-otvara-svoja-vrata/",
-      "source": "DubrovnikNet",
-      "sourceHome": "https://www.dubrovniknet.hr",
-      "publishedAt": "2026-12-04T17:46:25.000Z",
-      "summary": "Od 18. do 20. prosinca, u sklopu 19. Mirisa Božića u Konavlima, šest konavoskih domaćinstava na svojim će trpezama ponuditi jedno od najpoznatijih tradicijskih jela dubrovačkoga kraja –…",
-      "image": ""
-    },
-    {
-      "title": "DUBROVNIK FASHION BALL Na aukciji glamurozna haljina Andree Zvono s čipkom i kristalima",
-      "link": "https://www.dubrovniknet.hr/dubrovnik-fashion-ball-na-aukciji-glamurozna-haljina-andree-zvono-s-cipkom-i-kristalima/",
-      "source": "DubrovnikNet",
-      "sourceHome": "https://www.dubrovniknet.hr",
-      "publishedAt": "2026-12-04T17:46:15.000Z",
-      "summary": "Moda, elegancija i plemenitost ponovno se susreću na jugu Hrvatske. U četvrtak, 10. prosinca 2026. godine, s početkom u 19 sati, prestižni hotel Valamar Lacroma Dubrovnik ugostit će 6…",
-      "image": "https://www.dubrovniknet.hr/wp-content/uploads/2026/12/Andrea-Marcela-5-768x1024.jpg"
-    },
-    {
-      "title": "Deraković: ‘Taj Mahal građen je točno 21 godinu i to je ono gdje se trenutno nalazimo s Grobljem Dubac’",
-      "link": "https://dulist.hr/derakovic-taj-mahal-graden-je-tocno-21-godinu-i-to-je-ono-gdje-se-trenutno-nalazimo-s-grobljem-dubac/1060926/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-12-04T17:41:36.000Z",
-      "summary": "Gradski vijećnik Jasmin Deraković slikovito je opisao koliko traje gradnja Groblja Dubac, usporedivši je s gradnjom nekih od najpoznatijih svjetskih građevina. – Prije dvije tisuće godina…",
-      "image": ""
-    },
-    {
-      "title": "Učenici OŠ Mokošica državni prvaci u judu: Osvojili dva zlata i broncu!",
-      "link": "https://dulist.hr/ucenici-os-mokosica-drzavni-prvaci-u-judu-osvojili-dva-zlata-i-broncu/1060751/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-12-04T17:20:00.000Z",
-      "summary": "Učenici Osnovne škole Mokošica ostvarili su izvanredan uspjeh na Državnom prvenstvu školskih sportskih društava u judu, održanom 1. i 2. prosinca u Opatiji. Osvojili su ekipno prvo mjesto u…",
-      "image": "https://cdn.dulist.hr/wp-content/uploads/2026/12/os-mokosica-judo-1-1200x800.jpeg"
-    },
-    {
-      "title": "„Šapice“ oduševile najmlađe u Kazalištu Marina Držića",
-      "link": "https://dulist.hr/sapice-odusevile-najmlade-u-kazalistu-marina-drzica/1060775/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-12-04T16:49:00.000Z",
-      "summary": "Divnu i poučnu priču o važnosti prijateljstva, tolerancije i prihvaćanja drugih pod nazivom „Šapice“ najmlađa je publika pogledala u četvrtak u Kazalištu Marina Držića. Kroz igru i pjesmu…",
-      "image": "https://cdn.dulist.hr/wp-content/uploads/2026/12/sapice-6.jpg"
-    },
-    {
-      "title": "TKO OD VIJEĆNIKA ODVAJA OTPAD? Potrebica priznao da nije među njima",
-      "link": "https://dulist.hr/tko-od-vijecnika-odvaja-otpad-potrebica-priznao-da-nije-medu-njima/1060923/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-12-04T16:46:40.000Z",
-      "summary": "Predsjednik Gradskog vijeća Marko Potrebica raspravu o poslovanju Čistoće odveo je u drugom smjeru, otvorivši pitanje osobne odgovornosti građana za odvajanje otpada. Upitao je vijećnike…",
-      "image": ""
-    },
-    {
-      "title": "Županijski SDP: Amandmani su nam odbijeni. Umirovljenici, priuštivo stanovanje i vatrogasci ostali bez predložene dodatne potpore",
-      "link": "https://www.dubrovniknet.hr/zupanijski-sdp-amandmani-su-nam-odbijeni-umirovljenici-priustivo-stanovanje-i-vatrogasci-ostali-bez-predlozene-dodatne-potpore/",
-      "source": "DubrovnikNet",
-      "sourceHome": "https://www.dubrovniknet.hr",
-      "publishedAt": "2026-12-04T16:33:19.000Z",
-      "summary": "Klub vijećnika SDP-a u Skupštini DNŽ uputio je priopćenje u kojemu navodi kako su njihovi predloženi amandmani vezani za umirovljenike, vatrogasce i priuštivo stanovanje na sjednici…",
-      "image": ""
-    },
-    {
-      "title": "Mladi policajci pogledali „Zagonetku pobjede” i čuli svjedočanstva heroja obrane Dubrovnika",
-      "link": "https://dulist.hr/mladi-policajci-pogledali-zagonetku-pobjede-i-culi-svjedocanstva-heroja-obrane-dubrovnika/1060411/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-12-04T16:16:00.000Z",
-      "summary": "Kako bi se mladim generacijama približili događaji iz Domovinskog rata i obrana Dubrovnika, u Velikoj vijećnici Općine Župa dubrovačka održana je projekcija dokumentarnog serijala…",
-      "image": "https://cdn.dulist.hr/wp-content/uploads/2026/12/zagonetka-pobjede-1.jpg"
-    },
-    {
-      "title": "ŠTO NAKON GRABOVICE? Gradonačelnik: ‘Vrlo skoro nas čeka taj izazov koji će biti velik, a rješenja nemamo’",
-      "link": "https://dulist.hr/sto-nakon-grabovice-gradonacelnik-vrlo-skoro-nas-ceka-taj-izazov-koji-ce-biti-velik-a-rjesenja-nemamo/1060915/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-12-04T16:11:48.000Z",
-      "summary": "Niska stopa odvajanja otpada, uvođenje sustava otpadomjera, preostali kapaciteti odlagališta Grabovica, ali i rezultati državne revizije bile su teme rasprave o poslovanju Čistoće za 2025…",
-      "image": ""
     }
   ],
   "events": [
+    {
+      "title": "Subotnje zimsko jutro u Dubrovniku",
+      "url": "https://experiencedubrovnik.com/dogadanja/8721-subotnje-zimsko-jutro-u-dubrovniku-20261205-2zBa",
+      "start": "2026-12-05T09:30:00+01:00",
+      "end": "2026-12-05",
+      "category": "Ostala događanja",
+      "venue": "Dubrovnik, TIC Pile",
+      "free": false,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Ostala događanja, Dubrovnik, TIC Pile, 5.12. u 09:30."
+    },
+    {
+      "title": "St. Nicholas Kids Magic – Dolazak sv. Nikole za djecu",
+      "url": "https://experiencedubrovnik.com/dogadanja/8577-st-nicholas-kids-magic-dolazak-sv-nikole-za-djecu",
+      "start": "2026-12-05T10:00:00+01:00",
+      "end": "2026-12-05T12:00:00+01:00",
+      "category": "Ostala događanja",
+      "venue": "Heritage Hotel Lucia",
+      "free": true,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Ostala događanja, Heritage Hotel Lucia, 5.12. u 10:00."
+    },
+    {
+      "title": "STAZOM DEVA - KORAK IZNAD",
+      "url": "https://experiencedubrovnik.com/dogadanja/8717-stazom-deva-korak-iznad",
+      "start": "2026-12-05T11:00:00+01:00",
+      "end": "2026-12-05T13:00:00+01:00",
+      "category": "Sport",
+      "venue": "magistrala - srđ (trail uspon)",
+      "free": false,
+      "price": 30,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Sport, magistrala - srđ (trail uspon), 5.12. u 11:00."
+    },
     {
       "title": "Advent na Vojnoviću",
       "url": "https://experiencedubrovnik.com/dogadanja/8691-advent-na-vojnovicu",
@@ -304,48 +346,6 @@
       "cancelled": false,
       "ongoing": true,
       "summary": "Izložbe, Kontrapogon TUP, 11.9. u 19:00."
-    },
-    {
-      "title": "Subotnje zimsko jutro u Dubrovniku",
-      "url": "https://experiencedubrovnik.com/dogadanja/8721-subotnje-zimsko-jutro-u-dubrovniku-20261205-2zBa",
-      "start": "2026-12-05T09:30:00+01:00",
-      "end": "2026-12-05",
-      "category": "Ostala događanja",
-      "venue": "Dubrovnik, TIC Pile",
-      "free": false,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Ostala događanja, Dubrovnik, TIC Pile, 5.12. u 09:30."
-    },
-    {
-      "title": "St. Nicholas Kids Magic – Dolazak sv. Nikole za djecu",
-      "url": "https://experiencedubrovnik.com/dogadanja/8577-st-nicholas-kids-magic-dolazak-sv-nikole-za-djecu",
-      "start": "2026-12-05T10:00:00+01:00",
-      "end": "2026-12-05T12:00:00+01:00",
-      "category": "Ostala događanja",
-      "venue": "Heritage Hotel Lucia",
-      "free": true,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Ostala događanja, Heritage Hotel Lucia, 5.12. u 10:00."
-    },
-    {
-      "title": "STAZOM DEVA - KORAK IZNAD",
-      "url": "https://experiencedubrovnik.com/dogadanja/8717-stazom-deva-korak-iznad",
-      "start": "2026-12-05T11:00:00+01:00",
-      "end": "2026-12-05T13:00:00+01:00",
-      "category": "Sport",
-      "venue": "magistrala - srđ (trail uspon)",
-      "free": false,
-      "price": 30,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Sport, magistrala - srđ (trail uspon), 5.12. u 11:00."
     },
     {
       "title": "Cvilidreta",
@@ -784,7 +784,7 @@
   ],
   "counts": {
     "total": 24,
-    "today": 0,
+    "today": 18,
     "events": 40,
     "eventsToday": 18
   },
