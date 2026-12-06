@@ -1,8 +1,35 @@
 {
-  "generatedAt": "2026-12-06T11:31:41.485Z",
+  "generatedAt": "2026-12-06T20:00:27.320Z",
   "live": false,
   "club": "HNK Hajduk Split",
   "news": [
+    {
+      "title": "Osijek s igračem manje teško nastradao na Maksimiru, Dinamo utrpao sedam golova",
+      "link": "https://slobodnadalmacija.hr/sport/domaci-nogomet/osijek-s-igracem-manje-tesko-nastradao-na-maksimiru-dinamo-utrpao-sedam-golova-1594334",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-06T19:12:36.000Z",
+      "summary": "U drugom nedjeljnom ogledu 16. kola HNL-a nogometaši Dinama su se na svom maksimirskom stadionu poigrali s Osijekom te su pobijedili s čak 7-0 (3-0). Tom je pobjedom…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/06/32979504.jpg"
+    },
+    {
+      "title": "U četvrtak gostuju na Poljudu protiv Hajduka, a pogledajte kako su danas prošli",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/u-cetvrtak-gostuju-na-poljudu-protiv-hajduka-a-pogledajte-kako-su-danas-prosli-1594304",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-06T15:57:00.000Z",
+      "summary": "Nogometaši Nordsjaellanda, idući protivnici Hajduka u Konferencijskoj ligi, kod kuće su remizirali 0:0 s Lyngbyjem u 17. kolu danskog prvenstva. Domaćini su bili veliki…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/06/32334989.jpg"
+    },
+    {
+      "title": "Gattusa krenulo, opet je najbolji, ali uskoro će ga opasno opaliti po džepu? ‘Pesimist sam. Žele da što više platim‘",
+      "link": "https://slobodnadalmacija.hr/sport/strani-nogomet/gattusa-krenulo-opet-je-najbolji-ali-uskoro-ce-ga-opasno-opaliti-po-dzepu-pesimist-sam-zele-da-sto-vise-platim-1594298",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-06T15:31:00.000Z",
+      "summary": "Gennaro Gattuso (48) pravi je trenerski hit sezone u Europi. Bivši strateg Hajduka s Lazijem drži vrh Serie A s nevjerojatnih 35 od mogućih 39 bodova u 13 kola. Uoči…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/06/30590453.jpg"
+    },
     {
       "title": "U Hajduk je stigao ‘tiho‘, osvojio dva naslova prvaka, a kada su stigli liječnički nalazi, odmah je morao u mirovinu...",
       "link": "https://slobodnadalmacija.hr/sport/hajduk/u-hajduk-je-stigao-tiho-osvojio-dva-naslova-prvaka-a-kada-su-stigli-lijecnicki-nalazi-odmah-je-morao-u-mirovinu-1594196",
@@ -155,33 +182,6 @@
       "publishedAt": "2026-12-04T20:39:00.000Z",
       "summary": "Boro Šekspir. A da udarim glavom o zid, bi li pomoglo – legendarna je izjava Bore Primorca ispred svlačionice „bijelih”, a nakon što je bio tragičar utakmice…",
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/04/32130113.jpg"
-    },
-    {
-      "title": "Spas Poljuda - propast biznisa! Otpadaju hotel s 230 soba i ‘mall‘, Hajduku ‘vise‘ desetci milijuna, evo što je u igri",
-      "link": "https://slobodnadalmacija.hr/split-i-zupanija/split/spas-poljuda-propast-biznisa-otpadaju-hotel-s-230-soba-i-mall-hajduku-vise-desetci-milijuna-evo-sto-je-u-igri-1594026",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-04T18:28:55.000Z",
-      "summary": "Samo za trenutak izgledalo je da su problemi riješeni. To je samo Mišo mogao. Privukao je Plenkovića, Šutu, HNK Hajduk i Torcidu na Poljud. U taj tren kao da se…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/03/32966576.jpg"
-    },
-    {
-      "title": "Hajduk protiv Mladosti iz Ždralova u četvrtfinalu Kupa",
-      "link": "https://hajduk.hr/vijest/hajduk-protiv-mladosti-iz-zdralova-u-cetvrtfinalu-kupa/18752",
-      "source": "hajduk.hr",
-      "official": true,
-      "publishedAt": "2026-12-04T12:58:00.000Z",
-      "summary": "Utakmica će se igrati na Poljudu",
-      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-12-04-23-59-2287-.JPG"
-    },
-    {
-      "title": "Garcia otkrio o igraču Hajduka: ‘Osobno sam tražio da njega zadržimo‘",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/garcia-otkrio-o-igracu-hajduka-osobno-sam-trazio-da-njega-zadrzimo-1593962",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-04T12:49:00.000Z",
-      "summary": "Nogometaši Hajduka u subotu od 18 sati gostuju kod Slaven Belupa, u sklopu 16. kola SuperSport Hrvatske nogometne lige. Bijeli u Koprivnicu putuju kao vodeća momčad…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/04/32923043.jpg"
     }
   ],
   "nextMatch": {
@@ -1060,32 +1060,35 @@
       "name": "hajduk.hr",
       "home": "https://hajduk.hr",
       "ok": true,
-      "count": 35
+      "count": 0
     },
     {
       "name": "Slobodna Dalmacija",
       "home": "https://www.slobodnadalmacija.hr",
       "ok": true,
-      "count": 0,
-      "note": "0 od 50 članaka spominje Hajduk"
+      "count": 3,
+      "note": "3 od 50 članaka spominje Hajduk"
     },
     {
       "name": "hajduk.hr/raspored",
       "home": "https://hajduk.hr/utakmice",
-      "ok": true,
-      "count": 22
+      "ok": false,
+      "count": 0,
+      "error": "GET https://hajduk.hr/json/ova_sezona/raspored.json failed: HTTP 403 Forbidden"
     },
     {
       "name": "hajduk.hr/poredak",
       "home": "https://hajduk.hr/utakmice",
-      "ok": true,
-      "count": 10
+      "ok": false,
+      "count": 0,
+      "error": "GET https://hajduk.hr/json/ova_sezona/prvenstvo_poredak.json failed: HTTP 403 Forbidden"
     },
     {
       "name": "hajduk.hr/strijelci",
       "home": "https://hajduk.hr/utakmice",
-      "ok": true,
-      "count": 22
+      "ok": false,
+      "count": 0,
+      "error": "GET https://hajduk.hr/json/ova_sezona/sve_utakmice.json failed: HTTP 403 Forbidden"
     }
   ]
 }
