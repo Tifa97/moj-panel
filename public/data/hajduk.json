@@ -1,8 +1,26 @@
 {
-  "generatedAt": "2026-12-05T21:25:11.743Z",
+  "generatedAt": "2026-12-06T02:36:13.711Z",
   "live": false,
   "club": "HNK Hajduk Split",
   "news": [
+    {
+      "title": "U Hajduk je stigao ‘tiho‘, osvojio dva naslova prvaka, a kada su stigli liječnički nalazi, odmah je morao u mirovinu...",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/u-hajduk-je-stigao-tiho-osvojio-dva-naslova-prvaka-a-kada-su-stigli-lijecnicki-nalazi-odmah-je-morao-u-mirovinu-1594196",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-05T22:07:56.000Z",
+      "summary": "Nije samo Bori Primorcu 5. 12. rođendan, nego jest još jednom osobitom hajdukovcu, a to je – Dean Računica. Pa ga ovom prigodom pozdravljamo, čestitajući mu 57…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/05/21230900.jpg"
+    },
+    {
+      "title": "Nema kraja! HNS reagirao na udar s Poljuda: ‘Nismo zaprimili službeni zahtjev...‘",
+      "link": "https://slobodnadalmacija.hr/sport/domaci-nogomet/hns-odgovorio-hajduku-i-istri-nismo-zaprimili-sluzbeni-zahtjev-za-odgodu-ni-od-jednog-kluba-1594194",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-05T21:38:00.000Z",
+      "summary": "Povodom odgode dviju utakmica 16. kola SuperSport Hrvatske nogometne lige te priopćenja HNK Hajduk i NK Istra 1961, objavljeno je očitovanje povjerenika za natjecanje…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/05/32974846.png"
+    },
     {
       "title": "Hajduk i Istra prozvali HNS, sada se oglasio Kustić: ‘Žao mi je, ali postoje ljudi koji vode natjecanje...‘",
       "link": "https://slobodnadalmacija.hr/sport/domaci-nogomet/hajduk-i-istra-prozvali-hns-sada-se-oglasio-kustic-zao-mi-je-ali-postoje-ljudi-koji-vode-natjecanje-1594184",
@@ -164,24 +182,6 @@
       "publishedAt": "2026-12-04T12:49:00.000Z",
       "summary": "Nogometaši Hajduka u subotu od 18 sati gostuju kod Slaven Belupa, u sklopu 16. kola SuperSport Hrvatske nogometne lige. Bijeli u Koprivnicu putuju kao vodeća momčad…",
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/04/32923043.jpg"
-    },
-    {
-      "title": "Svi gade splitski Advent, a hvale zagrebački? Otiša san u metropolu, kad ono...; bezvezarija, dosada...",
-      "link": "https://slobodnadalmacija.hr/split-i-zupanija/split/svi-gade-splitski-advent-a-hvale-zagrebacki-otisa-san-u-metropolu-kad-ono-bezvezarija-dosada-1593954",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-04T12:25:36.000Z",
-      "summary": "Tema ove sedmice bit će Poljud, odnosno obnova, rekonstrukcija, sanacija ili šta već, najpoznatijega i najvridnijega hrvatskoga stadiona. Ali to je ćorak. Osim šta je…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/02/32948159.jpg"
-    },
-    {
-      "title": "Hajduk II gostuje u Vodicama, četiri utakmice mlađih selekcija na Poljudu",
-      "link": "https://hajduk.hr/vijest/hajduk-ii-gostuje-u-vodicama-cetiri-utakmice-mladih-selekcija-na-poljudu/18751",
-      "source": "hajduk.hr",
-      "official": true,
-      "publishedAt": "2026-12-04T12:09:00.000Z",
-      "summary": "Pioniri i kadeti II dočekuju Solin",
-      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-12-04-14-15-5537-.jpg"
     }
   ],
   "nextMatch": {
@@ -1066,8 +1066,8 @@
       "name": "Slobodna Dalmacija",
       "home": "https://www.slobodnadalmacija.hr",
       "ok": true,
-      "count": 7,
-      "note": "7 od 50 članaka spominje Hajduk"
+      "count": 9,
+      "note": "9 od 50 članaka spominje Hajduk"
     },
     {
       "name": "hajduk.hr/raspored",
