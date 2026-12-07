@@ -1,8 +1,26 @@
 {
-  "generatedAt": "2026-12-06T20:00:27.320Z",
+  "generatedAt": "2026-12-07T01:58:57.270Z",
   "live": false,
   "club": "HNK Hajduk Split",
   "news": [
+    {
+      "title": "Dinamo se približio, ali Hajdukov rekord nije srušio! Pamti se deset komada...",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/dinamo-se-priblizio-ali-hajdukov-rekord-nije-srusio-pamti-se-deset-komada-1594355",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-06T21:50:00.000Z",
+      "summary": "Gledajući kako Dinamo trpa balune u mrežu Osijeka i kad je relativno rano sredinom drugog dijela bilo već 7:0, pomislismo da je u opasnosti rekord, da će Dinamo srušiti…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/06/32980085.jpg"
+    },
+    {
+      "title": "Trener Osijeka: ‘Sudac nas je uništio, bili smo bolji od Dinama!‘",
+      "link": "https://slobodnadalmacija.hr/sport/domaci-nogomet/trener-osijeka-sudac-nas-je-unistio-bili-smo-bolji-od-dinama-1594351",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-06T20:43:44.000Z",
+      "summary": "Dinamo je s nestvarnih 7:0 svladao Osijek u 16. kolu HNL-a i preuzeo prvo mjesto na prvenstvenoj ljestvici. Dva pogotka Belje, dva pogotka Topića i po jedan pogodak…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/06/32979641.jpg"
+    },
     {
       "title": "Osijek s igračem manje teško nastradao na Maksimiru, Dinamo utrpao sedam golova",
       "link": "https://slobodnadalmacija.hr/sport/domaci-nogomet/osijek-s-igracem-manje-tesko-nastradao-na-maksimiru-dinamo-utrpao-sedam-golova-1594334",
@@ -29,6 +47,15 @@
       "publishedAt": "2026-12-06T15:31:00.000Z",
       "summary": "Gennaro Gattuso (48) pravi je trenerski hit sezone u Europi. Bivši strateg Hajduka s Lazijem drži vrh Serie A s nevjerojatnih 35 od mogućih 39 bodova u 13 kola. Uoči…",
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/06/30590453.jpg"
+    },
+    {
+      "title": "Visoke pobjede kadeta i juniora protiv Lučkog ...",
+      "link": "https://hajduk.hr/vijest/visoke-pobjede-kadeta-i-juniora-protiv-luckog--/18756",
+      "source": "hajduk.hr",
+      "official": true,
+      "publishedAt": "2026-12-06T13:33:00.000Z",
+      "summary": "Hat trick Ercegovića",
+      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-12-06-16-24-3533-.jpg"
     },
     {
       "title": "U Hajduk je stigao ‘tiho‘, osvojio dva naslova prvaka, a kada su stigli liječnički nalazi, odmah je morao u mirovinu...",
@@ -139,6 +166,15 @@
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/05/32971448.jpg"
     },
     {
+      "title": "Odgođeno odigravanje utakmice Slaven Belupo - Hajduk",
+      "link": "https://hajduk.hr/vijest/odgodeno-odigravanje-utakmice-slaven-belupo--hajduk/18755",
+      "source": "hajduk.hr",
+      "official": true,
+      "publishedAt": "2026-12-05T11:58:00.000Z",
+      "summary": "Novi termin odigravanja bit će određen naknadno",
+      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-12-05-19-59-1314-.jpeg"
+    },
+    {
       "title": "Dok se čeka odluka u Koprivnici, oglasio se i Rudeš: ‘Dajemo sve od sebe‘",
       "link": "https://slobodnadalmacija.hr/sport/domaci-nogomet/dok-se-ceka-odluka-u-koprivnici-oglasio-se-i-rudes-dajemo-sve-od-sebe-1594113",
       "source": "Slobodna Dalmacija",
@@ -146,42 +182,6 @@
       "publishedAt": "2026-12-05T11:52:00.000Z",
       "summary": "Dok se čeka odluka hoće li se igrati utakmica u Koprivnici, Slaven Belupo - Hajduk, oglasio se i NK Rudeš koji u 16. kolu HNL-a u Velikoj Gorici dočekuje Istru 1961…",
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/05/32971253.jpg"
-    },
-    {
-      "title": "Hajdukov će privremeni stadion nacrtati tvrtka koja radi i projekt za kamp HNS-a",
-      "link": "https://slobodnadalmacija.hr/split-i-zupanija/split/gotovo-je-projekt-za-splitski-stadion-dobila-firma-koja-crta-i-kamp-hns-a-je-li-ovo-hajdukov-privremeni-dom-1593784",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-05T10:15:00.000Z",
-      "summary": "Poznato je tko je pobijedio na natječaju za izrada projektno-tehničke dokumentacije za uređenje Športskog centra Park mladeži. Riječ je o uređenju stadiona koji bi…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/03/32962562.jpg"
-    },
-    {
-      "title": "Pioniri i kadeti II uvjerljivi protiv Solina",
-      "link": "https://hajduk.hr/vijest/pioniri-i-kadeti-ii-uvjerljivi-protiv-solina/18753",
-      "source": "hajduk.hr",
-      "official": true,
-      "publishedAt": "2026-12-05T09:48:00.000Z",
-      "summary": "Kadeti su postigli sedam pogodaka",
-      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-12-05-13-18-2710-.jpg"
-    },
-    {
-      "title": "Hajduk brani vrh u Koprivnici, Garcia neće puno eksperimentirati. Utakmica upitna, čeka se odluka",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/hajduk-brani-vrh-u-koprivnici-garcia-nece-puno-eksperimentirati-utakmica-upitna-1594090",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-05T09:38:00.000Z",
-      "summary": "Nogometaši Hajduka u subotu od 18 sati gostuju u Koprivnici kod Slaven Belupa u sklopu 16. kola SuperSport Hrvatske nogometne lige. Riječ je o ogledu vodeće i…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/04/32944099.jpg"
-    },
-    {
-      "title": "Hajdukologija: Znate li tko je Pluton i Šekspir, a povezao je i Fabjana i Luku Kaliternu?",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/hajdukologija-znate-li-tko-je-pluton-i-sekspir-a-povezao-je-i-fabjana-i-luku-kaliternu-1594044",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-04T20:39:00.000Z",
-      "summary": "Boro Šekspir. A da udarim glavom o zid, bi li pomoglo – legendarna je izjava Bore Primorca ispred svlačionice „bijelih”, a nakon što je bio tragičar utakmice…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/04/32130113.jpg"
     }
   ],
   "nextMatch": {
@@ -682,6 +682,19 @@
   "standings": [
     {
       "position": 1,
+      "club": "Dinamo (Z)",
+      "played": 16,
+      "won": 12,
+      "drawn": 1,
+      "lost": 3,
+      "goalsFor": 43,
+      "goalsAgainst": 18,
+      "goalDiff": 25,
+      "points": 37,
+      "isHajduk": false
+    },
+    {
+      "position": 2,
       "club": "Hajduk",
       "played": 15,
       "won": 11,
@@ -694,33 +707,33 @@
       "isHajduk": true
     },
     {
-      "position": 2,
-      "club": "Dinamo (Z)",
-      "played": 14,
-      "won": 10,
-      "drawn": 1,
-      "lost": 3,
-      "goalsFor": 34,
-      "goalsAgainst": 17,
-      "goalDiff": 17,
-      "points": 31,
-      "isHajduk": false
-    },
-    {
       "position": 3,
-      "club": "Osijek",
-      "played": 15,
-      "won": 7,
-      "drawn": 2,
-      "lost": 6,
-      "goalsFor": 23,
-      "goalsAgainst": 19,
+      "club": "Varaždin",
+      "played": 16,
+      "won": 6,
+      "drawn": 5,
+      "lost": 5,
+      "goalsFor": 20,
+      "goalsAgainst": 16,
       "goalDiff": 4,
       "points": 23,
       "isHajduk": false
     },
     {
       "position": 4,
+      "club": "Osijek",
+      "played": 16,
+      "won": 7,
+      "drawn": 2,
+      "lost": 7,
+      "goalsFor": 23,
+      "goalsAgainst": 26,
+      "goalDiff": -3,
+      "points": 23,
+      "isHajduk": false
+    },
+    {
+      "position": 5,
       "club": "Istra 1961",
       "played": 15,
       "won": 6,
@@ -733,28 +746,15 @@
       "isHajduk": false
     },
     {
-      "position": 5,
-      "club": "Varaždin",
-      "played": 15,
-      "won": 6,
-      "drawn": 4,
-      "lost": 5,
-      "goalsFor": 20,
-      "goalsAgainst": 16,
-      "goalDiff": 4,
-      "points": 22,
-      "isHajduk": false
-    },
-    {
       "position": 6,
       "club": "Rijeka",
-      "played": 14,
+      "played": 15,
       "won": 6,
       "drawn": 3,
-      "lost": 5,
-      "goalsFor": 21,
-      "goalsAgainst": 19,
-      "goalDiff": 2,
+      "lost": 6,
+      "goalsFor": 22,
+      "goalsAgainst": 21,
+      "goalDiff": 1,
       "points": 21,
       "isHajduk": false
     },
@@ -800,14 +800,14 @@
     {
       "position": 10,
       "club": "Gorica",
-      "played": 15,
+      "played": 16,
       "won": 1,
-      "drawn": 4,
+      "drawn": 5,
       "lost": 10,
       "goalsFor": 10,
       "goalsAgainst": 30,
       "goalDiff": -20,
-      "points": 7,
+      "points": 8,
       "isHajduk": false
     }
   ],
@@ -1060,7 +1060,7 @@
       "name": "hajduk.hr",
       "home": "https://hajduk.hr",
       "ok": true,
-      "count": 0
+      "count": 35
     },
     {
       "name": "Slobodna Dalmacija",
@@ -1072,23 +1072,20 @@
     {
       "name": "hajduk.hr/raspored",
       "home": "https://hajduk.hr/utakmice",
-      "ok": false,
-      "count": 0,
-      "error": "GET https://hajduk.hr/json/ova_sezona/raspored.json failed: HTTP 403 Forbidden"
+      "ok": true,
+      "count": 22
     },
     {
       "name": "hajduk.hr/poredak",
       "home": "https://hajduk.hr/utakmice",
-      "ok": false,
-      "count": 0,
-      "error": "GET https://hajduk.hr/json/ova_sezona/prvenstvo_poredak.json failed: HTTP 403 Forbidden"
+      "ok": true,
+      "count": 10
     },
     {
       "name": "hajduk.hr/strijelci",
       "home": "https://hajduk.hr/utakmice",
-      "ok": false,
-      "count": 0,
-      "error": "GET https://hajduk.hr/json/ova_sezona/sve_utakmice.json failed: HTTP 403 Forbidden"
+      "ok": true,
+      "count": 22
     }
   ]
 }
