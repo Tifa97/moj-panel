@@ -1,8 +1,35 @@
 {
-  "generatedAt": "2026-12-07T01:58:57.270Z",
+  "generatedAt": "2026-12-07T11:20:46.601Z",
   "live": false,
   "club": "HNK Hajduk Split",
   "news": [
+    {
+      "title": "Oglasili se iz Slaven Belupa, evo što će biti s ulaznicama za odgođenu utakmicu s Hajdukom",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/oglasili-se-iz-slaven-belupa-evo-sto-ce-biti-s-ulaznicama-za-odgodenu-utakmicu-s-hajdukom-1594409",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-07T10:38:19.000Z",
+      "summary": "Slaven Belupo je putem društvenih mreža najavio da će kupcima ulaznica za odgođenu utakmicu protiv Hajduka vratiti novac. Susret 16. kola HNL-a između Slavena i Hajduka…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/07/32983324.png"
+    },
+    {
+      "title": "U prodaji ulaznice za utakmicu Hajduk - Rijeka",
+      "link": "https://hajduk.hr/vijest/u-prodaji-ulaznice-za-utakmicu-hajduk--rijeka/18757",
+      "source": "hajduk.hr",
+      "official": true,
+      "publishedAt": "2026-12-07T09:07:00.000Z",
+      "summary": "Utakmica 17. kola SuperSport HNL igra se u nedjelju s početkom u 15 sati",
+      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-12-07-11-10-2104-.jpg"
+    },
+    {
+      "title": "‘Ljudi lete na mjesec, a mi osam godina ne možemo napraviti kotlovnicu! Sve je jasno...‘",
+      "link": "https://slobodnadalmacija.hr/sport/domaci-nogomet/ljudi-lete-na-mjesec-a-mi-osam-godina-ne-mozemo-napraviti-kotlovnicu-sve-je-jasno-1594370",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-07T07:16:15.000Z",
+      "summary": "Kotlovnice su tijekom proteklog vikenda postale glavna tema kola u Hrvatskoj. Naime, razlog tome su dvije subotnje otkazane utakmice u Velikoj Gorici (Rudeš - Istra) i…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/07/32982815.png"
+    },
     {
       "title": "Dinamo se približio, ali Hajdukov rekord nije srušio! Pamti se deset komada...",
       "link": "https://slobodnadalmacija.hr/sport/hajduk/dinamo-se-priblizio-ali-hajdukov-rekord-nije-srusio-pamti-se-deset-komada-1594355",
@@ -155,33 +182,6 @@
       "publishedAt": "2026-12-05T12:44:00.000Z",
       "summary": "Utakmica 16. kola SHNL-a između Slaven Belupa i Hajduka, koja se trebala igrati u 18 sati, odgođena je zbog zaleđenog terena i niskih temperatura u Koprivnici. Sudac…",
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/05/32971475.jpg"
-    },
-    {
-      "title": "Pala odluka u Koprivnici, odgođena utakmica Slaven Belupo - Hajduk. Evo detalja",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/odgada-se-utakmica-hajduka-pogledajte-kako-izgleda-teren-u-koprivnici-evo-kad-ce-donijeti-odluku-1594080",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-05T12:29:00.000Z",
-      "summary": "Pala je odluka u Koprivnici. Nakon što su glavni sudac i delegat utakmice, u pratnji predstavnika klubova i kapetana obiju momčadi, pregledali teren, odlučeno je da se…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/05/32971448.jpg"
-    },
-    {
-      "title": "Odgođeno odigravanje utakmice Slaven Belupo - Hajduk",
-      "link": "https://hajduk.hr/vijest/odgodeno-odigravanje-utakmice-slaven-belupo--hajduk/18755",
-      "source": "hajduk.hr",
-      "official": true,
-      "publishedAt": "2026-12-05T11:58:00.000Z",
-      "summary": "Novi termin odigravanja bit će određen naknadno",
-      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-12-05-19-59-1314-.jpeg"
-    },
-    {
-      "title": "Dok se čeka odluka u Koprivnici, oglasio se i Rudeš: ‘Dajemo sve od sebe‘",
-      "link": "https://slobodnadalmacija.hr/sport/domaci-nogomet/dok-se-ceka-odluka-u-koprivnici-oglasio-se-i-rudes-dajemo-sve-od-sebe-1594113",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-05T11:52:00.000Z",
-      "summary": "Dok se čeka odluka hoće li se igrati utakmica u Koprivnici, Slaven Belupo - Hajduk, oglasio se i NK Rudeš koji u 16. kolu HNL-a u Velikoj Gorici dočekuje Istru 1961…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/05/32971253.jpg"
     }
   ],
   "nextMatch": {
@@ -1066,8 +1066,8 @@
       "name": "Slobodna Dalmacija",
       "home": "https://www.slobodnadalmacija.hr",
       "ok": true,
-      "count": 3,
-      "note": "3 od 50 članaka spominje Hajduk"
+      "count": 2,
+      "note": "2 od 50 članaka spominje Hajduk"
     },
     {
       "name": "hajduk.hr/raspored",
