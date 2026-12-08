@@ -1,8 +1,17 @@
 {
-  "generatedAt": "2026-12-08T00:41:35.851Z",
+  "generatedAt": "2026-12-08T11:42:01.329Z",
   "live": false,
   "club": "HNK Hajduk Split",
   "news": [
+    {
+      "title": "Hajduk pred ključnom europskom utakmicom, određen je sudac za susret na Poljudu",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/hajduk-pred-kljucnom-europskom-utakmicom-odreden-je-sudac-za-susret-na-poljudu-1594584",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-08T10:37:15.000Z",
+      "summary": "Određen je sudac za utakmicu Hajduka u Konferencijskoj ligi. U petom kolu, s početkom u 21 sat, Hajduk na Poljudu dočekuje danski Nordsjaelland. Utakmicu će suditi…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/08/32928516.jpg"
+    },
     {
       "title": "Hajduku na putu do europskog proljeća stoji klub sa zanimljivom pričom, prava prekretnica dogodila im se izvan terena",
       "link": "https://slobodnadalmacija.hr/sport/hajduk/hajduku-na-putu-do-europskog-proljeca-stoji-klub-sa-zanimljivom-pricom-prava-prekretnica-dogodila-im-se-izvan-terena-1594523",
@@ -173,15 +182,6 @@
       "publishedAt": "2026-12-05T17:56:00.000Z",
       "summary": "Nakon što je odgođena utakmica Slavena i Hajduka, ista odluka donesena je i za susret Rudeša i Istre. No ta je utakmica odgođena pola sata prije početka. Sada se o svemu…",
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/05/32932676.jpg"
-    },
-    {
-      "title": "Hajdukovi navijači ‘probili‘ zbog odgode utakmice: ‘Treba vas izbaciti iz Prve lige! Čestitke HNS-u...‘",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/hajdukovi-navijaci-probili-zbog-odgode-utakmice-treba-vas-izbaciti-iz-prve-lige-cestitke-hns-u-1594169",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-05T17:08:00.000Z",
-      "summary": "Utakmica 16. kola SHNL-a između Slaven Belupa i Hajduka, koja se trebala igrati večeras u 18 sati, odgođena je za neki drugi termin, objavljeno je na službenim…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/05/31543689.jpg"
     }
   ],
   "nextMatch": {
@@ -1066,8 +1066,8 @@
       "name": "Slobodna Dalmacija",
       "home": "https://www.slobodnadalmacija.hr",
       "ok": true,
-      "count": 3,
-      "note": "3 od 50 članaka spominje Hajduk"
+      "count": 1,
+      "note": "1 od 50 članaka spominje Hajduk"
     },
     {
       "name": "hajduk.hr/raspored",
