@@ -1,8 +1,62 @@
 {
-  "generatedAt": "2026-12-09T07:50:27.865Z",
+  "generatedAt": "2026-12-09T23:11:15.599Z",
   "live": false,
   "club": "HNK Hajduk Split",
   "news": [
+    {
+      "title": "Prosinac je pun uspomena na velike utakmice Hajduka, a devetoga je baš gostovala Valencia...",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/prosinac-je-pun-uspomena-na-velike-utakmice-hajduka-a-devetoga-je-bas-gostovala-valencia-1594897",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-09T21:15:00.000Z",
+      "summary": "Kako je ono maser nogometaša Hajduka barba Božo Soldo rekao na poluvremenu protiv Valencije? Ne, pardon, prvo ćemo citirati barba Biću, trenera Antu Mladinića. Šef se…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/09/31860925.jpg"
+    },
+    {
+      "title": "Malonogometni turnir četiri kafića neće se održati ove godine, hajdukovci dobili zabranu nastupa na turnirima",
+      "link": "https://slobodnadalmacija.hr/sport/ostalo/malonogometni-turnir-cetiri-kafica-nece-se-odrzati-ove-godine-livaja-i-ekipa-dobili-zabranu-nastupa-1594893",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-09T20:51:00.000Z",
+      "summary": "Bliži nam se Božić. Adventi na sve strane. Fritule, kobasice, kuhano i ostale delicije... Koncerti. Puno njih. Nema čega nema. Pustih događanja gdje god se okreneš…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/09/30803404.jpg"
+    },
+    {
+      "title": "Trener Gonzalo Garcia i Michele Šego uoči utakmice Hajduk - Nordsjælland",
+      "link": "https://hajduk.hr/vijest/trener-gonzalo-garcia-i-michele-sego-uoci-utakmice-hajduk--nordsjaelland/18761",
+      "source": "hajduk.hr",
+      "official": true,
+      "publishedAt": "2026-12-09T20:34:00.000Z",
+      "summary": "Konferencija za medije uoči 5. utakmice ligaške faze Konferencijske lige",
+      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-12-09-22-43-2658-.JPG"
+    },
+    {
+      "title": "Garcia i Šego najavili novi dvoboj Hajduka: ‘Možda su jedni od najjačih protiv kojih smo dosad igrali u Europi‘",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/garcia-i-sego-najavljuju-novi-europski-dvoboj-hajduka-na-poljud-dolazi-danska-momcad-1594867",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-09T17:35:00.000Z",
+      "summary": "Hajduk će na Poljudu u 5. kolu Konferencijske lige (četvrtak, 21 sat) igrati protiv danskog Nordsjaellanda. Dvoboj s trenutno četvrtoplasiranom momčadi danskog prvenstva…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/09/32923138.jpg"
+    },
+    {
+      "title": "Danci najavili gostovanje na Poljudu, kapetan ima posebnu želju: ‘Nadamo se utakmici s puno golova, samo...‘",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/danci-najavili-gostovanje-na-poljudu-kapetan-ima-posebnu-zelju-nadamo-se-utakmici-s-puno-golova-samo-1594852",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-09T15:53:00.000Z",
+      "summary": "Hajduk će ugostiti Nordsjaelland u 5. kolu Konferencijske lige. Danska momčad zauzima trenutno 20. mjesto s pet bodova u ligaškoj fazi KL-a, a utakmicu u Splitu najavili…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/09/32984759.jpg"
+    },
+    {
+      "title": "Obavijest navijačima Hajduka za utakmicu Hajduk - Nordsjælland",
+      "link": "https://hajduk.hr/vijest/obavijest-navijacima-hajduka-za-utakmicu-hajduk--nordsjaelland/18760",
+      "source": "hajduk.hr",
+      "official": true,
+      "publishedAt": "2026-12-09T13:45:00.000Z",
+      "summary": "Molimo sve navijače da se ponašaju korektno kako bi utakmica protekla u pozitivnoj atmosferi...s",
+      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-12-09-15-45-5563-.jpg"
+    },
     {
       "title": "Hajdukologija: prije 30 godina debitirao je Zvonimir Deranja za Hajduk u Puli",
       "link": "https://slobodnadalmacija.hr/sport/hajduk/hajdukologija-prije-30-godina-debitirao-je-zvonimir-deranja-za-hajduk-u-puli-1594714",
@@ -38,6 +92,15 @@
       "publishedAt": "2026-12-08T10:37:15.000Z",
       "summary": "Određen je sudac za utakmicu Hajduka u Konferencijskoj ligi. U petom kolu, s početkom u 21 sat, Hajduk na Poljudu dočekuje danski Nordsjaelland. Utakmicu će suditi…",
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/08/32928516.jpg"
+    },
+    {
+      "title": "Hajduk u četvrtak igra protiv Nordsjællanda na Poljudu",
+      "link": "https://hajduk.hr/vijest/hajduk-u-cetvrtak-igra-protiv-nordsjaellanda-na-poljudu/18759",
+      "source": "hajduk.hr",
+      "official": true,
+      "publishedAt": "2026-12-08T10:02:00.000Z",
+      "summary": "Utakmica 5. kola ligaške faze Konferencijske lige",
+      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-12-08-12-05-8654-.jpg"
     },
     {
       "title": "Hajduku na putu do europskog proljeća stoji klub sa zanimljivom pričom, prava prekretnica dogodila im se izvan terena",
@@ -119,69 +182,6 @@
       "publishedAt": "2026-12-06T20:43:44.000Z",
       "summary": "Dinamo je s nestvarnih 7:0 svladao Osijek u 16. kolu HNL-a i preuzeo prvo mjesto na prvenstvenoj ljestvici. Dva pogotka Belje, dva pogotka Topića i po jedan pogodak…",
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/06/32979641.jpg"
-    },
-    {
-      "title": "Osijek s igračem manje teško nastradao na Maksimiru, Dinamo utrpao sedam golova",
-      "link": "https://slobodnadalmacija.hr/sport/domaci-nogomet/osijek-s-igracem-manje-tesko-nastradao-na-maksimiru-dinamo-utrpao-sedam-golova-1594334",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-06T19:12:36.000Z",
-      "summary": "U drugom nedjeljnom ogledu 16. kola HNL-a nogometaši Dinama su se na svom maksimirskom stadionu poigrali s Osijekom te su pobijedili s čak 7-0 (3-0). Tom je pobjedom…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/06/32979504.jpg"
-    },
-    {
-      "title": "U četvrtak gostuju na Poljudu protiv Hajduka, a pogledajte kako su danas prošli",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/u-cetvrtak-gostuju-na-poljudu-protiv-hajduka-a-pogledajte-kako-su-danas-prosli-1594304",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-06T15:57:00.000Z",
-      "summary": "Nogometaši Nordsjaellanda, idući protivnici Hajduka u Konferencijskoj ligi, kod kuće su remizirali 0:0 s Lyngbyjem u 17. kolu danskog prvenstva. Domaćini su bili veliki…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/06/32334989.jpg"
-    },
-    {
-      "title": "Gattusa krenulo, opet je najbolji, ali uskoro će ga opasno opaliti po džepu? ‘Pesimist sam. Žele da što više platim‘",
-      "link": "https://slobodnadalmacija.hr/sport/strani-nogomet/gattusa-krenulo-opet-je-najbolji-ali-uskoro-ce-ga-opasno-opaliti-po-dzepu-pesimist-sam-zele-da-sto-vise-platim-1594298",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-06T15:31:00.000Z",
-      "summary": "Gennaro Gattuso (48) pravi je trenerski hit sezone u Europi. Bivši strateg Hajduka s Lazijem drži vrh Serie A s nevjerojatnih 35 od mogućih 39 bodova u 13 kola. Uoči…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/06/30590453.jpg"
-    },
-    {
-      "title": "Visoke pobjede kadeta i juniora protiv Lučkog ...",
-      "link": "https://hajduk.hr/vijest/visoke-pobjede-kadeta-i-juniora-protiv-luckog--/18756",
-      "source": "hajduk.hr",
-      "official": true,
-      "publishedAt": "2026-12-06T13:33:00.000Z",
-      "summary": "Hat trick Ercegovića",
-      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-12-06-16-24-3533-.jpg"
-    },
-    {
-      "title": "U Hajduk je stigao ‘tiho‘, osvojio dva naslova prvaka, a kada su stigli liječnički nalazi, odmah je morao u mirovinu...",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/u-hajduk-je-stigao-tiho-osvojio-dva-naslova-prvaka-a-kada-su-stigli-lijecnicki-nalazi-odmah-je-morao-u-mirovinu-1594196",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-05T22:07:56.000Z",
-      "summary": "Nije samo Bori Primorcu 5. 12. rođendan, nego jest još jednom osobitom hajdukovcu, a to je – Dean Računica. Pa ga ovom prigodom pozdravljamo, čestitajući mu 57…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/05/21230900.jpg"
-    },
-    {
-      "title": "Nema kraja! HNS reagirao na udar s Poljuda: ‘Nismo zaprimili službeni zahtjev...‘",
-      "link": "https://slobodnadalmacija.hr/sport/domaci-nogomet/hns-odgovorio-hajduku-i-istri-nismo-zaprimili-sluzbeni-zahtjev-za-odgodu-ni-od-jednog-kluba-1594194",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-05T21:38:00.000Z",
-      "summary": "Povodom odgode dviju utakmica 16. kola SuperSport Hrvatske nogometne lige te priopćenja HNK Hajduk i NK Istra 1961, objavljeno je očitovanje povjerenika za natjecanje…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/05/32974846.png"
-    },
-    {
-      "title": "Hajduk i Istra prozvali HNS, sada se oglasio Kustić: ‘Žao mi je, ali postoje ljudi koji vode natjecanje...‘",
-      "link": "https://slobodnadalmacija.hr/sport/domaci-nogomet/hajduk-i-istra-prozvali-hns-sada-se-oglasio-kustic-zao-mi-je-ali-postoje-ljudi-koji-vode-natjecanje-1594184",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-05T20:16:40.000Z",
-      "summary": "Dvije utakmice 16. kola SuperSport HNL-a, Slaven Belupo – Hajduk i Rudeš – Istra 1961, odgođene su zbog zaleđenih travnjaka. U Koprivnici je odluka o odgodi donesena…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/05/32141500.jpg"
     }
   ],
   "nextMatch": {
@@ -1066,8 +1066,8 @@
       "name": "Slobodna Dalmacija",
       "home": "https://www.slobodnadalmacija.hr",
       "ok": true,
-      "count": 1,
-      "note": "1 od 50 članaka spominje Hajduk"
+      "count": 4,
+      "note": "4 od 50 članaka spominje Hajduk"
     },
     {
       "name": "hajduk.hr/raspored",
