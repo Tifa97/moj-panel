@@ -1,310 +1,226 @@
 {
-  "generatedAt": "2026-12-10T11:27:42.241Z",
+  "generatedAt": "2026-12-11T04:39:53.579Z",
   "live": false,
   "city": "Dubrovnik",
   "items": [
     {
-      "title": "Mladi Ratnici nanizali šest pobjeda, Ardiaei ima razloga za zadovoljstvo",
-      "link": "https://dulist.hr/mladi-ratnici-nanizali-sest-pobjeda-ardiaei-ima-razloga-za-zadovoljstvo/1062310/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-12-10T11:16:52.000Z",
-      "summary": "Lijepe vijesti stižu iz Rukometnog kluba Ardiaei, čije mlađe kategorije proteklih dana bilježe zapažene rezultate. Mladi Ratnici u osam odigranih susreta upisali su šest pobjeda, jedan remi…",
-      "image": "https://cdn.dulist.hr/wp-content/uploads/2026/12/ardiaei-u-11-grupna.jpg"
-    },
-    {
-      "title": "DALEKO OD DOMOVINE, POD OKRILJEM SVETOG VLAHA Filipinci prvi put slavili misu na svom jeziku",
-      "link": "https://dulist.hr/daleko-od-domovine-pod-okriljem-svetoga-vlaha-filipinci-prvi-put-slavili-misu-na-svom-jeziku/1062240/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-12-10T11:08:00.000Z",
-      "summary": "Filipinska zajednica koja živi u Dubrovniku ispunila je u srijedu, 9. prosinca, do posljednjeg mjesta crkvu sv. Vlaha kako bi prvi put u Dubrovniku sudjelovala na misnom slavlju na…",
-      "image": "https://cdn.dulist.hr/wp-content/uploads/2026/12/misa-filipinci-1.jpg"
-    },
-    {
-      "title": "(VIDEO) Tko bi bio policajac, a tko kriminalac? Igrači Squarea otkrili što bi radili da nisu nogometaši",
-      "link": "https://dulist.hr/video-tko-bi-bio-policajac-a-tko-kriminalac-igraci-squarea-otkrili-sto-bi-radili-da-nisu-nogometasi/1062293/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-12-10T10:49:06.000Z",
-      "summary": "Znamo ih s parketa, po golovima, atraktivnim potezima i obranama, no jeste li se ikada zapitali čime bi se igrači Squarea bavili da nisu u svijetu futsala? U simpatičnom videu objavljenom…",
-      "image": ""
-    },
-    {
-      "title": "IZNAJMLJIVAČI NE ODUSTAJU S PROZIVKAMA Rektor piše Plan, predsjednik Vijeća o njemu odlučuje, a gdje su 503 kreveta Studentskog doma?",
-      "link": "https://dulist.hr/iznajmljivaci-ne-odustaju-s-prozivkama-rektor-pise-plan-predsjednik-vijeca-o-njemu-odlucuje-a-gdje-su-503-kreveta-studentskog-doma/1062225/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-12-10T10:25:00.000Z",
-      "summary": "Udruga ‘Spasimo male obiteljske iznajmljivače’ (SMOi) oglasila se priopćenjem u kojem problematizira institucionalne i gospodarske poveznice autora i donositelja Plana upravljanja…",
-      "image": ""
-    },
-    {
-      "title": "Valentin Dujmović u Abu Dhabiju predstavio Hrvatsku: ‘Voda ne poznaje granice ni sektore’",
-      "link": "https://dulist.hr/valentin-dujmovic-u-abu-dhabiju-predstavio-hrvatsku-voda-ne-poznaje-granice-ni-sektore/1062236/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-12-10T10:01:35.000Z",
-      "summary": "Valentin Dujmović, zamjenik generalnog direktora Hrvatskih voda, danas je na Konferenciji UN-a o vodama u Abu Dhabiju iznio izjavu Republike Hrvatske u interaktivnom dijalogu ‘Voda za…",
-      "image": "https://cdn.dulist.hr/wp-content/uploads/2026/12/valentin-dujmovic-un-abu-dhabi-2.jpg"
-    },
-    {
-      "title": "U SUBOTU ZBOG ADVENTSKE UTRKE Privremeno se zatvaraju dijelovi dviju prometnica u Lapadu",
-      "link": "https://dulist.hr/u-subotu-zbog-adventske-utrke-privremeno-se-zatvaraju-dijelovi-dviju-prometnica-u-lapadu/1062219/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-12-10T09:54:00.000Z",
-      "summary": "Zbog održavanja atletske utrke Dubrovnik Advent Run, u subotu, 12. prosinca, od 12 do 12.30 sati na području Lapada na snazi će biti privremena regulacija prometa. Utrka, koju organiziraju…",
-      "image": ""
-    },
-    {
-      "title": "SMOI – Frankoviću: Novinari moraju priznati da iznajmljuju, drugi ne moraju spomenuti ni 503 kreveta! Rektor piše plan, predsjednik Vijeća o njemu odlučuje!",
-      "link": "https://www.dubrovniknet.hr/smoi-odgovorio-frankovicu-jedni-moraju-priznati-da-iznajmljuju-drugi-ne-moraju-spomenuti-ni-503-kreveta-rektor-pise-plan-predsjednik-vijeca-o-njemu-odlucuje/",
+      "title": "FOTO/ VIDEO: Dubrovnik Fashion Ball spojio modu, glamur i veliko srce",
+      "link": "https://www.dubrovniknet.hr/foto-video-dubrovnik-fashion-ball-spojio-modu-glamur-i-veliko-srce/",
       "source": "DubrovnikNet",
       "sourceHome": "https://www.dubrovniknet.hr",
-      "publishedAt": "2026-12-10T09:45:52.000Z",
-      "summary": "Udruga Spasimo male obiteljske iznajmljivače uputila je priopćenje nakon jučerašnjeg osvrta gradonačelnika Frankovića o novinarima – iznajmljivačima: Ako novinari u prvoj rečenici moraju…",
-      "image": ""
+      "publishedAt": "2026-12-10T21:44:05.000Z",
+      "summary": "Hotel Valamar Lacroma ugostio je glamurozni Dubrovnik Fashion Ball. U organizaciji Studija Marcela Premium nastavila se tradicija predstavljanja modne scene kroz večer posvećenu…",
+      "image": "https://www.dubrovniknet.hr/wp-content/uploads/2026/12/WhatsApp-Video-2026-12-10-at-20.21.09.mp4"
     },
     {
-      "title": "Dubrovnik i Bad Homburg obilježili 25 godina prijateljstva i 20 godina Domovnice",
-      "link": "https://www.dubrovniknet.hr/dubrovnik-i-bad-homburg-obiljezili-25-godina-prijateljstva-i-20-godina-domovnice/",
-      "source": "DubrovnikNet",
-      "sourceHome": "https://www.dubrovniknet.hr",
-      "publishedAt": "2026-12-10T09:35:28.000Z",
-      "summary": "Predsjednik Gradskog vijeća Grada Dubrovnika Marko Potrebica sudjelovao je u srijedu na okruglom stolu „Dubrovnik i Bad Homburg: 25 godina prijateljstva i 20 godina Domovnice“, održanom u…",
-      "image": "https://www.dubrovniknet.hr/wp-content/uploads/2026/12/1-1-1-1024x768.jpg"
-    },
-    {
-      "title": "MILATOVIĆ O RAZGRANIČENJU S HRVATSKOM ‘Milimetar više ne treba popustiti’, zasmetao mu i Thompson",
-      "link": "https://dulist.hr/milatovic-o-razgranicenju-s-hrvatskom-milimetar-vise-ne-treba-popustiti-zasmetao-mu-i-thompson/1062216/",
+      "title": "(FOTO) KAD MODA IMA VELIKO SRCE Dubrovnik Fashion Ball ponovno udružio snage s poznatim dizajnerima za Udrugu ‘Dva skalina’",
+      "link": "https://dulist.hr/foto-kad-moda-ima-veliko-srce-dubrovnik-fashion-ball-ponovno-udruzio-snage-s-poznatim-dizajnerima-za-udrugu-dva-skalina/1062463/",
       "source": "DuList",
       "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-12-10T09:34:36.000Z",
-      "summary": "Crnogorski predsjednik Jakov Milatović ponovno je uputio niz kritika na račun Hrvatske zbog otvorenih bilateralnih pitanja i uvjeta koje Zagreb postavlja Crnoj Gori na njezinu putu prema…",
-      "image": ""
+      "publishedAt": "2026-12-10T21:06:15.000Z",
+      "summary": "Moda, glazba i humanitarna nota obilježili su šesto izdanje Dubrovnik Fashion Balla, koji je održan u hotelu Valamar Lacroma. U organizaciji Studija Marcela Premium, na modnoj pisti svoje…",
+      "image": "https://cdn.dulist.hr/wp-content/uploads/2026/12/studio-marcela-fashion-ball-2026-1.jpg"
     },
     {
-      "title": "Privremena regulacija prometa u subotu zbog održavanja utrke Dubrovnik Advent Run",
-      "link": "https://www.dubrovniknet.hr/privremena-regulacija-prometa-u-subotu-zbog-odrzavanja-utrke-dubrovnik-advent-run/",
-      "source": "DubrovnikNet",
-      "sourceHome": "https://www.dubrovniknet.hr",
-      "publishedAt": "2026-12-10T09:27:55.000Z",
-      "summary": "Zbog održavanja atletske utrke „Dubrovnik Advent Run“, u organizaciji Atletskog kluba Dubrovnik i Škole trčanja Dubrovnik, u subotu, 12. prosinca 2026. godine, u vremenu od 12:00 do 12:30…",
-      "image": ""
-    },
-    {
-      "title": "PRVENSTVO SOMMELIERA U OPATIJI Siniša Lasan četvrti i s posebnim priznanjem",
-      "link": "https://dulist.hr/prvenstvo-sommeliera-u-opatiji-sinisa-lasan-cetvrti-i-s-posebnim-priznanjem/1062213/",
+      "title": "Andrija Jarak podržao akciju ‘Zajedno do krova’: ‘Svaka uplata je zlata vrijedna. Ovo je nešto najljepše i najčišće što sam vidio.’",
+      "link": "https://dulist.hr/andrija-jarak-podrzao-akciju-zajedno-do-krova-svaka-uplata-je-zlata-vrijedna-ovo-je-nesto-najljepse-i-najcisce-sto-sam-vidio/1062490/",
       "source": "DuList",
       "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-12-10T09:21:28.000Z",
-      "summary": "Siniša Lasan, trostruki državni prvak u sommelijerstvu, koji je ove godine nastupio kao predstavnik dubrovačkog restorana Taj Mahal, osvojio je četvrto mjesto na 29. prvenstvu sommeliera…",
+      "publishedAt": "2026-12-10T20:24:32.000Z",
+      "summary": "Poznati dubrovački novinar, Andrija Jarak podržao je humanitarnu akciju dubrovačke udruge ‘Tata je tata’ kojom se prikupljaju sredstva za kupnju dva stana, u Zagrebu i Splitu, za obitelji…",
       "image": ""
     },
     {
-      "title": "‘ČAROBNI ADVENT’ Mali i veliki plesači donose blagdansku čaroliju na kazališne daske",
-      "link": "https://dulist.hr/carobni-advent-mali-i-veliki-plesaci-donose-blagdansku-caroliju-na-kazalisne-daske/1062209/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-12-10T09:14:24.000Z",
-      "summary": "Pozornicu Kazališta Marina Držića ovog će petka, 11. prosinca, ispuniti ples, glazba i blagdansko ozračje. Plesno rekreacijski studio Dubrovnik i ove godine priprema svoju tradicionalnu…",
-      "image": "https://cdn.dulist.hr/wp-content/uploads/2026/12/plakat-carobni-advent-849x1200.jpg"
-    },
-    {
-      "title": "U STARINSKIM KUPAĆIM KOSTIMIMA Opatijski kukali stižu na krajnji jug Hrvatske, okupat će se na Prevlaci i Banjama",
-      "link": "https://dulist.hr/u-starinskim-kupacim-kostimima-opatijski-kukali-stizu-na-krajnji-jug-hrvatske-okupat-ce-se-na-prevlaci-i-banjama/1062204/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-12-10T09:05:06.000Z",
-      "summary": "Dok većina nas ovih dana iz ormara izvlači najtoplije zimske kapute, skupina entuzijasta iz Opatije priprema kupaće kostime za gostovanje na krajnjem jugu Hrvatske. Opatijski kukali…",
+      "title": "Centar za djecu, mlade i obitelj Dubrovnik nastavlja s adventskim aktivnostima: Održana Smotra kolendara, bogat program slijedi i ovog vikenda",
+      "link": "https://www.dubrovniknet.hr/centar-za-djecu-mlade-i-obitelj-dubrovnik-nastavlja-s-adventskim-aktivnostima-odrzana-smotra-kolendara-bogat-program-slijedi-i-ovog-vikenda/",
+      "source": "DubrovnikNet",
+      "sourceHome": "https://www.dubrovniknet.hr",
+      "publishedAt": "2026-12-10T19:50:44.000Z",
+      "summary": "Treća aktivnost Foruma mladih Grada Dubrovnika pod nazivom „Smotra kolendara” održana je sinoć, 9. prosinca u dvorani Visia, u organizaciji Centra za djecu, mlade i obitelj Dubrovnik, u…",
       "image": ""
     },
     {
-      "title": "Dnevne marende! Dobar tek!",
-      "link": "https://www.dubrovniknet.hr/dnevne-marende-dobar-tek-3/",
-      "source": "DubrovnikNet",
-      "sourceHome": "https://www.dubrovniknet.hr",
-      "publishedAt": "2026-12-10T09:04:27.000Z",
-      "summary": "Pogledajte dnevnu ponudu marendi, izaberite i uz ukusnu marendu začinite dan! A sad provjerite gdje se što danas skuhalo. Dobar tek! City restoran & bar, Hrvatskog Crvenog križa 4, kontakt…",
-      "image": "https://www.dubrovniknet.hr/wp-content/uploads/2026/12/Screenshot_20261210_095849_Instagram-703x1024.jpg"
+      "title": "TRADICIONALNO BOŽIĆNO PRVENSTVO Oko 300 malih Jugaša ove subote na bazenu u Gružu",
+      "link": "https://dulist.hr/tradicionalno-bozicno-prvenstvo-oko-300-malih-jugasa-ove-subote-na-bazenu-u-gruzu/1062221/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-12-10T19:46:00.000Z",
+      "summary": "Bazen u Gružu ove će subote, 12. prosinca, biti u znaku najmlađih plivačkih snaga. Plivački klub Jug organizira svoje tradicionalno Božićno prvenstvo, koje će ove godine okupiti oko 300…",
+      "image": ""
     },
     {
-      "title": "“Tuđe topline”, izvedbeni projekt gostuje u ARL u subotu",
-      "link": "https://www.dubrovniknet.hr/tude-topline-izvedbeni-projekt-gostuje-u-arl-u-subotu/",
+      "title": "FOTO/ VIDEO: Zlatna večer matematike u Dubrovniku",
+      "link": "https://www.dubrovniknet.hr/foto-video-zlatna-vecer-matematike-u-dubrovniku/",
       "source": "DubrovnikNet",
       "sourceHome": "https://www.dubrovniknet.hr",
-      "publishedAt": "2026-12-10T08:51:18.000Z",
+      "publishedAt": "2026-12-10T19:45:10.000Z",
+      "summary": "Dubrovnik je po treći put bio jedan od domaćina manifestacije Zlatna večer matematike, događanja koje potiče popularizaciju matematike i promiče inovativne pristupe njezinu poučavanju i…",
+      "image": "https://www.dubrovniknet.hr/wp-content/uploads/2026/12/ZVM-video-1.mp4"
+    },
+    {
+      "title": "Dvadeseta humanitarna akcija „Podijelimo radost Božića”",
+      "link": "https://www.dubrovniknet.hr/dvadeseta-humanitarna-akcija-podijelimo-radost-bozica/",
+      "source": "DubrovnikNet",
+      "sourceHome": "https://www.dubrovniknet.hr",
+      "publishedAt": "2026-12-10T19:31:23.000Z",
+      "summary": "Dvadeseta humanitarna akcija „Podijelimo radost Božića” u organizaciji Caritasa Dubrovačke biskupije održat će se u subotu 12. prosinca od 9 do 14 sati i u nedjelju 13. prosinca od 9 do 13…",
+      "image": ""
+    },
+    {
+      "title": "ARHITEKT VAVRICA UPOZORAVA NA OŠTEĆENJA PELJEŠKOG MOSTA ‘Ne slažem se da nosivost konstrukcije nije narušena’",
+      "link": "https://dulist.hr/arhitekt-vavrica-upozorava-na-ostecenja-peljeskog-mosta-ne-slazem-se-da-nosivost-konstrukcije-nije-narusena/1062448/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-12-10T19:01:00.000Z",
+      "summary": "Pukotine na pilonima Pelješkog mosta, koje se saniraju samo četiri godine nakon njegova otvaranja, ponovno su otvorile pitanje kvalitete gradnje i dugovječnosti jednog od najvažnijih…",
+      "image": ""
+    },
+    {
+      "title": "Turistička zajednica Dubrovačko-neretvanske županije dodijelila nagrade Perunika",
+      "link": "https://www.dubrovniknet.hr/turisticka-zajednica-dubrovacko-neretvanske-zupanije-dodijelila-nagrade-perunika/",
+      "source": "DubrovnikNet",
+      "sourceHome": "https://www.dubrovniknet.hr",
+      "publishedAt": "2026-12-10T18:45:14.000Z",
+      "summary": "Župan Blaž Pezo sudjelovao je na 17. sjednici Turističkog vijeća te na 7. redovnoj sjednici Skupštine Turističke zajednice Dubrovačko-neretvanske županije, nakon koje su dodijeljene nagrade…",
+      "image": "https://www.dubrovniknet.hr/wp-content/uploads/2026/12/TZ-Perunika8-1024x576.jpg"
+    },
+    {
+      "title": "U SUBOTU Tuđe topline u Lazaretima",
+      "link": "https://dulist.hr/u-subotu-tude-topline-u-lazaretima/1062158/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-12-10T18:19:00.000Z",
       "summary": "U organizaciji Art radionice Lazareti u Lazaretima će 12. prosinca u 19 sati gostovati Tuđe topline, izvedbeni projekt nastao prema istoimenom nagrađivanom dramskom tekstu Espija Tomičića…",
       "image": ""
     },
     {
-      "title": "Grinch stiže na Lovrjenac u subotu i nedjelju! Djeco, povedite roditelje, sakrijte darove",
-      "link": "https://www.dubrovniknet.hr/grinch-stize-na-lovrjenac-u-subotu-i-nedjelju-djeco-povedite-roditelje-ne-donosite-darove/",
+      "title": "Udruga Tata je Tata kroz projekt “Zajedno do krova” već prikupila 29 tisuća eura",
+      "link": "https://www.dubrovniknet.hr/udruga-tata-je-tata-kroz-projekt-zajedno-do-krova-vec-prikupila-29-tisuca-eura/",
       "source": "DubrovnikNet",
       "sourceHome": "https://www.dubrovniknet.hr",
-      "publishedAt": "2026-12-10T08:31:02.000Z",
-      "summary": "Društvo prijatelja dubrovačke starine i ove godine donosi prigodnu predstavu za djecu Grinchovanje na Lovrjencu, redatelja Saše Božića, koja će se u subotu i nedjelju, 12. i 13. prosinca u…",
-      "image": "https://www.dubrovniknet.hr/wp-content/uploads/2026/12/Grinchovanje-na-Lovrjencu-2-1024x683.jpg"
-    },
-    {
-      "title": "SVIJETLI POPUT LAS VEGASA Je li ovo najokićenija zgrada u Gradu?",
-      "link": "https://dulist.hr/foto-bozic-dolazi-zgrada-vodovoda-sjaji-poput-las-vegasa/1062112/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-12-10T08:23:50.000Z",
-      "summary": "Kad bi se birao pobjednik u blagdanskom kićenju poslovnih zgrada, Vodovod bi svakako bio ozbiljan kandidat za prvo mjesto. Njihova zgrada ovih dana svijetli poput Las Vegasa i teško da može…",
-      "image": "https://cdn.dulist.hr/wp-content/uploads/2026/12/zgrada-vodovoda-bozic-lampice-4.jpg"
-    },
-    {
-      "title": "Adventski koncert Dubrovačkog komornog zbora 14. prosinca",
-      "link": "https://www.dubrovniknet.hr/adventski-koncert-dubrovackog-komornog-zbora/",
-      "source": "DubrovnikNet",
-      "sourceHome": "https://www.dubrovniknet.hr",
-      "publishedAt": "2026-12-10T08:19:18.000Z",
-      "summary": "U ponedjeljak s početkom u 20 sati u crkvi Svete Marije Krucifikse na Pilama Dubrovački komorni zbor održati će adventski koncert. Na programu će biti poznate hrvatske i internacionalne…",
+      "publishedAt": "2026-12-10T18:13:20.000Z",
+      "summary": "Udruga Tata je Tata javlja kako je pod projektom “Zajedno do krova” trenutno prikupljeno 29 tisuća eura. Javljaju kako je iznos veći od onoga navedenog na službenim stranicama jer se…",
       "image": ""
     },
     {
-      "title": "Dvije tisuće djece na trećem memorijalnom turniru ‘Ante Martinac – Čiko’",
-      "link": "https://dulist.hr/dvije-tisuce-djece-na-trecem-memorijalnom-turniru-ante-martinac-ciko/1061020/",
+      "title": "SPAJANJE S CROATIA AIRLINESOM? Pezo za DuList: Zračne luke moraju ostati samostalne, Franković čeka detalje",
+      "link": "https://dulist.hr/spajanje-s-croatia-airlinesom-pezo-za-dulist-zracne-luke-moraju-ostati-samostalne-frankovic-ceka-detalje/1062435/",
       "source": "DuList",
       "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-12-10T08:15:56.000Z",
-      "summary": "Treći memorijalni turnir „Ante Martinac – Čiko” održava će se od 10. do 13. prosinca na području Dubrovačko-neretvanske županije, a ovogodišnje izdanje donosi pravi nogometni spektakl za…",
-      "image": "https://cdn.dulist.hr/wp-content/uploads/2026/12/ante-martinac-ciko-1-863x1200.jpeg"
-    },
-    {
-      "title": "Dubrovnik Prestige ponovno okuplja zvijezde: Treće izdanje turnira 26. prosinca u Gospinom polju",
-      "link": "https://www.dubrovniknet.hr/dubrovnik-prestige-ponovno-okuplja-zvijezde-trece-izdanje-turnira-26-prosinca-u-gospinom-polju/",
-      "source": "DubrovnikNet",
-      "sourceHome": "https://www.dubrovniknet.hr",
-      "publishedAt": "2026-12-10T07:52:35.000Z",
-      "summary": "Sportska dvorana Gospino polje 26. prosinca ponovno će biti domaćin malonogometnog turnira Dubrovnik Prestige, koji ove godine ulazi u svoje treće izdanje. Publiku očekuje dan ispunjen…",
+      "publishedAt": "2026-12-10T17:26:08.000Z",
+      "summary": "Dubrovačko-neretvanski župan Blaž Pezo smatra da hrvatske zračne luke moraju ostati samostalne tvrtke, a vlasnički udjeli jedinica lokalne i regionalne samouprave nepromijenjeni. Poručio je…",
       "image": ""
     },
     {
-      "title": "Što niste mogli pročitati u priopćenju TATA koji žele kupiti dva stana za potrebe liječenja naše djece u Splitu i Zagrebu?",
-      "link": "https://www.dubrovniknet.hr/sto-niste-mogli-procitati-u-priopcenju-tata-koji-zele-kupiti-dva-stana-za-lijecenje-nase-djece-u-splitu-i-zagrebu/",
-      "source": "DubrovnikNet",
-      "sourceHome": "https://www.dubrovniknet.hr",
-      "publishedAt": "2026-12-10T07:04:27.000Z",
-      "summary": "Dubrovačka Humanitarna udruga Tata je tata je krenula u najizazovniji projekt dosad – kroz akciju “Zajedno do krova” žele prikupiti novac za kupnju dva stana, u Splitu i Zagrebu, za…",
-      "image": "https://www.dubrovniknet.hr/wp-content/uploads/2026/12/image-116.png"
-    },
-    {
-      "title": "SAJAM SUSJEDSTVA Blagdanski darovi s potpisom lokalnih kreativaca",
-      "link": "https://dulist.hr/sajam-susjedstva-blagdanski-darovi-s-potpisom-lokalnih-kreativaca/1061710/",
+      "title": "SMOTRA KOLENDARA Dubrovački učenici pjesmom čuvaju tradiciju kolende",
+      "link": "https://dulist.hr/smotra-kolendara-dubrovacki-ucenici-pjesmom-cuvaju-tradiciju-kolende/1062397/",
       "source": "DuList",
       "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-12-10T07:02:08.000Z",
-      "summary": "Četvrtu godinu zaredom u Art radionici Lazareti održat će se Sajam susjedstva, koji će od petka do nedjelje, od 11. do 13. prosinca, okupiti lokalne kreativce i stvaratelje. Bit će to…",
+      "publishedAt": "2026-12-10T17:01:00.000Z",
+      "summary": "Treća aktivnost Foruma mladih Grada Dubrovnika pod nazivom ‘Smotra kolendara’ održana je 9. prosinca u dvorani Visia, u organizaciji Centra za djecu, mlade i obitelj Dubrovnik, u suradnji s…",
+      "image": "https://cdn.dulist.hr/wp-content/uploads/2026/12/smotra-kolendara-cdmo-1.jpg"
+    },
+    {
+      "title": "Mirovna inicijativa nekadašnjeg dubrovačkog biskupa odjeknula u svijetu. Međutim ostali hrvatski biskupi zasad je nisu potpisali…",
+      "link": "https://www.dubrovniknet.hr/mirovna-inicijativa-nekadasnjeg-dubrovackog-biskupa-odjeknula-u-svijetu-medutim-ostali-hrvatski-biskupi-zasad-je-nisu-potpisali/",
+      "source": "DubrovnikNet",
+      "sourceHome": "https://www.dubrovniknet.hr",
+      "publishedAt": "2026-12-10T16:46:59.000Z",
+      "summary": "Međureligijski dijalog u Hrvatskoj unatoč dobrom zakonskom okviru stagnira posljednjih petnaestak godina, a izostaju i susreti vjerskih poglavara na najvišoj razini, upozoreno je u četvrtak…",
       "image": ""
     },
     {
-      "title": "Gdje završava otpad u županiji? Objavljena karta odlagališta, građani mogu prijaviti i nepravilnosti",
-      "link": "https://dulist.hr/gdje-zavrsava-otpad-u-zupaniji-objavljena-karta-odlagalista-gradani-mogu-prijaviti-i-nepravilnosti/1060808/",
+      "title": "ZAJEDNO DO KROVA Prikupljeno već 29 tisuća eura, slijedi 24-satna humanitarna utrka u Lapadu",
+      "link": "https://dulist.hr/zajedno-do-krova-prikupljeno-vec-29-tisuca-eura-slijedi-24-satna-humanitarna-utrka-u-lapadu/1062428/",
       "source": "DuList",
       "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-12-10T05:43:54.000Z",
-      "summary": "Dubrovačko-neretvanska županija dijeli treće mjesto u Hrvatskoj po broju aktivnih odlagališta otpada, a prema službenim podacima trenutačno ih ima šest. Pokazala je to karta odlagališta…",
+      "publishedAt": "2026-12-10T16:43:11.000Z",
+      "summary": "Humanitarni projekt ‘Zajedno do krova’ udruge Tata je Tata Dubrovnik već je naišao na velik odaziv donatora. Prema najnovijim podacima iz Udruge, dosad je prikupljeno oko 29 tisuća eura za…",
+      "image": "https://cdn.dulist.hr/wp-content/uploads/2026/12/zajednodokrova-du24run-840x1200.jpg"
+    },
+    {
+      "title": "OTVORENE SU PRIJAVE ZA ‘SVETOG VLAHA’ Evo kako osigurati mjesto na turniru koji nosi najbogatiji fond do sada!",
+      "link": "https://dulist.hr/otvorene-su-prijave-za-svetog-vlaha-evo-kako-osigurati-mjesto-na-turniru-koji-nosi-najbogatiji-fond-do-sada/1062415/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-12-10T16:31:00.000Z",
+      "summary": "Nakon desetak godina vraća se malonogometni turnir Sveti Vlaho. Povratničko izdanje, koje će trajati kroz siječanj i prvi vikend veljače, pružit će dosad neviđen spektakl. Turnir ‘Sveti…",
+      "image": "https://cdn.dulist.hr/wp-content/uploads/2026/12/turnir-sveti-vlaho-plakat.png"
+    },
+    {
+      "title": "Program polaznika radionice „Kolende i božićne pjesme“ u Ljetnikovcu Bunić-Kaboga",
+      "link": "https://www.dubrovniknet.hr/program-polaznika-radionice-kolende-i-bozicne-pjesme-u-ljetnikovcu-bunic-kaboga/",
+      "source": "DubrovnikNet",
+      "sourceHome": "https://www.dubrovniknet.hr",
+      "publishedAt": "2026-12-10T16:20:07.000Z",
+      "summary": "Dubrovački muzeji u suradnji s Dječjim zborom Dubrovnik organizirat će u subotu, 12. prosinca 2026., u 17 sati u Ljetnikovcu Bunić-Kaboga program polaznika radionice „Kolende i božićne…",
       "image": ""
     },
     {
-      "title": "FOTO/ VIDEO: Advent na Vojnoviću uz Giuliana i Diktatore",
-      "link": "https://www.dubrovniknet.hr/foto-video-advent-na-vojnovicu-uz-giuliana-i-diktatore/",
+      "title": "Božić u znaku ljubavi i dobrote: Prvopričesnici i krizmanici Župe Svetoga Križa pripremaju čestitke i humanitarnu akciju za dubrovačkog branitelja",
+      "link": "https://www.dubrovniknet.hr/bozic-u-znaku-ljubavi-i-dobrote-prvopricesnici-i-krizmanici-zupe-svetoga-kriza-pripremaju-cestitke-i-humanitarnu-akciju-za-dubrovackog-branitelja/",
       "source": "DubrovnikNet",
       "sourceHome": "https://www.dubrovniknet.hr",
-      "publishedAt": "2026-12-09T22:15:28.000Z",
-      "summary": "Za dobru atmosferu u srijedu na Adventu na Vojnoviću bili su zaduženi Giuliano i Diktatori. Popularni pjevač u pratnji benda zagarantirana je kombinacija za odličnu zabavu i provod. Vesele…",
-      "image": "https://www.dubrovniknet.hr/wp-content/uploads/2026/12/VID-20261209-WA0070.mp4"
+      "publishedAt": "2026-12-10T15:48:30.000Z",
+      "summary": "Pod vodstvom župnika Marina Golubovića djeca i mladi kroz božićne radionice njeguju kreativnost, zajedništvo i kršćansku ljubav prema bližnjima, a poseban naglasak stavljen je na pomoć…",
+      "image": "https://www.dubrovniknet.hr/wp-content/uploads/2026/12/att._24CiOXWi_MjahHZ2PhAqjPKQ7bknLv8aJMBCHXnSFg-864x1536.jpeg"
+    },
+    {
+      "title": "‘NEBESA ODOZGOR ROSITE’ Adventski koncert okuplja dvanaest zborova iz cijele Dubrovačke biskupije",
+      "link": "https://dulist.hr/nebesa-odozgor-rosite-adventski-koncert-okuplja-dvanaest-zborova-iz-cijele-dubrovacke-biskupije/1062393/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-12-10T15:46:39.000Z",
+      "summary": "Adventski koncert župnih zborova Dubrovačke biskupije ‘Nebesa odozgor rosite’ održat će se u nedjelju 13. prosinca u 20 sati u crkvi Male braće u Dubrovniku. U programu će se predstaviti…",
+      "image": ""
+    },
+    {
+      "title": "Ministar najavio veliku promjenu: Dječji doplatak za svu djecu",
+      "link": "https://dulist.hr/ministar-najavio-veliku-promjenu-djecji-doplatak-za-svu-djecu/1062369/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-12-10T14:37:47.000Z",
+      "summary": "Dosadašnji model dječjeg doplatka, koji je bio vezan isključivo uz dohodovni cenzus i funkcionirao prvenstveno kao socijalna mjera, uskoro bi mogao otići u povijest. Najavio je to u…",
+      "image": ""
+    },
+    {
+      "title": "TV/ BOŽIĆNA STANICA: Luini Banovac, razgovor s ocem djeteta s autizmom; Božićni luk i medenjaci by Tea i Jelica",
+      "link": "https://dubrovniktv.net/?id=4552#gVideo",
+      "source": "DubrovnikNet",
+      "sourceHome": "https://www.dubrovniknet.hr",
+      "publishedAt": "2026-12-10T14:20:10.000Z",
+      "summary": "Nije slučajno naš prvi gost u našem božićnom ovogodišnjem kutku Luini Banovac, otac djeteta s autizmom. Ovo je mjesec i vrijeme u kojemu bismo trebali biti posebno senzibilizirani s…",
+      "image": ""
+    },
+    {
+      "title": "Grinch se vraća na Lovrjenac: Ima isti plan, veću vreću i jedan mali problem",
+      "link": "https://dulist.hr/grinch-se-vraca-na-lovrjenac-ima-isti-plan-vecu-vrecu-i-jedan-mali-problem/1062242/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-12-10T14:18:01.000Z",
+      "summary": "Grinch se vraća u Grad, i to treću godinu zaredom! Tvrđava Lovrjenac i ovoga će prosinca biti pozornica interaktivne predstave za djecu ‘Grinchovanje na Lovrjencu’, redatelja Saše Božića…",
+      "image": "https://cdn.dulist.hr/wp-content/uploads/2026/12/grinchovanje-na-lovrjencu-1.jpg"
+    },
+    {
+      "title": "TROGIR TRAŽI ZAŠTITU SVOJE ZRAČNE LUKE Hoće li Dubrovnik morati spašavati Croatia Airlines i njegovih 100 milijuna eura gubitka?",
+      "link": "https://dulist.hr/trogir-trazi-zastitu-svoje-zracne-luke-hoce-li-dubrovnik-morati-spasavati-croatia-airlines-i-njegovih-100-milijuna-eura-gubitka/1062373/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-12-10T13:28:05.000Z",
+      "summary": "Na dan kada se u Čilipima govori o rekordnoj poslovnoj godini, više od 3,2 milijuna putnika i prestizanju splitske zračne luke po ukupnim prihodima, iz Trogira stiže inicijativa koja…",
+      "image": ""
+    },
+    {
+      "title": "VIKTOR ŠOBER REZIMIRAO GODINU Više od 3,2 milijuna putnika, više od 130 radnika dobilo stalni posao, po prihodima odmah iza Zagreba",
+      "link": "https://dulist.hr/viktor-sober-rezimirao-godinu-vise-od-32-milijuna-putnika-vise-od-130-radnika-dobilo-stalni-posao-po-prihodima-odmah-iza-zagreba/1062333/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-12-10T12:41:50.000Z",
+      "summary": "Više od 3,2 milijuna putnika, rast prometa od 4,5 posto, rekordni financijski prihodi i 512 zaposlenih na kraju godine – rezultati su s kojima Zračna luka Ruđer Bošković zaključuje 2026…",
+      "image": "https://cdn.dulist.hr/wp-content/uploads/2026/12/zracna-luka-domjenak-sober-11.jpg"
     }
   ],
   "events": [
-    {
-      "title": "Izložba SAX! THE STORY",
-      "url": "https://experiencedubrovnik.com/dogadanja/8832-izlozba-sax-the-story-20261210-eUfj",
-      "start": "2026-12-10T09:00:00+01:00",
-      "end": "2026-12-10T15:00:00+01:00",
-      "category": "Izložbe",
-      "venue": "Lazareti, lađe IV i V",
-      "free": true,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Izložbe, Lazareti, lađe IV i V, 10.12. u 09:00."
-    },
-    {
-      "title": "Vilina špilja iznad izvora Omble – svetište, stanište i mjesto pokopavanja",
-      "url": "https://experiencedubrovnik.com/dogadanja/9487-vilina-spilja-iznad-izvora-omble-svetiste-staniste-i-mjesto-pokopavanja-20261210-PXH1",
-      "start": "2026-12-10T09:00:00+01:00",
-      "end": "2026-12-10T16:00:00+01:00",
-      "category": "Izložbe",
-      "venue": "Knežev dvor",
-      "free": false,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Izložbe, Knežev dvor, 10.12. u 09:00."
-    },
-    {
-      "title": "AMELA FRANKL: ....UPRAVO TAKO, UNEDOGLED!",
-      "url": "https://experiencedubrovnik.com/dogadanja/10036-amela-frankl-upravo-tako-unedogled-20261210-phxz",
-      "start": "2026-12-10T09:00:00+01:00",
-      "end": "2026-12-10T20:00:00+01:00",
-      "category": "Izložbe",
-      "venue": "Umjetnička galerija Dubrovnik",
-      "free": false,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Izložbe, Umjetnička galerija Dubrovnik, 10.12. u 09:00."
-    },
-    {
-      "title": "NEVENKA ĐORĐEVIĆ-TOMAŠEVIĆ (1899. - 1975.): DONIRANE SLIKE",
-      "url": "https://experiencedubrovnik.com/dogadanja/10045-nevenka-dordevic-tomasevic-1899-1975-donirane-slike-20261210-OTLO",
-      "start": "2026-12-10T09:00:00+01:00",
-      "end": "2026-12-10T20:00:00+01:00",
-      "category": "Izložbe",
-      "venue": "Galerija Dulčić Masle Pulitika",
-      "free": false,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Izložbe, Galerija Dulčić Masle Pulitika, 10.12. u 09:00."
-    },
-    {
-      "title": "program za djecu od 5 do 14 godina \"Rascvjetani đardin\"",
-      "url": "https://experiencedubrovnik.com/dogadanja/9562-program-za-djecu-od-5-do-14-godina-rascvjetani-dardin",
-      "start": "2026-12-10T10:30:00+01:00",
-      "end": "2026-12-10T11:15:00+01:00",
-      "category": "Scenske umjetnosti",
-      "venue": "Lazareti VIII lađa",
-      "free": true,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Scenske umjetnosti, Lazareti VIII lađa, 10.12. u 10:30."
-    },
-    {
-      "title": "Izložba u Galeriji Otok; Davor Lucianović - Poklonstvo Otoku",
-      "url": "https://experiencedubrovnik.com/dogadanja/8768-izlozba-u-galeriji-otok-davor-lucianovic-poklonstvo-otoku-20261210-CkcI",
-      "start": "2026-12-10T11:00:00+01:00",
-      "end": "2026-12-10T18:00:00+01:00",
-      "category": "Izložbe",
-      "venue": "Art radionica Lazareti",
-      "free": true,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Izložbe, Art radionica Lazareti, 10.12. u 11:00."
-    },
     {
       "title": "Advent na Vojnoviću",
       "url": "https://experiencedubrovnik.com/dogadanja/8691-advent-na-vojnovicu",
@@ -404,20 +320,6 @@
       "summary": "Izložbe, Kontrapogon TUP, 11.9. u 19:00."
     },
     {
-      "title": "ODJECI SVJETLA, kreativne radionice i svjetlosna intervencija",
-      "url": "https://experiencedubrovnik.com/dogadanja/8703-odjeci-svjetla-kreativne-radionice-i-svjetlosna-intervencija-20261210-icgh",
-      "start": "2026-12-10T17:00:00+01:00",
-      "end": "2026-12-10T19:00:00+01:00",
-      "category": "Ostala događanja",
-      "venue": "Umjetnička galerija Dubrovnik",
-      "free": false,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Ostala događanja, Umjetnička galerija Dubrovnik, 10.12. u 17:00."
-    },
-    {
       "title": "Držić & Dizajn",
       "url": "https://experiencedubrovnik.com/dogadanja/8714-drzic-dizajn",
       "start": "2026-12-10T19:00:00+01:00",
@@ -428,36 +330,8 @@
       "price": null,
       "currency": "EUR",
       "cancelled": false,
-      "ongoing": false,
+      "ongoing": true,
       "summary": "Izložbe, Dom Marina Držića, 10.12. u 19:00."
-    },
-    {
-      "title": "20:00 DSO, ALAN BJELINSKI, dirigent & MARIJA ŽUPIĆ BOŠNJAK, klarinet",
-      "url": "https://experiencedubrovnik.com/dogadanja/8224-2000-dso-alan-bjelinski-dirigent-marija-zupic-bosnjak-klarinet",
-      "start": "2026-12-10T20:00:00+01:00",
-      "end": "2026-12-10T21:00:00+01:00",
-      "category": "Koncerti",
-      "venue": "Kazalište Marina Držića",
-      "free": false,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Koncerti, Kazalište Marina Držića, 10.12. u 20:00."
-    },
-    {
-      "title": "Lucia Live Sessions – Laura John & Green Tea Band",
-      "url": "https://experiencedubrovnik.com/dogadanja/8580-lucia-live-sessions-laura-john-green-tea-band",
-      "start": "2026-12-10T20:00:00+01:00",
-      "end": "2026-12-10",
-      "category": "Koncerti",
-      "venue": "Heritage Hotel Lucia",
-      "free": true,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Koncerti, Heritage Hotel Lucia, 10.12. u 20:00."
     },
     {
       "title": "Izložba SAX! THE STORY",
@@ -780,13 +654,139 @@
       "cancelled": false,
       "ongoing": false,
       "summary": "Moderni ples, Kazalište Marina Držića, 12.12. u 19:00."
+    },
+    {
+      "title": "Tuđe topline",
+      "url": "https://experiencedubrovnik.com/dogadanja/9567-tude-topline",
+      "start": "2026-12-12T19:00:00+01:00",
+      "end": "2026-12-12T20:00:00+01:00",
+      "category": "Scenske umjetnosti",
+      "venue": "Klub Lazareti",
+      "free": false,
+      "price": 8,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Scenske umjetnosti, Klub Lazareti, 12.12. u 19:00."
+    },
+    {
+      "title": "KAZIN 03 I 12.12.2026.",
+      "url": "https://experiencedubrovnik.com/dogadanja/9549-kazin-03-i-12122026",
+      "start": "2026-12-12T22:30:00+01:00",
+      "end": "2026-12-12T05:30:00+01:00",
+      "category": "Ostala događanja",
+      "venue": "Culture Club Revelin",
+      "free": false,
+      "price": 25,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Ostala događanja, Culture Club Revelin, 12.12. u 22:30."
+    },
+    {
+      "title": "Vilina špilja iznad izvora Omble – svetište, stanište i mjesto pokopavanja",
+      "url": "https://experiencedubrovnik.com/dogadanja/9490-vilina-spilja-iznad-izvora-omble-svetiste-staniste-i-mjesto-pokopavanja-20261213-eZDT",
+      "start": "2026-12-13T09:00:00+01:00",
+      "end": "2026-12-13T16:00:00+01:00",
+      "category": "Izložbe",
+      "venue": "Knežev dvor",
+      "free": false,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Izložbe, Knežev dvor, 13.12. u 09:00."
+    },
+    {
+      "title": "AMELA FRANKL: ....UPRAVO TAKO, UNEDOGLED!",
+      "url": "https://experiencedubrovnik.com/dogadanja/10039-amela-frankl-upravo-tako-unedogled-20261213-uBZj",
+      "start": "2026-12-13T09:00:00+01:00",
+      "end": "2026-12-13T20:00:00+01:00",
+      "category": "Izložbe",
+      "venue": "Umjetnička galerija Dubrovnik",
+      "free": false,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Izložbe, Umjetnička galerija Dubrovnik, 13.12. u 09:00."
+    },
+    {
+      "title": "NEVENKA ĐORĐEVIĆ-TOMAŠEVIĆ (1899. - 1975.): DONIRANE SLIKE",
+      "url": "https://experiencedubrovnik.com/dogadanja/10048-nevenka-dordevic-tomasevic-1899-1975-donirane-slike-20261213-HYMr",
+      "start": "2026-12-13T09:00:00+01:00",
+      "end": "2026-12-13T20:00:00+01:00",
+      "category": "Izložbe",
+      "venue": "Galerija Dulčić Masle Pulitika",
+      "free": false,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Izložbe, Galerija Dulčić Masle Pulitika, 13.12. u 09:00."
+    },
+    {
+      "title": "SVETA LUCIJA – Imendan Heritage Hotela Lucia",
+      "url": "https://experiencedubrovnik.com/dogadanja/8587-sveta-lucija-imendan-heritage-hotela-lucia",
+      "start": "2026-12-13T10:00:00+01:00",
+      "end": "2026-12-13T12:00:00+01:00",
+      "category": "Ostala događanja",
+      "venue": "Heritage Hotel Lucia",
+      "free": false,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Ostala događanja, Heritage Hotel Lucia, 13.12. u 10:00."
+    },
+    {
+      "title": "Sajama susjedstva u Art radionici Lazareti (lađa x)",
+      "url": "https://experiencedubrovnik.com/dogadanja/9564-sajama-susjedstva-u-art-radionici-lazareti-lada-x-20261213-1m4b",
+      "start": "2026-12-13T10:00:00+01:00",
+      "end": "2026-12-13T15:00:00+01:00",
+      "category": "Sajmovi",
+      "venue": "Art radionica Lazareti",
+      "free": false,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Sajmovi, Art radionica Lazareti, 13.12. u 10:00."
+    },
+    {
+      "title": "Christmas Ornament Atelier & Bubbles & Bites – Slatko kao Cukar",
+      "url": "https://experiencedubrovnik.com/dogadanja/8588-christmas-ornament-atelier-bubbles-bites-slatko-kao-cukar",
+      "start": "2026-12-13T17:00:00+01:00",
+      "end": "2026-12-13T19:00:00+01:00",
+      "category": "Ostala događanja",
+      "venue": "Heritage Hotel Lucia",
+      "free": false,
+      "price": 45,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Ostala događanja, Heritage Hotel Lucia, 13.12. u 17:00."
+    },
+    {
+      "title": "Humanitarni koncert povodom blagdana Svete Lucije",
+      "url": "https://experiencedubrovnik.com/dogadanja/9550-humanitarni-koncert-povodom-blagdana-svete-lucije",
+      "start": "2026-12-13T20:00:00+01:00",
+      "end": "2026-12-13T21:30:00+01:00",
+      "category": "Koncerti",
+      "venue": "Kazalište Marina Držića",
+      "free": false,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Koncerti, Kazalište Marina Držića, 13.12. u 20:00."
     }
   ],
   "counts": {
     "total": 24,
-    "today": 23,
+    "today": 0,
     "events": 40,
-    "eventsToday": 17
+    "eventsToday": 19
   },
   "sources": [
     {
@@ -806,7 +806,7 @@
       "home": "https://dubrovnikdanas.com/kalendar-dogadanja-dubrovnik/",
       "ok": true,
       "count": 40,
-      "note": "123 u kalendaru, 40 od danas nadalje"
+      "note": "114 u kalendaru, 40 od danas nadalje"
     }
   ]
 }
