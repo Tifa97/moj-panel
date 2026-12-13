@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T04:02:10.098Z",
+  "generatedAt": "2026-12-13T19:23:37.972Z",
   "live": false,
   "places": [
     {
@@ -12,13 +12,13 @@
         "wind": "km/h"
       },
       "current": {
-        "time": "2026-12-13T05:00",
-        "temp": 6,
-        "feelsLike": 2,
-        "humidity": 50,
-        "code": 0,
-        "wind": 9,
-        "windDir": 38,
+        "time": "2026-12-13T20:15",
+        "temp": 9,
+        "feelsLike": 6,
+        "humidity": 51,
+        "code": 3,
+        "wind": 8,
+        "windDir": 47,
         "isDay": false,
         "precipitation": 0
       },
@@ -39,31 +39,31 @@
           "code": 61,
           "max": 12,
           "min": 9,
-          "precipProb": 60,
-          "precipSum": 0.7,
-          "windMax": 11,
+          "precipProb": 48,
+          "precipSum": 1.1,
+          "windMax": 14,
           "sunrise": "2026-12-14T07:09",
           "sunset": "2026-12-14T16:14"
         },
         {
           "date": "2026-12-15",
           "code": 3,
-          "max": 13,
+          "max": 14,
           "min": 9,
           "precipProb": 0,
           "precipSum": 0,
-          "windMax": 21,
+          "windMax": 18,
           "sunrise": "2026-12-15T07:10",
           "sunset": "2026-12-15T16:14"
         },
         {
           "date": "2026-12-16",
-          "code": 0,
-          "max": 13,
-          "min": 8,
+          "code": 1,
+          "max": 14,
+          "min": 9,
           "precipProb": 0,
           "precipSum": 0,
-          "windMax": 10,
+          "windMax": 11,
           "sunrise": "2026-12-16T07:11",
           "sunset": "2026-12-16T16:14"
         },
@@ -71,32 +71,32 @@
           "date": "2026-12-17",
           "code": 3,
           "max": 14,
-          "min": 8,
+          "min": 10,
           "precipProb": 0,
           "precipSum": 0,
-          "windMax": 9,
+          "windMax": 10,
           "sunrise": "2026-12-17T07:11",
           "sunset": "2026-12-17T16:15"
         },
         {
           "date": "2026-12-18",
           "code": 80,
-          "max": 14,
-          "min": 8,
-          "precipProb": 44,
-          "precipSum": 3.1,
-          "windMax": 24,
+          "max": 15,
+          "min": 11,
+          "precipProb": 43,
+          "precipSum": 1.7,
+          "windMax": 29,
           "sunrise": "2026-12-18T07:12",
           "sunset": "2026-12-18T16:15"
         },
         {
           "date": "2026-12-19",
           "code": 80,
-          "max": 13,
+          "max": 14,
           "min": 13,
-          "precipProb": 74,
-          "precipSum": 16,
-          "windMax": 19,
+          "precipProb": 81,
+          "precipSum": 25.1,
+          "windMax": 24,
           "sunrise": "2026-12-19T07:13",
           "sunset": "2026-12-19T16:16"
         }
@@ -116,7 +116,7 @@
         },
         {
           "time": "2026-12-13T02:00",
-          "temp": 6,
+          "temp": 7,
           "code": 0,
           "precipProb": 0
         },
@@ -206,7 +206,7 @@
         },
         {
           "time": "2026-12-13T17:00",
-          "temp": 10,
+          "temp": 11,
           "code": 3,
           "precipProb": 0
         },
@@ -225,7 +225,7 @@
         {
           "time": "2026-12-13T20:00",
           "temp": 9,
-          "code": 2,
+          "code": 3,
           "precipProb": 0
         },
         {
@@ -254,7 +254,7 @@
         },
         {
           "time": "2026-12-14T01:00",
-          "temp": 9,
+          "temp": 10,
           "code": 3,
           "precipProb": 0
         },
@@ -274,144 +274,144 @@
           "time": "2026-12-14T04:00",
           "temp": 10,
           "code": 3,
-          "precipProb": 3
+          "precipProb": 0
         },
         {
           "time": "2026-12-14T05:00",
           "temp": 10,
           "code": 3,
-          "precipProb": 10
+          "precipProb": 0
         },
         {
           "time": "2026-12-14T06:00",
           "temp": 10,
           "code": 3,
-          "precipProb": 10
+          "precipProb": 5
         },
         {
           "time": "2026-12-14T07:00",
           "temp": 10,
-          "code": 61,
-          "precipProb": 30
+          "code": 3,
+          "precipProb": 25
         },
         {
           "time": "2026-12-14T08:00",
           "temp": 10,
           "code": 61,
-          "precipProb": 60
+          "precipProb": 45
         },
         {
           "time": "2026-12-14T09:00",
           "temp": 10,
           "code": 61,
-          "precipProb": 60
+          "precipProb": 48
         },
         {
           "time": "2026-12-14T10:00",
           "temp": 10,
           "code": 61,
-          "precipProb": 23
+          "precipProb": 28
         },
         {
           "time": "2026-12-14T11:00",
           "temp": 10,
-          "code": 2,
-          "precipProb": 10
+          "code": 61,
+          "precipProb": 13
         },
         {
           "time": "2026-12-14T12:00",
           "temp": 11,
           "code": 3,
-          "precipProb": 13
+          "precipProb": 8
         },
         {
           "time": "2026-12-14T13:00",
-          "temp": 12,
-          "code": 3,
-          "precipProb": 8
+          "temp": 11,
+          "code": 2,
+          "precipProb": 5
         },
         {
           "time": "2026-12-14T14:00",
           "temp": 12,
           "code": 2,
-          "precipProb": 8
+          "precipProb": 3
         },
         {
           "time": "2026-12-14T15:00",
           "temp": 12,
-          "code": 3,
-          "precipProb": 3
-        },
-        {
-          "time": "2026-12-14T16:00",
-          "temp": 12,
-          "code": 3,
-          "precipProb": 3
-        },
-        {
-          "time": "2026-12-14T17:00",
-          "temp": 11,
-          "code": 2,
-          "precipProb": 3
-        },
-        {
-          "time": "2026-12-14T18:00",
-          "temp": 10,
-          "code": 1,
-          "precipProb": 3
-        },
-        {
-          "time": "2026-12-14T19:00",
-          "temp": 10,
           "code": 1,
           "precipProb": 0
         },
         {
+          "time": "2026-12-14T16:00",
+          "temp": 12,
+          "code": 1,
+          "precipProb": 0
+        },
+        {
+          "time": "2026-12-14T17:00",
+          "temp": 11,
+          "code": 1,
+          "precipProb": 0
+        },
+        {
+          "time": "2026-12-14T18:00",
+          "temp": 10,
+          "code": 2,
+          "precipProb": 0
+        },
+        {
+          "time": "2026-12-14T19:00",
+          "temp": 10,
+          "code": 2,
+          "precipProb": 0
+        },
+        {
           "time": "2026-12-14T20:00",
-          "temp": 9,
+          "temp": 10,
           "code": 2,
           "precipProb": 0
         },
         {
           "time": "2026-12-14T21:00",
-          "temp": 9,
-          "code": 1,
+          "temp": 10,
+          "code": 2,
           "precipProb": 0
         },
         {
           "time": "2026-12-14T22:00",
           "temp": 10,
-          "code": 2,
+          "code": 1,
           "precipProb": 0
         },
         {
           "time": "2026-12-14T23:00",
           "temp": 10,
-          "code": 3,
+          "code": 1,
           "precipProb": 0
         },
         {
           "time": "2026-12-15T00:00",
           "temp": 10,
-          "code": 3,
+          "code": 1,
           "precipProb": 0
         },
         {
           "time": "2026-12-15T01:00",
-          "temp": 9,
-          "code": 2,
+          "temp": 10,
+          "code": 1,
           "precipProb": 0
         },
         {
           "time": "2026-12-15T02:00",
-          "temp": 9,
-          "code": 2,
+          "temp": 10,
+          "code": 1,
           "precipProb": 0
         },
         {
           "time": "2026-12-15T03:00",
           "temp": 9,
-          "code": 2,
+          "code": 1,
           "precipProb": 0
         },
         {
@@ -423,25 +423,25 @@
         {
           "time": "2026-12-15T05:00",
           "temp": 9,
-          "code": 1,
+          "code": 3,
           "precipProb": 0
         },
         {
           "time": "2026-12-15T06:00",
           "temp": 9,
-          "code": 0,
+          "code": 3,
           "precipProb": 0
         },
         {
           "time": "2026-12-15T07:00",
-          "temp": 10,
-          "code": 0,
+          "temp": 9,
+          "code": 3,
           "precipProb": 0
         },
         {
           "time": "2026-12-15T08:00",
           "temp": 10,
-          "code": 2,
+          "code": 3,
           "precipProb": 0
         },
         {
@@ -452,14 +452,14 @@
         },
         {
           "time": "2026-12-15T10:00",
-          "temp": 12,
-          "code": 2,
+          "temp": 11,
+          "code": 3,
           "precipProb": 0
         },
         {
           "time": "2026-12-15T11:00",
-          "temp": 13,
-          "code": 2,
+          "temp": 12,
+          "code": 3,
           "precipProb": 0
         },
         {
@@ -471,7 +471,7 @@
         {
           "time": "2026-12-15T13:00",
           "temp": 13,
-          "code": 3,
+          "code": 1,
           "precipProb": 0
         },
         {
@@ -482,37 +482,37 @@
         },
         {
           "time": "2026-12-15T15:00",
-          "temp": 12,
+          "temp": 13,
           "code": 0,
           "precipProb": 0
         },
         {
           "time": "2026-12-15T16:00",
-          "temp": 11,
+          "temp": 13,
           "code": 0,
           "precipProb": 0
         },
         {
           "time": "2026-12-15T17:00",
-          "temp": 11,
+          "temp": 12,
           "code": 0,
           "precipProb": 0
         },
         {
           "time": "2026-12-15T18:00",
           "temp": 11,
-          "code": 1,
+          "code": 0,
           "precipProb": 0
         },
         {
           "time": "2026-12-15T19:00",
-          "temp": 10,
+          "temp": 11,
           "code": 0,
           "precipProb": 0
         },
         {
           "time": "2026-12-15T20:00",
-          "temp": 10,
+          "temp": 11,
           "code": 0,
           "precipProb": 0
         },
@@ -530,103 +530,103 @@
         },
         {
           "time": "2026-12-15T23:00",
-          "temp": 9,
-          "code": 0,
-          "precipProb": 0
-        },
-        {
-          "time": "2026-12-16T00:00",
-          "temp": 9,
-          "code": 0,
-          "precipProb": 0
-        },
-        {
-          "time": "2026-12-16T01:00",
-          "temp": 9,
-          "code": 0,
-          "precipProb": 0
-        },
-        {
-          "time": "2026-12-16T02:00",
-          "temp": 9,
-          "code": 0,
-          "precipProb": 0
-        },
-        {
-          "time": "2026-12-16T03:00",
-          "temp": 9,
-          "code": 0,
-          "precipProb": 0
-        },
-        {
-          "time": "2026-12-16T04:00",
-          "temp": 9,
-          "code": 0,
-          "precipProb": 0
-        },
-        {
-          "time": "2026-12-16T05:00",
-          "temp": 9,
-          "code": 0,
-          "precipProb": 0
-        },
-        {
-          "time": "2026-12-16T06:00",
-          "temp": 8,
-          "code": 0,
-          "precipProb": 0
-        },
-        {
-          "time": "2026-12-16T07:00",
-          "temp": 8,
-          "code": 0,
-          "precipProb": 0
-        },
-        {
-          "time": "2026-12-16T08:00",
-          "temp": 9,
-          "code": 0,
-          "precipProb": 0
-        },
-        {
-          "time": "2026-12-16T09:00",
           "temp": 10,
           "code": 0,
           "precipProb": 0
         },
         {
-          "time": "2026-12-16T10:00",
+          "time": "2026-12-16T00:00",
+          "temp": 10,
+          "code": 0,
+          "precipProb": 0
+        },
+        {
+          "time": "2026-12-16T01:00",
+          "temp": 10,
+          "code": 0,
+          "precipProb": 0
+        },
+        {
+          "time": "2026-12-16T02:00",
+          "temp": 10,
+          "code": 0,
+          "precipProb": 0
+        },
+        {
+          "time": "2026-12-16T03:00",
+          "temp": 10,
+          "code": 0,
+          "precipProb": 0
+        },
+        {
+          "time": "2026-12-16T04:00",
+          "temp": 10,
+          "code": 0,
+          "precipProb": 0
+        },
+        {
+          "time": "2026-12-16T05:00",
+          "temp": 10,
+          "code": 0,
+          "precipProb": 0
+        },
+        {
+          "time": "2026-12-16T06:00",
+          "temp": 10,
+          "code": 0,
+          "precipProb": 0
+        },
+        {
+          "time": "2026-12-16T07:00",
+          "temp": 9,
+          "code": 0,
+          "precipProb": 0
+        },
+        {
+          "time": "2026-12-16T08:00",
+          "temp": 10,
+          "code": 0,
+          "precipProb": 0
+        },
+        {
+          "time": "2026-12-16T09:00",
           "temp": 11,
           "code": 0,
           "precipProb": 0
         },
         {
-          "time": "2026-12-16T11:00",
+          "time": "2026-12-16T10:00",
           "temp": 12,
           "code": 0,
           "precipProb": 0
         },
         {
-          "time": "2026-12-16T12:00",
+          "time": "2026-12-16T11:00",
           "temp": 13,
+          "code": 0,
+          "precipProb": 0
+        },
+        {
+          "time": "2026-12-16T12:00",
+          "temp": 14,
           "code": 0,
           "precipProb": 0
         },
         {
           "time": "2026-12-16T13:00",
-          "temp": 13,
+          "temp": 14,
           "code": 0,
           "precipProb": 0
         },
         {
           "time": "2026-12-16T14:00",
-          "temp": 13,
+          "temp": 14,
           "code": 0,
           "precipProb": 0
         },
         {
           "time": "2026-12-16T15:00",
-          "temp": 13,
+          "temp": 14,
           "code": 0,
           "precipProb": 0
         },
@@ -638,49 +638,49 @@
         },
         {
           "time": "2026-12-16T17:00",
-          "temp": 12,
+          "temp": 13,
           "code": 0,
           "precipProb": 0
         },
         {
           "time": "2026-12-16T18:00",
-          "temp": 11,
+          "temp": 12,
           "code": 0,
           "precipProb": 0
         },
         {
           "time": "2026-12-16T19:00",
-          "temp": 10,
+          "temp": 11,
           "code": 0,
           "precipProb": 0
         },
         {
           "time": "2026-12-16T20:00",
-          "temp": 10,
-          "code": 0,
+          "temp": 11,
+          "code": 1,
           "precipProb": 0
         },
         {
           "time": "2026-12-16T21:00",
-          "temp": 10,
-          "code": 0,
+          "temp": 11,
+          "code": 1,
           "precipProb": 0
         },
         {
           "time": "2026-12-16T22:00",
-          "temp": 10,
-          "code": 0,
+          "temp": 11,
+          "code": 1,
           "precipProb": 0
         },
         {
           "time": "2026-12-16T23:00",
-          "temp": 10,
+          "temp": 11,
           "code": 0,
           "precipProb": 0
         },
         {
           "time": "2026-12-17T00:00",
-          "temp": 10,
+          "temp": 11,
           "code": 0,
           "precipProb": 0
         },
@@ -693,48 +693,48 @@
         {
           "time": "2026-12-17T02:00",
           "temp": 10,
-          "code": 0,
+          "code": 1,
           "precipProb": 0
         },
         {
           "time": "2026-12-17T03:00",
           "temp": 10,
-          "code": 0,
+          "code": 1,
           "precipProb": 0
         },
         {
           "time": "2026-12-17T04:00",
           "temp": 10,
-          "code": 0,
+          "code": 1,
           "precipProb": 0
         },
         {
           "time": "2026-12-17T05:00",
-          "temp": 9,
+          "temp": 10,
           "code": 1,
           "precipProb": 0
         },
         {
           "time": "2026-12-17T06:00",
-          "temp": 9,
+          "temp": 10,
           "code": 1,
           "precipProb": 0
         },
         {
           "time": "2026-12-17T07:00",
-          "temp": 9,
+          "temp": 10,
           "code": 1,
           "precipProb": 0
         },
         {
           "time": "2026-12-17T08:00",
-          "temp": 10,
+          "temp": 11,
           "code": 2,
           "precipProb": 0
         },
         {
           "time": "2026-12-17T09:00",
-          "temp": 11,
+          "temp": 12,
           "code": 2,
           "precipProb": 0
         },
@@ -747,230 +747,230 @@
         {
           "time": "2026-12-17T11:00",
           "temp": 13,
-          "code": 3,
+          "code": 2,
           "precipProb": 0
         },
         {
           "time": "2026-12-17T12:00",
-          "temp": 13,
-          "code": 3,
+          "temp": 14,
+          "code": 2,
           "precipProb": 0
         },
         {
           "time": "2026-12-17T13:00",
           "temp": 14,
-          "code": 3,
+          "code": 2,
           "precipProb": 0
         },
         {
           "time": "2026-12-17T14:00",
           "temp": 14,
-          "code": 3,
+          "code": 2,
           "precipProb": 0
         },
         {
           "time": "2026-12-17T15:00",
           "temp": 14,
-          "code": 3,
+          "code": 2,
           "precipProb": 0
         },
         {
           "time": "2026-12-17T16:00",
           "temp": 13,
-          "code": 3,
+          "code": 2,
           "precipProb": 0
         },
         {
           "time": "2026-12-17T17:00",
-          "temp": 12,
-          "code": 3,
+          "temp": 13,
+          "code": 2,
           "precipProb": 0
         },
         {
           "time": "2026-12-17T18:00",
-          "temp": 11,
-          "code": 3,
+          "temp": 13,
+          "code": 2,
           "precipProb": 0
         },
         {
           "time": "2026-12-17T19:00",
-          "temp": 10,
-          "code": 3,
+          "temp": 12,
+          "code": 2,
           "precipProb": 0
         },
         {
           "time": "2026-12-17T20:00",
-          "temp": 9,
+          "temp": 12,
           "code": 3,
           "precipProb": 0
         },
         {
           "time": "2026-12-17T21:00",
-          "temp": 9,
+          "temp": 12,
           "code": 3,
           "precipProb": 0
         },
         {
           "time": "2026-12-17T22:00",
-          "temp": 8,
+          "temp": 11,
           "code": 3,
           "precipProb": 0
         },
         {
           "time": "2026-12-17T23:00",
-          "temp": 8,
+          "temp": 11,
           "code": 3,
           "precipProb": 0
         },
         {
           "time": "2026-12-18T00:00",
-          "temp": 8,
+          "temp": 11,
           "code": 3,
           "precipProb": 0
         },
         {
           "time": "2026-12-18T01:00",
-          "temp": 8,
+          "temp": 12,
           "code": 3,
           "precipProb": 0
         },
         {
           "time": "2026-12-18T02:00",
-          "temp": 9,
+          "temp": 12,
           "code": 3,
           "precipProb": 1
         },
         {
           "time": "2026-12-18T03:00",
-          "temp": 9,
+          "temp": 12,
           "code": 3,
           "precipProb": 2
         },
         {
           "time": "2026-12-18T04:00",
-          "temp": 10,
-          "code": 3,
-          "precipProb": 3
-        },
-        {
-          "time": "2026-12-18T05:00",
-          "temp": 10,
+          "temp": 13,
           "code": 3,
           "precipProb": 4
         },
         {
-          "time": "2026-12-18T06:00",
-          "temp": 11,
-          "code": 3,
-          "precipProb": 6
+          "time": "2026-12-18T05:00",
+          "temp": 13,
+          "code": 80,
+          "precipProb": 5
         },
         {
-          "time": "2026-12-18T07:00",
-          "temp": 11,
-          "code": 3,
+          "time": "2026-12-18T06:00",
+          "temp": 13,
+          "code": 80,
           "precipProb": 7
         },
         {
+          "time": "2026-12-18T07:00",
+          "temp": 14,
+          "code": 80,
+          "precipProb": 8
+        },
+        {
           "time": "2026-12-18T08:00",
-          "temp": 12,
-          "code": 2,
+          "temp": 14,
+          "code": 3,
           "precipProb": 9
         },
         {
           "time": "2026-12-18T09:00",
-          "temp": 13,
-          "code": 2,
-          "precipProb": 10
+          "temp": 15,
+          "code": 3,
+          "precipProb": 11
         },
         {
           "time": "2026-12-18T10:00",
-          "temp": 14,
-          "code": 2,
+          "temp": 15,
+          "code": 3,
           "precipProb": 12
         },
         {
           "time": "2026-12-18T11:00",
-          "temp": 14,
+          "temp": 15,
           "code": 3,
-          "precipProb": 14
+          "precipProb": 12
         },
         {
           "time": "2026-12-18T12:00",
           "temp": 14,
           "code": 3,
-          "precipProb": 16
+          "precipProb": 13
         },
         {
           "time": "2026-12-18T13:00",
           "temp": 14,
           "code": 3,
-          "precipProb": 18
+          "precipProb": 14
         },
         {
           "time": "2026-12-18T14:00",
           "temp": 14,
           "code": 3,
-          "precipProb": 20
+          "precipProb": 15
         },
         {
           "time": "2026-12-18T15:00",
-          "temp": 13,
+          "temp": 14,
           "code": 3,
-          "precipProb": 22
+          "precipProb": 18
         },
         {
           "time": "2026-12-18T16:00",
-          "temp": 13,
+          "temp": 14,
           "code": 3,
-          "precipProb": 25
+          "precipProb": 21
         },
         {
           "time": "2026-12-18T17:00",
-          "temp": 13,
+          "temp": 14,
           "code": 3,
-          "precipProb": 28
+          "precipProb": 24
         },
         {
           "time": "2026-12-18T18:00",
           "temp": 13,
           "code": 3,
-          "precipProb": 30
+          "precipProb": 27
         },
         {
           "time": "2026-12-18T19:00",
           "temp": 13,
           "code": 3,
-          "precipProb": 33
+          "precipProb": 30
         },
         {
           "time": "2026-12-18T20:00",
           "temp": 13,
           "code": 80,
-          "precipProb": 36
+          "precipProb": 33
         },
         {
           "time": "2026-12-18T21:00",
           "temp": 13,
           "code": 80,
-          "precipProb": 39
+          "precipProb": 36
         },
         {
           "time": "2026-12-18T22:00",
           "temp": 13,
           "code": 80,
-          "precipProb": 41
+          "precipProb": 40
         },
         {
           "time": "2026-12-18T23:00",
           "temp": 13,
           "code": 80,
-          "precipProb": 44
+          "precipProb": 43
         },
         {
           "time": "2026-12-19T00:00",
           "temp": 13,
           "code": 80,
-          "precipProb": 46
+          "precipProb": 45
         },
         {
           "time": "2026-12-19T01:00",
@@ -981,134 +981,134 @@
         {
           "time": "2026-12-19T02:00",
           "temp": 13,
-          "code": 80,
+          "code": 3,
           "precipProb": 50
         },
         {
           "time": "2026-12-19T03:00",
-          "temp": 13,
-          "code": 80,
-          "precipProb": 52
-        },
-        {
-          "time": "2026-12-19T04:00",
-          "temp": 13,
-          "code": 80,
+          "temp": 14,
+          "code": 3,
           "precipProb": 53
         },
         {
-          "time": "2026-12-19T05:00",
-          "temp": 13,
-          "code": 80,
+          "time": "2026-12-19T04:00",
+          "temp": 14,
+          "code": 3,
           "precipProb": 55
         },
         {
+          "time": "2026-12-19T05:00",
+          "temp": 14,
+          "code": 80,
+          "precipProb": 57
+        },
+        {
           "time": "2026-12-19T06:00",
-          "temp": 13,
-          "code": 80,
-          "precipProb": 56
-        },
-        {
-          "time": "2026-12-19T07:00",
-          "temp": 13,
-          "code": 80,
-          "precipProb": 58
-        },
-        {
-          "time": "2026-12-19T08:00",
-          "temp": 13,
+          "temp": 14,
           "code": 80,
           "precipProb": 59
         },
         {
-          "time": "2026-12-19T09:00",
-          "temp": 13,
+          "time": "2026-12-19T07:00",
+          "temp": 14,
           "code": 80,
           "precipProb": 60
         },
         {
-          "time": "2026-12-19T10:00",
-          "temp": 13,
+          "time": "2026-12-19T08:00",
+          "temp": 14,
           "code": 80,
           "precipProb": 62
         },
         {
-          "time": "2026-12-19T11:00",
-          "temp": 13,
-          "code": 80,
-          "precipProb": 63
-        },
-        {
-          "time": "2026-12-19T12:00",
-          "temp": 13,
+          "time": "2026-12-19T09:00",
+          "temp": 14,
           "code": 80,
           "precipProb": 64
         },
         {
-          "time": "2026-12-19T13:00",
-          "temp": 13,
+          "time": "2026-12-19T10:00",
+          "temp": 14,
           "code": 80,
           "precipProb": 65
         },
         {
-          "time": "2026-12-19T14:00",
-          "temp": 13,
+          "time": "2026-12-19T11:00",
+          "temp": 14,
           "code": 80,
-          "precipProb": 66
+          "precipProb": 67
+        },
+        {
+          "time": "2026-12-19T12:00",
+          "temp": 14,
+          "code": 80,
+          "precipProb": 69
+        },
+        {
+          "time": "2026-12-19T13:00",
+          "temp": 14,
+          "code": 80,
+          "precipProb": 70
+        },
+        {
+          "time": "2026-12-19T14:00",
+          "temp": 14,
+          "code": 80,
+          "precipProb": 71
         },
         {
           "time": "2026-12-19T15:00",
           "temp": 13,
           "code": 80,
-          "precipProb": 67
+          "precipProb": 73
         },
         {
           "time": "2026-12-19T16:00",
           "temp": 13,
           "code": 80,
-          "precipProb": 68
+          "precipProb": 74
         },
         {
           "time": "2026-12-19T17:00",
           "temp": 13,
-          "code": 61,
-          "precipProb": 69
+          "code": 80,
+          "precipProb": 75
         },
         {
           "time": "2026-12-19T18:00",
-          "temp": 13,
-          "code": 61,
-          "precipProb": 70
+          "temp": 14,
+          "code": 80,
+          "precipProb": 76
         },
         {
           "time": "2026-12-19T19:00",
-          "temp": 13,
-          "code": 61,
-          "precipProb": 71
+          "temp": 14,
+          "code": 80,
+          "precipProb": 77
         },
         {
           "time": "2026-12-19T20:00",
-          "temp": 13,
+          "temp": 14,
           "code": 80,
-          "precipProb": 72
+          "precipProb": 78
         },
         {
           "time": "2026-12-19T21:00",
-          "temp": 13,
+          "temp": 14,
           "code": 80,
-          "precipProb": 72
+          "precipProb": 79
         },
         {
           "time": "2026-12-19T22:00",
-          "temp": 13,
+          "temp": 14,
           "code": 80,
-          "precipProb": 73
+          "precipProb": 80
         },
         {
           "time": "2026-12-19T23:00",
-          "temp": 13,
+          "temp": 14,
           "code": 80,
-          "precipProb": 74
+          "precipProb": 81
         }
       ]
     },
@@ -1122,13 +1122,13 @@
         "wind": "km/h"
       },
       "current": {
-        "time": "2026-12-13T05:00",
-        "temp": -1,
-        "feelsLike": -4,
-        "humidity": 76,
-        "code": 1,
-        "wind": 4,
-        "windDir": 270,
+        "time": "2026-12-13T20:15",
+        "temp": 6,
+        "feelsLike": 3,
+        "humidity": 67,
+        "code": 3,
+        "wind": 9,
+        "windDir": 257,
         "isDay": false,
         "precipitation": 0
       },
@@ -1136,9 +1136,9 @@
         {
           "date": "2026-12-13",
           "code": 61,
-          "max": 8,
+          "max": 7,
           "min": -1,
-          "precipProb": 23,
+          "precipProb": 53,
           "precipSum": 0,
           "windMax": 13,
           "sunrise": "2026-12-13T07:28",
@@ -1146,21 +1146,21 @@
         },
         {
           "date": "2026-12-14",
-          "code": 80,
-          "max": 11,
-          "min": 4,
-          "precipProb": 35,
-          "precipSum": 0.1,
-          "windMax": 14,
+          "code": 61,
+          "max": 10,
+          "min": 3,
+          "precipProb": 58,
+          "precipSum": 0,
+          "windMax": 11,
           "sunrise": "2026-12-14T07:29",
           "sunset": "2026-12-14T16:11"
         },
         {
           "date": "2026-12-15",
-          "code": 3,
+          "code": 45,
           "max": 8,
-          "min": 3,
-          "precipProb": 8,
+          "min": 1,
+          "precipProb": 10,
           "precipSum": 0,
           "windMax": 4,
           "sunrise": "2026-12-15T07:30",
@@ -1169,11 +1169,11 @@
         {
           "date": "2026-12-16",
           "code": 45,
-          "max": 6,
-          "min": 2,
+          "max": 7,
+          "min": 1,
           "precipProb": 0,
           "precipSum": 0,
-          "windMax": 4,
+          "windMax": 5,
           "sunrise": "2026-12-16T07:30",
           "sunset": "2026-12-16T16:12"
         },
@@ -1181,7 +1181,7 @@
           "date": "2026-12-17",
           "code": 3,
           "max": 12,
-          "min": 1,
+          "min": 4,
           "precipProb": 0,
           "precipSum": 0,
           "windMax": 11,
@@ -1190,23 +1190,23 @@
         },
         {
           "date": "2026-12-18",
-          "code": 3,
-          "max": 15,
-          "min": 6,
-          "precipProb": 5,
-          "precipSum": 0,
-          "windMax": 16,
+          "code": 61,
+          "max": 13,
+          "min": 7,
+          "precipProb": 10,
+          "precipSum": 0.3,
+          "windMax": 5,
           "sunrise": "2026-12-18T07:32",
           "sunset": "2026-12-18T16:12"
         },
         {
           "date": "2026-12-19",
-          "code": 3,
-          "max": 16,
-          "min": 8,
-          "precipProb": 13,
-          "precipSum": 0,
-          "windMax": 9,
+          "code": 61,
+          "max": 15,
+          "min": 9,
+          "precipProb": 10,
+          "precipSum": 0.9,
+          "windMax": 15,
           "sunrise": "2026-12-19T07:32",
           "sunset": "2026-12-19T16:13"
         }
@@ -1244,7 +1244,7 @@
         },
         {
           "time": "2026-12-13T05:00",
-          "temp": -1,
+          "temp": 0,
           "code": 1,
           "precipProb": 0
         },
@@ -1257,7 +1257,7 @@
         {
           "time": "2026-12-13T07:00",
           "temp": -1,
-          "code": 3,
+          "code": 2,
           "precipProb": 0
         },
         {
@@ -1274,139 +1274,139 @@
         },
         {
           "time": "2026-12-13T10:00",
-          "temp": 0,
+          "temp": -1,
           "code": 3,
           "precipProb": 0
         },
         {
           "time": "2026-12-13T11:00",
-          "temp": 1,
+          "temp": 0,
           "code": 3,
           "precipProb": 0
         },
         {
           "time": "2026-12-13T12:00",
-          "temp": 3,
+          "temp": 2,
           "code": 3,
           "precipProb": 0
         },
         {
           "time": "2026-12-13T13:00",
-          "temp": 4,
+          "temp": 3,
           "code": 3,
           "precipProb": 0
         },
         {
           "time": "2026-12-13T14:00",
-          "temp": 5,
+          "temp": 4,
           "code": 3,
           "precipProb": 0
         },
         {
           "time": "2026-12-13T15:00",
-          "temp": 6,
+          "temp": 4,
           "code": 3,
           "precipProb": 0
         },
         {
           "time": "2026-12-13T16:00",
-          "temp": 6,
+          "temp": 4,
           "code": 3,
           "precipProb": 0
         },
         {
           "time": "2026-12-13T17:00",
-          "temp": 6,
+          "temp": 4,
           "code": 3,
           "precipProb": 0
         },
         {
           "time": "2026-12-13T18:00",
-          "temp": 7,
+          "temp": 6,
           "code": 3,
           "precipProb": 0
         },
         {
           "time": "2026-12-13T19:00",
-          "temp": 7,
+          "temp": 6,
           "code": 3,
           "precipProb": 3
         },
         {
           "time": "2026-12-13T20:00",
-          "temp": 7,
-          "code": 61,
-          "precipProb": 8
+          "temp": 6,
+          "code": 3,
+          "precipProb": 3
         },
         {
           "time": "2026-12-13T21:00",
-          "temp": 7,
+          "temp": 6,
           "code": 3,
-          "precipProb": 10
+          "precipProb": 8
         },
         {
           "time": "2026-12-13T22:00",
           "temp": 7,
-          "code": 3,
-          "precipProb": 13
+          "code": 61,
+          "precipProb": 33
         },
         {
           "time": "2026-12-13T23:00",
-          "temp": 8,
-          "code": 3,
-          "precipProb": 23
+          "temp": 7,
+          "code": 61,
+          "precipProb": 53
         },
         {
           "time": "2026-12-14T00:00",
-          "temp": 8,
+          "temp": 7,
           "code": 61,
-          "precipProb": 23
+          "precipProb": 43
         },
         {
           "time": "2026-12-14T01:00",
-          "temp": 8,
+          "temp": 7,
           "code": 61,
-          "precipProb": 15
+          "precipProb": 58
         },
         {
           "time": "2026-12-14T02:00",
           "temp": 7,
           "code": 3,
-          "precipProb": 10
+          "precipProb": 43
         },
         {
           "time": "2026-12-14T03:00",
-          "temp": 8,
-          "code": 61,
-          "precipProb": 8
+          "temp": 7,
+          "code": 2,
+          "precipProb": 23
         },
         {
           "time": "2026-12-14T04:00",
           "temp": 7,
-          "code": 2,
+          "code": 0,
           "precipProb": 0
         },
         {
           "time": "2026-12-14T05:00",
           "temp": 6,
-          "code": 1,
+          "code": 0,
           "precipProb": 0
         },
         {
           "time": "2026-12-14T06:00",
-          "temp": 6,
+          "temp": 5,
           "code": 0,
-          "precipProb": 3
+          "precipProb": 0
         },
         {
           "time": "2026-12-14T07:00",
-          "temp": 6,
+          "temp": 4,
           "code": 0,
-          "precipProb": 3
+          "precipProb": 0
         },
         {
           "time": "2026-12-14T08:00",
-          "temp": 5,
+          "temp": 3,
           "code": 1,
           "precipProb": 0
         },
@@ -1418,79 +1418,79 @@
         },
         {
           "time": "2026-12-14T10:00",
+          "temp": 4,
+          "code": 3,
+          "precipProb": 0
+        },
+        {
+          "time": "2026-12-14T11:00",
+          "temp": 4,
+          "code": 3,
+          "precipProb": 0
+        },
+        {
+          "time": "2026-12-14T12:00",
           "temp": 5,
           "code": 3,
           "precipProb": 3
         },
         {
-          "time": "2026-12-14T11:00",
-          "temp": 6,
+          "time": "2026-12-14T13:00",
+          "temp": 7,
           "code": 3,
           "precipProb": 3
         },
         {
-          "time": "2026-12-14T12:00",
-          "temp": 9,
-          "code": 3,
-          "precipProb": 10
-        },
-        {
-          "time": "2026-12-14T13:00",
-          "temp": 11,
-          "code": 3,
-          "precipProb": 10
-        },
-        {
           "time": "2026-12-14T14:00",
-          "temp": 11,
+          "temp": 10,
           "code": 3,
-          "precipProb": 23
+          "precipProb": 15
         },
         {
           "time": "2026-12-14T15:00",
-          "temp": 9,
-          "code": 80,
-          "precipProb": 35
+          "temp": 10,
+          "code": 3,
+          "precipProb": 25
         },
         {
           "time": "2026-12-14T16:00",
           "temp": 9,
           "code": 3,
-          "precipProb": 23
+          "precipProb": 48
         },
         {
           "time": "2026-12-14T17:00",
-          "temp": 8,
+          "temp": 7,
           "code": 3,
-          "precipProb": 23
+          "precipProb": 38
         },
         {
           "time": "2026-12-14T18:00",
-          "temp": 7,
+          "temp": 5,
           "code": 3,
-          "precipProb": 15
+          "precipProb": 35
         },
         {
           "time": "2026-12-14T19:00",
-          "temp": 6,
+          "temp": 5,
           "code": 3,
-          "precipProb": 10
+          "precipProb": 30
         },
         {
           "time": "2026-12-14T20:00",
           "temp": 5,
           "code": 3,
-          "precipProb": 13
+          "precipProb": 25
         },
         {
           "time": "2026-12-14T21:00",
-          "temp": 6,
+          "temp": 5,
           "code": 3,
-          "precipProb": 10
+          "precipProb": 18
         },
         {
           "time": "2026-12-14T22:00",
-          "temp": 6,
+          "temp": 5,
           "code": 3,
           "precipProb": 13
         },
@@ -1498,173 +1498,173 @@
           "time": "2026-12-14T23:00",
           "temp": 5,
           "code": 3,
-          "precipProb": 8
+          "precipProb": 10
         },
         {
           "time": "2026-12-15T00:00",
           "temp": 5,
           "code": 3,
-          "precipProb": 3
+          "precipProb": 8
         },
         {
           "time": "2026-12-15T01:00",
-          "temp": 4,
+          "temp": 5,
           "code": 3,
           "precipProb": 5
         },
         {
           "time": "2026-12-15T02:00",
-          "temp": 3,
+          "temp": 5,
           "code": 3,
           "precipProb": 5
         },
         {
           "time": "2026-12-15T03:00",
-          "temp": 3,
-          "code": 2,
-          "precipProb": 7
-        },
-        {
-          "time": "2026-12-15T04:00",
-          "temp": 3,
+          "temp": 4,
           "code": 3,
           "precipProb": 8
         },
         {
-          "time": "2026-12-15T05:00",
-          "temp": 3,
+          "time": "2026-12-15T04:00",
+          "temp": 4,
           "code": 3,
-          "precipProb": 7
+          "precipProb": 0
+        },
+        {
+          "time": "2026-12-15T05:00",
+          "temp": 4,
+          "code": 2,
+          "precipProb": 3
         },
         {
           "time": "2026-12-15T06:00",
-          "temp": 3,
+          "temp": 4,
           "code": 3,
-          "precipProb": 6
+          "precipProb": 5
         },
         {
           "time": "2026-12-15T07:00",
-          "temp": 3,
+          "temp": 4,
           "code": 3,
-          "precipProb": 5
+          "precipProb": 3
         },
         {
           "time": "2026-12-15T08:00",
           "temp": 3,
           "code": 3,
-          "precipProb": 4
+          "precipProb": 10
         },
         {
           "time": "2026-12-15T09:00",
-          "temp": 4,
+          "temp": 3,
           "code": 3,
-          "precipProb": 4
+          "precipProb": 5
         },
         {
           "time": "2026-12-15T10:00",
           "temp": 5,
           "code": 3,
-          "precipProb": 3
+          "precipProb": 0
         },
         {
           "time": "2026-12-15T11:00",
           "temp": 6,
           "code": 3,
-          "precipProb": 2
+          "precipProb": 0
         },
         {
           "time": "2026-12-15T12:00",
           "temp": 7,
-          "code": 2,
-          "precipProb": 1
+          "code": 3,
+          "precipProb": 0
         },
         {
           "time": "2026-12-15T13:00",
-          "temp": 7,
-          "code": 2,
+          "temp": 8,
+          "code": 3,
           "precipProb": 0
         },
         {
           "time": "2026-12-15T14:00",
           "temp": 8,
-          "code": 2,
+          "code": 3,
           "precipProb": 0
         },
         {
           "time": "2026-12-15T15:00",
-          "temp": 7,
-          "code": 2,
+          "temp": 8,
+          "code": 3,
           "precipProb": 0
         },
         {
           "time": "2026-12-15T16:00",
-          "temp": 7,
+          "temp": 8,
           "code": 2,
           "precipProb": 0
         },
         {
           "time": "2026-12-15T17:00",
-          "temp": 6,
-          "code": 3,
-          "precipProb": 0
-        },
-        {
-          "time": "2026-12-15T18:00",
-          "temp": 6,
-          "code": 3,
-          "precipProb": 0
-        },
-        {
-          "time": "2026-12-15T19:00",
-          "temp": 6,
+          "temp": 7,
           "code": 2,
           "precipProb": 0
         },
         {
+          "time": "2026-12-15T18:00",
+          "temp": 5,
+          "code": 1,
+          "precipProb": 0
+        },
+        {
+          "time": "2026-12-15T19:00",
+          "temp": 4,
+          "code": 0,
+          "precipProb": 0
+        },
+        {
           "time": "2026-12-15T20:00",
-          "temp": 6,
-          "code": 3,
+          "temp": 3,
+          "code": 2,
           "precipProb": 0
         },
         {
           "time": "2026-12-15T21:00",
-          "temp": 6,
+          "temp": 3,
           "code": 2,
           "precipProb": 0
         },
         {
           "time": "2026-12-15T22:00",
-          "temp": 6,
-          "code": 2,
+          "temp": 2,
+          "code": 45,
           "precipProb": 0
         },
         {
           "time": "2026-12-15T23:00",
-          "temp": 5,
-          "code": 2,
+          "temp": 2,
+          "code": 45,
           "precipProb": 0
         },
         {
           "time": "2026-12-16T00:00",
-          "temp": 5,
-          "code": 2,
+          "temp": 1,
+          "code": 45,
           "precipProb": 0
         },
         {
           "time": "2026-12-16T01:00",
-          "temp": 4,
-          "code": 2,
+          "temp": 2,
+          "code": 45,
           "precipProb": 0
         },
         {
           "time": "2026-12-16T02:00",
-          "temp": 3,
+          "temp": 2,
           "code": 45,
           "precipProb": 0
         },
         {
           "time": "2026-12-16T03:00",
-          "temp": 3,
+          "temp": 2,
           "code": 45,
           "precipProb": 0
         },
@@ -1694,182 +1694,182 @@
         },
         {
           "time": "2026-12-16T08:00",
-          "temp": 3,
+          "temp": 2,
           "code": 45,
           "precipProb": 0
         },
         {
           "time": "2026-12-16T09:00",
-          "temp": 3,
+          "temp": 2,
           "code": 45,
           "precipProb": 0
         },
         {
           "time": "2026-12-16T10:00",
-          "temp": 4,
+          "temp": 3,
           "code": 45,
           "precipProb": 0
         },
         {
           "time": "2026-12-16T11:00",
-          "temp": 5,
-          "code": 1,
+          "temp": 4,
+          "code": 45,
           "precipProb": 0
         },
         {
           "time": "2026-12-16T12:00",
-          "temp": 5,
-          "code": 1,
+          "temp": 4,
+          "code": 45,
           "precipProb": 0
         },
         {
           "time": "2026-12-16T13:00",
-          "temp": 6,
-          "code": 1,
+          "temp": 5,
+          "code": 2,
           "precipProb": 0
         },
         {
           "time": "2026-12-16T14:00",
           "temp": 6,
-          "code": 0,
+          "code": 1,
           "precipProb": 0
         },
         {
           "time": "2026-12-16T15:00",
-          "temp": 6,
-          "code": 0,
-          "precipProb": 0
-        },
-        {
-          "time": "2026-12-16T16:00",
-          "temp": 6,
-          "code": 0,
-          "precipProb": 0
-        },
-        {
-          "time": "2026-12-16T17:00",
-          "temp": 6,
-          "code": 1,
-          "precipProb": 0
-        },
-        {
-          "time": "2026-12-16T18:00",
-          "temp": 5,
-          "code": 1,
-          "precipProb": 0
-        },
-        {
-          "time": "2026-12-16T19:00",
-          "temp": 5,
-          "code": 1,
-          "precipProb": 0
-        },
-        {
-          "time": "2026-12-16T20:00",
-          "temp": 4,
-          "code": 1,
-          "precipProb": 0
-        },
-        {
-          "time": "2026-12-16T21:00",
-          "temp": 4,
-          "code": 1,
-          "precipProb": 0
-        },
-        {
-          "time": "2026-12-16T22:00",
-          "temp": 3,
-          "code": 1,
-          "precipProb": 0
-        },
-        {
-          "time": "2026-12-16T23:00",
-          "temp": 3,
-          "code": 1,
-          "precipProb": 0
-        },
-        {
-          "time": "2026-12-17T00:00",
-          "temp": 2,
-          "code": 1,
-          "precipProb": 0
-        },
-        {
-          "time": "2026-12-17T01:00",
-          "temp": 1,
-          "code": 1,
-          "precipProb": 0
-        },
-        {
-          "time": "2026-12-17T02:00",
-          "temp": 1,
-          "code": 1,
-          "precipProb": 0
-        },
-        {
-          "time": "2026-12-17T03:00",
-          "temp": 1,
-          "code": 1,
-          "precipProb": 0
-        },
-        {
-          "time": "2026-12-17T04:00",
-          "temp": 2,
-          "code": 1,
-          "precipProb": 0
-        },
-        {
-          "time": "2026-12-17T05:00",
-          "temp": 2,
-          "code": 1,
-          "precipProb": 0
-        },
-        {
-          "time": "2026-12-17T06:00",
-          "temp": 2,
-          "code": 1,
-          "precipProb": 0
-        },
-        {
-          "time": "2026-12-17T07:00",
-          "temp": 2,
-          "code": 1,
-          "precipProb": 0
-        },
-        {
-          "time": "2026-12-17T08:00",
-          "temp": 3,
-          "code": 1,
-          "precipProb": 0
-        },
-        {
-          "time": "2026-12-17T09:00",
-          "temp": 5,
-          "code": 1,
-          "precipProb": 0
-        },
-        {
-          "time": "2026-12-17T10:00",
           "temp": 7,
           "code": 1,
           "precipProb": 0
         },
         {
-          "time": "2026-12-17T11:00",
-          "temp": 8,
+          "time": "2026-12-16T16:00",
+          "temp": 6,
+          "code": 1,
+          "precipProb": 0
+        },
+        {
+          "time": "2026-12-16T17:00",
+          "temp": 5,
           "code": 2,
           "precipProb": 0
         },
         {
-          "time": "2026-12-17T12:00",
-          "temp": 10,
+          "time": "2026-12-16T18:00",
+          "temp": 4,
           "code": 2,
+          "precipProb": 0
+        },
+        {
+          "time": "2026-12-16T19:00",
+          "temp": 4,
+          "code": 2,
+          "precipProb": 0
+        },
+        {
+          "time": "2026-12-16T20:00",
+          "temp": 3,
+          "code": 3,
+          "precipProb": 0
+        },
+        {
+          "time": "2026-12-16T21:00",
+          "temp": 3,
+          "code": 3,
+          "precipProb": 0
+        },
+        {
+          "time": "2026-12-16T22:00",
+          "temp": 3,
+          "code": 3,
+          "precipProb": 0
+        },
+        {
+          "time": "2026-12-16T23:00",
+          "temp": 3,
+          "code": 3,
+          "precipProb": 0
+        },
+        {
+          "time": "2026-12-17T00:00",
+          "temp": 4,
+          "code": 3,
+          "precipProb": 0
+        },
+        {
+          "time": "2026-12-17T01:00",
+          "temp": 4,
+          "code": 3,
+          "precipProb": 0
+        },
+        {
+          "time": "2026-12-17T02:00",
+          "temp": 4,
+          "code": 2,
+          "precipProb": 0
+        },
+        {
+          "time": "2026-12-17T03:00",
+          "temp": 4,
+          "code": 2,
+          "precipProb": 0
+        },
+        {
+          "time": "2026-12-17T04:00",
+          "temp": 4,
+          "code": 2,
+          "precipProb": 0
+        },
+        {
+          "time": "2026-12-17T05:00",
+          "temp": 4,
+          "code": 1,
+          "precipProb": 0
+        },
+        {
+          "time": "2026-12-17T06:00",
+          "temp": 4,
+          "code": 1,
+          "precipProb": 0
+        },
+        {
+          "time": "2026-12-17T07:00",
+          "temp": 5,
+          "code": 1,
+          "precipProb": 0
+        },
+        {
+          "time": "2026-12-17T08:00",
+          "temp": 6,
+          "code": 1,
+          "precipProb": 0
+        },
+        {
+          "time": "2026-12-17T09:00",
+          "temp": 7,
+          "code": 1,
+          "precipProb": 0
+        },
+        {
+          "time": "2026-12-17T10:00",
+          "temp": 8,
+          "code": 1,
+          "precipProb": 0
+        },
+        {
+          "time": "2026-12-17T11:00",
+          "temp": 10,
+          "code": 3,
+          "precipProb": 0
+        },
+        {
+          "time": "2026-12-17T12:00",
+          "temp": 11,
+          "code": 3,
           "precipProb": 0
         },
         {
           "time": "2026-12-17T13:00",
           "temp": 12,
-          "code": 2,
+          "code": 3,
           "precipProb": 0
         },
         {
@@ -1893,332 +1893,332 @@
         {
           "time": "2026-12-17T17:00",
           "temp": 10,
-          "code": 2,
+          "code": 3,
           "precipProb": 0
         },
         {
           "time": "2026-12-17T18:00",
           "temp": 9,
-          "code": 2,
+          "code": 3,
           "precipProb": 0
         },
         {
           "time": "2026-12-17T19:00",
-          "temp": 8,
-          "code": 2,
+          "temp": 9,
+          "code": 3,
           "precipProb": 0
         },
         {
           "time": "2026-12-17T20:00",
-          "temp": 9,
-          "code": 2,
+          "temp": 8,
+          "code": 3,
           "precipProb": 0
         },
         {
           "time": "2026-12-17T21:00",
           "temp": 8,
-          "code": 2,
+          "code": 3,
           "precipProb": 0
         },
         {
           "time": "2026-12-17T22:00",
           "temp": 8,
-          "code": 2,
+          "code": 3,
           "precipProb": 0
         },
         {
           "time": "2026-12-17T23:00",
-          "temp": 7,
+          "temp": 8,
           "code": 3,
           "precipProb": 0
         },
         {
           "time": "2026-12-18T00:00",
-          "temp": 7,
+          "temp": 8,
           "code": 3,
           "precipProb": 0
         },
         {
           "time": "2026-12-18T01:00",
-          "temp": 7,
+          "temp": 8,
           "code": 3,
           "precipProb": 0
         },
         {
           "time": "2026-12-18T02:00",
-          "temp": 6,
+          "temp": 7,
           "code": 3,
-          "precipProb": 0
+          "precipProb": 1
         },
         {
           "time": "2026-12-18T03:00",
-          "temp": 6,
+          "temp": 7,
           "code": 3,
-          "precipProb": 1
+          "precipProb": 2
         },
         {
           "time": "2026-12-18T04:00",
-          "temp": 6,
+          "temp": 7,
           "code": 3,
-          "precipProb": 1
+          "precipProb": 3
         },
         {
           "time": "2026-12-18T05:00",
-          "temp": 6,
-          "code": 3,
-          "precipProb": 2
-        },
-        {
-          "time": "2026-12-18T06:00",
-          "temp": 6,
-          "code": 3,
-          "precipProb": 2
-        },
-        {
-          "time": "2026-12-18T07:00",
-          "temp": 6,
-          "code": 3,
-          "precipProb": 3
-        },
-        {
-          "time": "2026-12-18T08:00",
-          "temp": 6,
-          "code": 3,
-          "precipProb": 3
-        },
-        {
-          "time": "2026-12-18T09:00",
           "temp": 7,
           "code": 3,
           "precipProb": 4
         },
         {
-          "time": "2026-12-18T10:00",
+          "time": "2026-12-18T06:00",
+          "temp": 7,
+          "code": 3,
+          "precipProb": 5
+        },
+        {
+          "time": "2026-12-18T07:00",
+          "temp": 7,
+          "code": 3,
+          "precipProb": 5
+        },
+        {
+          "time": "2026-12-18T08:00",
+          "temp": 7,
+          "code": 3,
+          "precipProb": 5
+        },
+        {
+          "time": "2026-12-18T09:00",
           "temp": 8,
+          "code": 3,
+          "precipProb": 5
+        },
+        {
+          "time": "2026-12-18T10:00",
+          "temp": 9,
           "code": 3,
           "precipProb": 4
         },
         {
           "time": "2026-12-18T11:00",
           "temp": 10,
-          "code": 3,
-          "precipProb": 5
+          "code": 1,
+          "precipProb": 4
         },
         {
           "time": "2026-12-18T12:00",
-          "temp": 13,
-          "code": 3,
-          "precipProb": 5
+          "temp": 12,
+          "code": 1,
+          "precipProb": 3
         },
         {
           "time": "2026-12-18T13:00",
-          "temp": 15,
-          "code": 3,
-          "precipProb": 5
+          "temp": 13,
+          "code": 1,
+          "precipProb": 3
         },
         {
           "time": "2026-12-18T14:00",
-          "temp": 15,
+          "temp": 13,
           "code": 2,
-          "precipProb": 5
+          "precipProb": 3
         },
         {
           "time": "2026-12-18T15:00",
-          "temp": 15,
+          "temp": 13,
           "code": 2,
-          "precipProb": 5
+          "precipProb": 4
         },
         {
           "time": "2026-12-18T16:00",
-          "temp": 14,
+          "temp": 12,
           "code": 2,
           "precipProb": 5
         },
         {
           "time": "2026-12-18T17:00",
-          "temp": 14,
-          "code": 3,
-          "precipProb": 4
-        },
-        {
-          "time": "2026-12-18T18:00",
-          "temp": 12,
-          "code": 3,
-          "precipProb": 4
-        },
-        {
-          "time": "2026-12-18T19:00",
           "temp": 11,
-          "code": 3,
-          "precipProb": 4
-        },
-        {
-          "time": "2026-12-18T20:00",
-          "temp": 11,
-          "code": 3,
-          "precipProb": 3
-        },
-        {
-          "time": "2026-12-18T21:00",
-          "temp": 11,
-          "code": 3,
-          "precipProb": 3
-        },
-        {
-          "time": "2026-12-18T22:00",
-          "temp": 11,
-          "code": 3,
-          "precipProb": 3
-        },
-        {
-          "time": "2026-12-18T23:00",
-          "temp": 11,
-          "code": 3,
-          "precipProb": 3
-        },
-        {
-          "time": "2026-12-19T00:00",
-          "temp": 11,
-          "code": 3,
-          "precipProb": 3
-        },
-        {
-          "time": "2026-12-19T01:00",
-          "temp": 10,
-          "code": 3,
-          "precipProb": 3
-        },
-        {
-          "time": "2026-12-19T02:00",
-          "temp": 10,
-          "code": 2,
-          "precipProb": 3
-        },
-        {
-          "time": "2026-12-19T03:00",
-          "temp": 9,
-          "code": 2,
-          "precipProb": 4
-        },
-        {
-          "time": "2026-12-19T04:00",
-          "temp": 9,
           "code": 2,
           "precipProb": 5
         },
         {
-          "time": "2026-12-19T05:00",
-          "temp": 9,
-          "code": 3,
+          "time": "2026-12-18T18:00",
+          "temp": 10,
+          "code": 2,
           "precipProb": 6
         },
         {
-          "time": "2026-12-19T06:00",
+          "time": "2026-12-18T19:00",
           "temp": 9,
-          "code": 3,
+          "code": 2,
           "precipProb": 7
         },
         {
-          "time": "2026-12-19T07:00",
+          "time": "2026-12-18T20:00",
+          "temp": 9,
+          "code": 3,
+          "precipProb": 8
+        },
+        {
+          "time": "2026-12-18T21:00",
+          "temp": 9,
+          "code": 3,
+          "precipProb": 8
+        },
+        {
+          "time": "2026-12-18T22:00",
           "temp": 9,
           "code": 3,
           "precipProb": 9
         },
         {
-          "time": "2026-12-19T08:00",
+          "time": "2026-12-18T23:00",
+          "temp": 9,
+          "code": 61,
+          "precipProb": 10
+        },
+        {
+          "time": "2026-12-19T00:00",
+          "temp": 9,
+          "code": 61,
+          "precipProb": 10
+        },
+        {
+          "time": "2026-12-19T01:00",
+          "temp": 9,
+          "code": 61,
+          "precipProb": 10
+        },
+        {
+          "time": "2026-12-19T02:00",
           "temp": 9,
           "code": 2,
           "precipProb": 10
         },
         {
-          "time": "2026-12-19T09:00",
+          "time": "2026-12-19T03:00",
           "temp": 9,
           "code": 2,
-          "precipProb": 11
+          "precipProb": 10
         },
         {
-          "time": "2026-12-19T10:00",
-          "temp": 10,
+          "time": "2026-12-19T04:00",
+          "temp": 9,
           "code": 2,
-          "precipProb": 12
-        },
-        {
-          "time": "2026-12-19T11:00",
-          "temp": 12,
-          "code": 3,
-          "precipProb": 12
-        },
-        {
-          "time": "2026-12-19T12:00",
-          "temp": 14,
-          "code": 3,
-          "precipProb": 13
-        },
-        {
-          "time": "2026-12-19T13:00",
-          "temp": 15,
-          "code": 3,
-          "precipProb": 13
-        },
-        {
-          "time": "2026-12-19T14:00",
-          "temp": 16,
-          "code": 2,
-          "precipProb": 13
-        },
-        {
-          "time": "2026-12-19T15:00",
-          "temp": 15,
-          "code": 2,
-          "precipProb": 12
-        },
-        {
-          "time": "2026-12-19T16:00",
-          "temp": 14,
-          "code": 2,
-          "precipProb": 11
-        },
-        {
-          "time": "2026-12-19T17:00",
-          "temp": 13,
-          "code": 1,
           "precipProb": 9
         },
         {
-          "time": "2026-12-19T18:00",
-          "temp": 11,
-          "code": 1,
+          "time": "2026-12-19T05:00",
+          "temp": 9,
+          "code": 3,
+          "precipProb": 9
+        },
+        {
+          "time": "2026-12-19T06:00",
+          "temp": 9,
+          "code": 3,
           "precipProb": 8
         },
         {
-          "time": "2026-12-19T19:00",
+          "time": "2026-12-19T07:00",
+          "temp": 9,
+          "code": 3,
+          "precipProb": 7
+        },
+        {
+          "time": "2026-12-19T08:00",
           "temp": 10,
-          "code": 1,
+          "code": 3,
           "precipProb": 6
         },
         {
-          "time": "2026-12-19T20:00",
-          "temp": 10,
+          "time": "2026-12-19T09:00",
+          "temp": 11,
+          "code": 3,
+          "precipProb": 6
+        },
+        {
+          "time": "2026-12-19T10:00",
+          "temp": 12,
           "code": 3,
           "precipProb": 5
         },
         {
+          "time": "2026-12-19T11:00",
+          "temp": 13,
+          "code": 1,
+          "precipProb": 4
+        },
+        {
+          "time": "2026-12-19T12:00",
+          "temp": 14,
+          "code": 1,
+          "precipProb": 3
+        },
+        {
+          "time": "2026-12-19T13:00",
+          "temp": 15,
+          "code": 1,
+          "precipProb": 3
+        },
+        {
+          "time": "2026-12-19T14:00",
+          "temp": 15,
+          "code": 1,
+          "precipProb": 3
+        },
+        {
+          "time": "2026-12-19T15:00",
+          "temp": 15,
+          "code": 1,
+          "precipProb": 2
+        },
+        {
+          "time": "2026-12-19T16:00",
+          "temp": 14,
+          "code": 1,
+          "precipProb": 2
+        },
+        {
+          "time": "2026-12-19T17:00",
+          "temp": 12,
+          "code": 2,
+          "precipProb": 1
+        },
+        {
+          "time": "2026-12-19T18:00",
+          "temp": 11,
+          "code": 2,
+          "precipProb": 1
+        },
+        {
+          "time": "2026-12-19T19:00",
+          "temp": 9,
+          "code": 2,
+          "precipProb": 0
+        },
+        {
+          "time": "2026-12-19T20:00",
+          "temp": 9,
+          "code": 1,
+          "precipProb": 0
+        },
+        {
           "time": "2026-12-19T21:00",
           "temp": 9,
-          "code": 3,
-          "precipProb": 4
+          "code": 1,
+          "precipProb": 0
         },
         {
           "time": "2026-12-19T22:00",
           "temp": 9,
-          "code": 3,
-          "precipProb": 3
+          "code": 1,
+          "precipProb": 0
         },
         {
           "time": "2026-12-19T23:00",
-          "temp": 8,
-          "code": 3,
-          "precipProb": 2
+          "temp": 9,
+          "code": 1,
+          "precipProb": 0
         }
       ]
     }
