@@ -1,8 +1,71 @@
 {
-  "generatedAt": "2026-12-12T11:44:19.592Z",
+  "generatedAt": "2026-12-13T04:02:10.098Z",
   "live": false,
   "club": "HNK Hajduk Split",
   "news": [
+    {
+      "title": "Senzacionalna slika koja i danas budi maštu navijača: fotografija jedne velike, posebne i neponovljive momčadi Hajduka",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/senzacionalna-slika-koja-i-danas-budi-mastu-navijaca-fotografija-jedne-velike-posebne-i-neponovljive-momcadi-hajduka-1595389",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-12T22:31:24.000Z",
+      "summary": "Prosinac je, doba – kalendara... Hajduk je po tradiciji plasirao novi kalendar i po tom pitanju je bio avangarda među sportskim kolektivima. Jer, prvi je svoj kalendar…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/12/33012024.jpg"
+    },
+    {
+      "title": "Nestvaran podatak, Hajduk baš nikada na Poljudu nije pobijedio Kekovu Rijeku",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/nestvaran-podatak-hajduk-bas-nikada-na-poljudu-nije-pobijedio-kekovu-rijeku-1595382",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-12T21:07:46.000Z",
+      "summary": "U ukupno 23 prvenstvene utakmice kao trener Rijeke Matjaž Kek samo je jednom poražen od Hajduka. Međutim, baš nikada Kekova Rijeka nije pala na Poljudu. U nedjelju se…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/12/32963599.jpg"
+    },
+    {
+      "title": "Filip Hrgović razgovarao s promotorima i otkrio vijest koja će rastužiti hrvatske navijače, evo o čemu se točno radi",
+      "link": "https://slobodnadalmacija.hr/sport/borilacki-sportovi/filip-hrgovic-razgovarao-s-promotorima-i-otkrio-vijest-koja-ce-rastuziti-hrvatske-navijace-evo-o-cemu-se-tocno-radi-1595378",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-12T20:46:00.000Z",
+      "summary": "Mjesecima se najavljivao jedan od najvećih događaja u povijesti hrvatskog sporta, no čini se da od spektakla u zagrebačkoj Areni ili na splitskom Poljudu ipak neće biti…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/12/32699087.jpg"
+    },
+    {
+      "title": "Drama na Poljudu: Jug nakon peteraca odnio pobjedu iz Splita",
+      "link": "https://slobodnadalmacija.hr/sport/vaterpolo/drama-na-poljudu-jug-nakon-peteraca-odnio-pobjedu-iz-splita-1595372",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-12T20:13:25.000Z",
+      "summary": "Utakmica duga gotovo kao nogometna, a golova kao koševa! Poljud je u 10. kolu Prvenstva Hrvatske ponudio pravi vaterpolski triler. Jadran i Jug Adriatic osiguranje…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/12/33009278.jpg"
+    },
+    {
+      "title": "Hajduk ili ipak Rijeka? Ovaj jadranski derbi donijet će odluku tko je pravi majstor s mora, razlog je jednostavan",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/hajduk-ili-ipak-rijeka-ovaj-jadranski-derbi-donijet-ce-odluku-tko-je-pravi-majstor-s-mora-razlog-je-jednostavan-1595368",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-12T19:48:15.000Z",
+      "summary": "Nedjeljni okršaj Hajduka i Rijeke na Poljudu bit će ukupno 111. prvenstveni okršaj jadranskih rivala u HNL-u. U dosad odigranih 110 jadranskih derbija od hrvatske…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/12/31191344.jpg"
+    },
+    {
+      "title": "Jugaši srušili Jadran nakon osme serije peteraca: Špilar obranio, a Bušlje pogodio za prvu veliku domaću pobjedu!",
+      "link": "https://slobodnadalmacija.hr/dubrovnik/sport/vaterpolo/jugasi-srusili-jadran-nakon-osme-serije-peteraca-spilar-obranio-a-buslje-pogodio-za-prvu-veliku-domacu-pobjedu-1595367",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-12T19:36:58.000Z",
+      "summary": "Super zanimljiva utakmica u Poljudu i slatki uzvrat Jugaša! Dva boda putuju u Gruž, samo jedan ostaje u Splitu – epilog je to velikog derbija 10. kola domaćeg prvenstva…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/12/33009275.jpg"
+    },
+    {
+      "title": "Splitski Hajduk najbolji u Gospinom polju, bronca ostala u Dubrovačko-neretvanskoj županiji",
+      "link": "https://slobodnadalmacija.hr/dubrovnik/sport/nogomet/splitski-hajduk-najbolji-u-gospinom-polju-bronca-ostala-u-dubrovacko-neretvanskoj-zupaniji-1595355",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-12T18:06:00.000Z",
+      "summary": "Splitski Hajduk podigao je pobjednički pokal turnira Ante Čiko Martinac za igrače do 9 godina. Spalato, koji je na turnir stigao u zadnji čas s pozivnicom organizatora…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/12/33009456.jpg"
+    },
     {
       "title": "Garcia odgovorio na pitanje o navijačima koji su nakon potopa tražili njegov odlazak i promjene: ‘Odlazak?! Mi smo...‘",
       "link": "https://slobodnadalmacija.hr/sport/hajduk/hajduk-docekuje-rijeku-nakon-potopa-u-europi-garcia-najavljuje-utakmicu-1595291",
@@ -67,6 +130,15 @@
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/11/33003561.jpg"
     },
     {
+      "title": "Hajduk u nedjelju igra protiv Rijeke na Poljudu",
+      "link": "https://hajduk.hr/vijest/hajduk-u-nedjelju-igra-protiv-rijeke-na-poljudu/18766",
+      "source": "hajduk.hr",
+      "official": true,
+      "publishedAt": "2026-12-11T08:32:00.000Z",
+      "summary": "Utakmica 17. kola SuperSport HNL",
+      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-12-11-10-34-6895-.JPG"
+    },
+    {
       "title": "Trener Garcia nakon poraza od Nordsjællanda",
       "link": "https://hajduk.hr/vijest/trener-garcia-nakon-poraza-od-nordsjaellanda-/18765",
       "source": "hajduk.hr",
@@ -110,78 +182,6 @@
       "publishedAt": "2026-12-10T22:30:25.000Z",
       "summary": "Nakon uvjerljive pobjede svoje momčadi, prvi je pred novinare stao trener Nordsjaellanda Jens Olsen. Hajduk vas je počastio: crveni karton, jedanaesterac... - Nogomet je…",
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/10/32999473.jpg"
-    },
-    {
-      "title": "Hajduk je imao 98 posto šanse za prolaz skupine, sada je blizu debakla! Pogledajte kakva je situacija",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/hajduk-je-imao-98-posto-sanse-za-prolaz-skupine-sada-je-blizu-debakla-pogledajte-kakva-je-situacija-1595069",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-10T22:15:00.000Z",
-      "summary": "Hajduk je u 5. kolu UEFA Konferencijske lige na Poljudu doživio težak poraz od Nordsjaellanda rezultatom 4:0 i našao se na rubu europske katastrofe. Podsjetimo, prvih…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/10/33000137.jpg"
-    },
-    {
-      "title": "VIDEO E, ovo je malo tko mogao očekivati! Pogledajte kako su navijači ispratili igrače nakon potopa na Poljudu",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/video-e-ovo-je-malo-tko-mogao-ocekivati-pogledajte-kako-su-navijaci-ispratili-igrace-nakon-potopa-na-poljudu-1595068",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-10T22:09:00.000Z",
-      "summary": "Hajduk je na Poljudu doživio teški poraz od Nordsjaellanda. Danci su u utakmici Konferencijske lige slavili 4:0, a Bijeli su drugi dio susreta odigrali bez igrača, nakon…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/10/33000270.jpg"
-    },
-    {
-      "title": "HAJDUK - NORDSJAELLAND 0:4; Hajduk razbijen na Poljudu",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/hajduk-nordsjaelland-hajduk-na-poljudu-lovi-europsko-proljece-je-li-ovo-garcijin-izbor-1595038",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-10T21:56:00.000Z",
-      "summary": "Hajduk je u četvrtom kolu Konferencijske lige na Poljudu poražen od Nordsjaellanda s 4:0. Prvi gol zabio je Brink u 34. minuti s 20-ak metara nakon loše reakcije…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/10/33000161.jpg"
-    },
-    {
-      "title": "Ovoga ima samo na Poljudu! Dio tribina navija u transu, dio već ispražnjen, neće biti gužve...",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/ovoga-ima-samo-na-poljudu-dio-tribina-navija-u-transu-dio-vec-ispraznjen-nece-biti-guzve-1595065",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-10T21:46:10.000Z",
-      "summary": "Hajdukova obrana u drugom je poluvremenu protiv Nordsjaellanda kapitulirala treći i četvrti put. Nažalost, bio je to očekivani slijed događaja nakon crvenog kartona…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/10/33000177.jpg"
-    },
-    {
-      "title": "Split: Hajduk - Nordsjælland 0:4",
-      "link": "https://hajduk.hr/vijest/split-hajduk--nordsjaelland-0-4/18764",
-      "source": "hajduk.hr",
-      "official": true,
-      "publishedAt": "2026-12-10T20:45:00.000Z",
-      "summary": "Poraz u 5. utakmici ligaške faze Konferencijske lige",
-      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-12-11-00-13-6115-.JPG"
-    },
-    {
-      "title": "FOTO Poljud (ne)očekivano nije rasprodan, pogledajte kakva je atmosfera na tribinama. Ovaj navijač ima jasnu poruku",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/foto-poljud-ne-ocekivano-nije-rasprodan-pogledajte-kakva-je-atmosfera-na-tribinama-ovaj-navijac-ima-jasnu-poruku-1595057",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-10T20:23:00.000Z",
-      "summary": "Poljud je od 21 sat domaćin ključnog dvoboja petog kola Konferencijske lige. Hajduk dočekuje danski Nordsjaelland, a pobjeda bi Splićanima znatno približila nastavak…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/10/32999452.jpg"
-    },
-    {
-      "title": "VIDEO Službeni spiker pročitao je: ‘Gonzalo Garcia‘. Poslušajte reakciju poljudskih tribina...",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/video-sluzbeni-spiker-procitao-je-gonzalo-garcia-poslusajte-reakciju-poljudskih-tribina-1595055",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-10T20:08:00.000Z",
-      "summary": "Hajduk u petom kolu Konferencijske lige na Poljudu igra protiv Nordsjaellanda. Bijeli nakon četiri odigrane utakmice ima šest bodova i pobjeda danas bi bila veliki korak…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/10/32999458.jpg"
-    },
-    {
-      "title": "Čim je raskrinkao sudačku mafiju u HNL-u, Maleš je krenuo put Splita. Imao je pozivnicu, banuo je u prostoriju...",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/cim-je-raskrinkao-hns-ovu-sudacku-mafiju-males-je-krenuo-put-splita-imao-je-pozivnicu-banuo-je-u-prostoriju-1595050",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-10T19:08:00.000Z",
-      "summary": "Ne možeš sve pohvatati, koliko se toga smjestilo ovih dana kroz prizmu Hajduka... Dakle, 10. prosinac, poznat i kao Dan ljudskih prava, donio je te 2011. akciju Hrvoja…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/10/32999106.jpg"
     }
   ],
   "nextMatch": {
@@ -1051,8 +1051,8 @@
       "name": "Slobodna Dalmacija",
       "home": "https://www.slobodnadalmacija.hr",
       "ok": true,
-      "count": 4,
-      "note": "4 od 50 članaka spominje Hajduk"
+      "count": 7,
+      "note": "7 od 50 članaka spominje Hajduk"
     },
     {
       "name": "hajduk.hr/raspored",
