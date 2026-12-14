@@ -1,8 +1,53 @@
 {
-  "generatedAt": "2026-12-13T19:23:37.972Z",
+  "generatedAt": "2026-12-14T08:41:41.211Z",
   "live": false,
   "club": "HNK Hajduk Split",
   "news": [
+    {
+      "title": "Drama na Rujevici, Mišković se boji da bi mu mogli nešto napraviti iza leđa",
+      "link": "https://slobodnadalmacija.hr/sport/domaci-nogomet/drama-na-rujevici-miskovic-se-boji-se-da-bi-mu-mogli-nesto-napraviti-iza-leda-1595585",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-14T08:35:00.000Z",
+      "summary": "Toni Fruk bio je u Splitu, ali nije igrao, premda se nalazio na klupi. Proslavio je sa suigračima pobjedu nad Hajdukom, a što slijedi? Lako je moguće da je već odigrao…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/14/33021278.jpg"
+    },
+    {
+      "title": "VIDEO Slažu se, Hajduk je oštećen: ‘Ne znam iz kojeg razloga sudac nije išao ovo pogledati‘",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/video-slazu-se-hajduk-je-ostecen-ne-znam-iz-kojeg-razloga-sudac-nije-isao-ovo-pogledati-1595560",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-14T06:22:00.000Z",
+      "summary": "Hajduk je doživio novi poraz, nakon Nordsjaellanda (0:4)u Konferencijskoj ligi, i Rijeka je slavila (0:2) na Poljudu u 17. kolu HNL-a. Hajduk je javno izrazio…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/14/33021055.jpg"
+    },
+    {
+      "title": "Poslije velike pobjede u derbiju Kek se zadržao u posebnom razgovoru s jednim igračem Hajduka",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/poslije-velike-pobjede-u-derbiju-kek-se-zadrzao-u-posebnom-razgovoru-s-jednim-igracem-hajduka-1595546",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-13T21:13:21.000Z",
+      "summary": "Hajduk je doživio novi težak udarac na Poljudu. Nakon što su Bijeli u četvrtak u Konferencijskoj ligi uvjerljivo stradali od Nordsjaellanda u Splitu (0:4), u gradu pod…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/13/33015646.jpg"
+    },
+    {
+      "title": "Kontroverzni duel na derbiju podijelio i dvojicu stopera: ‘Tijelo mu govori - udari me!; ‘To je udarac, srušio ga je‘",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/kontroverzni-duel-na-derbiju-podijelio-i-dvojicu-stopera-tijelo-mu-govori-udari-me-to-je-udarac-srusio-ga-je-1595541",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-13T20:40:33.000Z",
+      "summary": "Prvi pogodak Rijeke na Poljudu predmet je svih rasprava i analiza nakon Jadranskog derbija. Je li start Adu-Adjejia prema Marešiću bio očigledan prekršaj ili tek običan…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/13/33015932.jpg"
+    },
+    {
+      "title": "VIDEO Žestoka reakcija Hajduka nakon derbija: objavili spornu snimku, prozvali suce, ali i vodstvo hrvatskog nogometa",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/video-zestoka-reakcija-hajduka-nakon-derbija-objavili-spornu-snimku-prozvali-suce-ali-i-vodstvo-hrvatskog-nogometa-1595534",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-13T19:48:07.000Z",
+      "summary": "Težak udarac dobili su Bijeli na Poljud, Rijeka je slavila i odnijela tri boda u utakmici u kojoj niti jedna momčad nije baš briljirala. Gosti su igrali na rezultat, s…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/13/33000173.jpg"
+    },
     {
       "title": "Hajduk se muči u napadu, a Livaja na tribinama Poljuda: pogledajte u čijem je društvu pratio Jadranski derbi",
       "link": "https://slobodnadalmacija.hr/sport/hajduk/hajduk-se-muci-u-napadu-a-livaja-na-tribinama-poljuda-pogledajte-u-cijem-je-drustvu-pratio-jadranski-derbi-1595504",
@@ -67,6 +112,15 @@
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/13/33015932.jpg"
     },
     {
+      "title": "Split: Hajduk - Rijeka 0:2",
+      "link": "https://hajduk.hr/vijest/split-hajduk--rijeka-0-2/18769",
+      "source": "hajduk.hr",
+      "official": true,
+      "publishedAt": "2026-12-13T14:45:00.000Z",
+      "summary": "Poraz Bijelih u 17. kolu SuperSport HNL",
+      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-12-13-20-48-3482-.JPG"
+    },
+    {
       "title": "Senzacionalna slika koja i danas budi maštu navijača: fotografija jedne velike, posebne i neponovljive momčadi Hajduka",
       "link": "https://slobodnadalmacija.hr/sport/hajduk/senzacionalna-slika-koja-i-danas-budi-mastu-navijaca-fotografija-jedne-velike-posebne-i-neponovljive-momcadi-hajduka-1595389",
       "source": "Slobodna Dalmacija",
@@ -128,60 +182,6 @@
       "publishedAt": "2026-12-12T18:06:00.000Z",
       "summary": "Splitski Hajduk podigao je pobjednički pokal turnira Ante Čiko Martinac za igrače do 9 godina. Spalato, koji je na turnir stigao u zadnji čas s pozivnicom organizatora…",
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/12/33009456.jpg"
-    },
-    {
-      "title": "Trener Gonzalo Garcia uoči utakmice Hajduk - Rijeka",
-      "link": "https://hajduk.hr/vijest/trener-gonzalo-garcia-uoci-utakmice-hajduk--rijeka/18767",
-      "source": "hajduk.hr",
-      "official": true,
-      "publishedAt": "2026-12-12T14:21:00.000Z",
-      "summary": "Konfernecija za medije uoči Jadranskog derbija koji se igra u okviru 17. kola SuperSport HNL",
-      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-12-12-16-26-6085-.JPG"
-    },
-    {
-      "title": "Garcia odgovorio na pitanje o navijačima koji su nakon potopa tražili njegov odlazak i promjene: ‘Odlazak?! Mi smo...‘",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/hajduk-docekuje-rijeku-nakon-potopa-u-europi-garcia-najavljuje-utakmicu-1595291",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-12T11:16:00.000Z",
-      "summary": "Nogometaši Hajduka u nedjelju od 15 sati na Poljudu dočekuju Rijeku u derbiju 17. kola SuperSport HNL-a. Splićani u susret ulaze kao druga momčad prvenstva s 35 bodova…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/12/32923043.jpg"
-    },
-    {
-      "title": "Kek najavio utakmicu protiv Hajduka: ‘To su njihovi problemi, mi imamo puno za raditi...‘",
-      "link": "https://slobodnadalmacija.hr/sport/domaci-nogomet/kek-najavio-utakmicu-protiv-hajduka-to-su-njihovi-problemi-mi-imamo-puno-za-raditi-1595290",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-12T11:09:27.000Z",
-      "summary": "Nogometaše Hajduka u nedjelju na Poljudu očekuje Jadranski derbi protiv Rijeke u sklopu 17. kola SuperSport HNL-a. Bijeli će pred svojim navijačima tražiti važne bodove…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/12/32963601.jpg"
-    },
-    {
-      "title": "Kakva poslastica na Poljudu! Splićani traže nastavak pozitivnog niza, ali Dubrovčani su spremni za revanš",
-      "link": "https://slobodnadalmacija.hr/sport/vaterpolo/kakva-poslastica-na-poljudu-splicani-traze-nastavak-pozitivnog-niza-ali-dubrovcani-su-spremni-za-revans-1595281",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-12T09:44:57.000Z",
-      "summary": "Dalmatinska vaterpolska poslastica stiže na Poljud! Jadran i Jug ponovno će odmjeriti snage, ovoga puta u Splitu, gdje će se susresti u derbiju koji, osim prestiža, nosi…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/11/31447255.jpg"
-    },
-    {
-      "title": "Tko će braniti za Hajduk protiv Rijeke? Poznato je kakvo je stanje sa Silićem",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/tko-ce-braniti-za-hajduk-protiv-rijeke-poznato-je-kakvo-je-stanje-sa-silicem-1595272",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-12T08:16:00.000Z",
-      "summary": "Dante Stipica mogao bi ponovno stati na Hajdukova vrata u nedjeljnom Jadranskom derbiju protiv Rijeke. Toni Silić i dalje nije spreman za povratak budući da se njegovo…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/12/32674225.jpg"
-    },
-    {
-      "title": "Gdje je nestao čovjek? Ni traga, ni glasa o jedinici! A za potop nije kriv Stipica nego Graf, zaboravio je temelj kuće",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/gdje-je-nestao-covjek-ni-traga-ni-glasa-o-jedinici-a-za-potop-nije-kriv-stipica-nego-graf-zaboravio-je-temelj-kuce-1595234",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-11T20:30:28.000Z",
-      "summary": "- Da, to je dobro pitanje – tako je trener Gonzalo Garcia počeo svoj odgovor kada smo ga poslije potopa od Nordsjaellanda pitali gdje je i što radi Ivica Ivušić…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/11/33003951.jpg"
     }
   ],
   "nextMatch": {
@@ -483,6 +483,22 @@
   "results": [
     {
       "home": "Hajduk",
+      "away": "Rijeka",
+      "homeScore": 0,
+      "awayScore": 2,
+      "isHome": true,
+      "opponent": "Rijeka",
+      "outcome": "L",
+      "note": "Split",
+      "friendly": false,
+      "id": "18769",
+      "link": "https://hajduk.hr/vijest/split-hajduk--rijeka-0-2/18769",
+      "playedAt": "2026-12-13T14:45:00.000Z",
+      "detail": "Poraz Bijelih u 17. kolu SuperSport HNL",
+      "source": "hajduk.hr"
+    },
+    {
+      "home": "Hajduk",
       "away": "Nordsjælland",
       "homeScore": 0,
       "awayScore": 4,
@@ -595,23 +611,6 @@
       "detail": "Prvi poraz Bijelih u ligaškoj fazi Konferencijske lige...",
       "source": "hajduk.hr",
       "backfilled": true
-    },
-    {
-      "home": "Hajduk",
-      "away": "Gorica",
-      "homeScore": 5,
-      "awayScore": 0,
-      "isHome": true,
-      "opponent": "Gorica",
-      "outcome": "W",
-      "note": "Split",
-      "friendly": false,
-      "id": "18650",
-      "link": "https://hajduk.hr/vijest/x/18650",
-      "playedAt": "2026-10-31T17:33:00.000Z",
-      "detail": "Uvjerljiva pobjeda Bijelih u 12. kolu SuperSport HNL...",
-      "source": "hajduk.hr",
-      "backfilled": true
     }
   ],
   "friendlies": [
@@ -667,92 +666,92 @@
     {
       "position": 2,
       "club": "Hajduk",
-      "played": 15,
+      "played": 16,
       "won": 11,
       "drawn": 2,
-      "lost": 2,
+      "lost": 3,
       "goalsFor": 33,
-      "goalsAgainst": 13,
-      "goalDiff": 20,
+      "goalsAgainst": 15,
+      "goalDiff": 18,
       "points": 35,
       "isHajduk": true
     },
     {
       "position": 3,
-      "club": "Varaždin",
-      "played": 16,
-      "won": 6,
-      "drawn": 5,
-      "lost": 5,
-      "goalsFor": 20,
-      "goalsAgainst": 16,
-      "goalDiff": 4,
-      "points": 23,
+      "club": "Osijek",
+      "played": 17,
+      "won": 8,
+      "drawn": 2,
+      "lost": 7,
+      "goalsFor": 25,
+      "goalsAgainst": 27,
+      "goalDiff": -2,
+      "points": 26,
       "isHajduk": false
     },
     {
       "position": 4,
-      "club": "Osijek",
-      "played": 16,
+      "club": "Rijeka",
+      "played": 17,
       "won": 7,
-      "drawn": 2,
-      "lost": 7,
-      "goalsFor": 23,
-      "goalsAgainst": 26,
-      "goalDiff": -3,
-      "points": 23,
+      "drawn": 4,
+      "lost": 6,
+      "goalsFor": 26,
+      "goalsAgainst": 23,
+      "goalDiff": 3,
+      "points": 25,
       "isHajduk": false
     },
     {
       "position": 5,
-      "club": "Istra 1961",
-      "played": 15,
+      "club": "Varaždin",
+      "played": 17,
       "won": 6,
-      "drawn": 4,
-      "lost": 5,
-      "goalsFor": 28,
-      "goalsAgainst": 23,
-      "goalDiff": 5,
-      "points": 22,
+      "drawn": 5,
+      "lost": 6,
+      "goalsFor": 21,
+      "goalsAgainst": 18,
+      "goalDiff": 3,
+      "points": 23,
       "isHajduk": false
     },
     {
       "position": 6,
-      "club": "Rijeka",
+      "club": "Istra 1961",
       "played": 16,
       "won": 6,
       "drawn": 4,
       "lost": 6,
-      "goalsFor": 24,
-      "goalsAgainst": 23,
-      "goalDiff": 1,
+      "goalsFor": 28,
+      "goalsAgainst": 25,
+      "goalDiff": 3,
       "points": 22,
       "isHajduk": false
     },
     {
       "position": 7,
       "club": "Slaven Belupo",
-      "played": 15,
+      "played": 16,
       "won": 6,
       "drawn": 1,
-      "lost": 8,
-      "goalsFor": 21,
-      "goalsAgainst": 30,
-      "goalDiff": -9,
+      "lost": 9,
+      "goalsFor": 22,
+      "goalsAgainst": 32,
+      "goalDiff": -10,
       "points": 19,
       "isHajduk": false
     },
     {
       "position": 8,
       "club": "Rudeš",
-      "played": 15,
-      "won": 5,
+      "played": 16,
+      "won": 6,
       "drawn": 1,
       "lost": 9,
       "goalsFor": 17,
       "goalsAgainst": 33,
       "goalDiff": -16,
-      "points": 16,
+      "points": 19,
       "isHajduk": false
     },
     {
@@ -771,14 +770,14 @@
     {
       "position": 10,
       "club": "Gorica",
-      "played": 16,
-      "won": 1,
+      "played": 17,
+      "won": 2,
       "drawn": 5,
       "lost": 10,
-      "goalsFor": 10,
+      "goalsFor": 12,
       "goalsAgainst": 30,
-      "goalDiff": -20,
-      "points": 8,
+      "goalDiff": -18,
+      "points": 11,
       "isHajduk": false
     }
   ],
@@ -1037,8 +1036,8 @@
       "name": "Slobodna Dalmacija",
       "home": "https://www.slobodnadalmacija.hr",
       "ok": true,
-      "count": 7,
-      "note": "7 od 50 članaka spominje Hajduk"
+      "count": 5,
+      "note": "5 od 50 članaka spominje Hajduk"
     },
     {
       "name": "hajduk.hr/raspored",
