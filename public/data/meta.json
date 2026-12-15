@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-14T08:41:41.211Z",
+  "generatedAt": "2026-12-15T06:17:11.447Z",
   "live": false,
-  "version": "202612140841",
+  "version": "202612150617",
   "tabs": [
     {
       "id": "dubrovnik",
@@ -37,7 +37,7 @@
       "home": "https://dubrovnikdanas.com/kalendar-dogadanja-dubrovnik/",
       "ok": true,
       "count": 40,
-      "note": "94 u kalendaru, 40 od danas nadalje"
+      "note": "100 u kalendaru, 40 od danas nadalje"
     },
     {
       "name": "hajduk.hr",
