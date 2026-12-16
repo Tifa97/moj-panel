@@ -1,8 +1,26 @@
 {
-  "generatedAt": "2026-12-16T02:32:44.361Z",
+  "generatedAt": "2026-12-16T14:01:41.977Z",
   "live": false,
   "club": "HNK Hajduk Split",
   "news": [
+    {
+      "title": "Livaja i još trojica hajdukovaca koji ne mogu igrati putuju u Dansku, poznat je razlog",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/livaja-i-jos-trojica-hajdukovaca-koji-ne-mogu-igrati-putuju-u-dansku-poznat-je-razlog-1596024",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-16T12:52:00.000Z",
+      "summary": "Hajdukovci su jutros odradili posljednji trening na Poljudu pred put u Dansku, gdje ih u četvrtak (21 sat) očekuje odlučujući dvoboj Konferencijske lige protiv…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/16/33015643.jpg"
+    },
+    {
+      "title": "Erlić je uzbuđen pred dvoboj s Hajdukom: ‘Bit će mojih, ali sigurno neće navijati za mene‘",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/erlic-je-uzbuden-pred-dvoboj-s-hajdukom-bit-ce-mojih-ali-sigurno-nece-navijati-za-mene-1596003",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-16T11:26:00.000Z",
+      "summary": "Martina Erlića nismo vidjeli u dresu Vatrenih ove jeseni jer ga je zaustavila ozljeda, ali u četvrtak, kad sa svojim Midtjyllandom dočekuje Hajduk u Konferencijskoj…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/16/32025246.jpg"
+    },
     {
       "title": "Znala je Rijeka pobjeđivati na Poljudu, a Bijeli bi bili prvaci: Hajduče znaj, još nije kraj, igraj i nikad se ne predaj",
       "link": "https://slobodnadalmacija.hr/sport/hajduk/znala-je-rijeka-pobjedivati-na-poljudu-a-bijeli-bi-bili-prvaci-hajduce-znaj-jos-nije-kraj-igraj-i-nikad-se-ne-predaj-1595918",
@@ -164,24 +182,6 @@
       "publishedAt": "2026-12-13T16:50:46.000Z",
       "summary": "Poslije 2:0 pobjede Rijeke na Poljudu u jadranskom derbiju pred sedmu silu izišao je trener Rijeke Matjaž Kek. - Uvijek je jadranski derbi uzbudljiv. Konačno da i mi…",
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/13/33016037.jpg"
-    },
-    {
-      "title": "Melnjak nakon poraza protiv Rijeke: ‘Mislim da nismo zaslužili izgubiti ovu utakmicu, a u četvrtak moramo biti pravi‘",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/melnjak-nakon-poraza-protiv-rijeke-mislim-da-nismo-zasluzili-izgubiti-ovu-utakmicu-a-u-cetvrtak-moramo-biti-pravi-1595488",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-13T16:44:24.000Z",
-      "summary": "Dario Melnjak dao je svoj osvrt na utakmicu nakon poraza protiv Rijeke (0-2) na Poljudu u 17. kolu SHNL-a. - Mislim da nismo zaslužili izgubiti ovu utakmicu. Prvi gol…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/13/33015820.jpg"
-    },
-    {
-      "title": "Gonzalo Garcia otvoreno nakon poraza: ‘Nije nam suđen penal na jednoj strani, a onda nije suđen prekršaj Rijeke‘",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/gonzalo-garcia-otvoreno-nakon-poraza-nije-nam-suden-penal-na-jednoj-strani-a-onda-nije-suden-prekrsaj-rijeke-1595485",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-13T16:37:00.000Z",
-      "summary": "Gonzalo Garcia nije bio nimalo zadovoljan nakon dvoboja, ne samo zbog konačnog ishoda i poraza, ne samo koliko zbog ozljeda ključnih krilnih napadača koliko zbog raznih…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/13/33016468.jpg"
     }
   ],
   "nextMatch": {
@@ -1030,32 +1030,35 @@
       "name": "hajduk.hr",
       "home": "https://hajduk.hr",
       "ok": true,
-      "count": 35
+      "count": 0
     },
     {
       "name": "Slobodna Dalmacija",
       "home": "https://www.slobodnadalmacija.hr",
       "ok": true,
-      "count": 3,
-      "note": "3 od 50 članaka spominje Hajduk"
+      "count": 2,
+      "note": "2 od 50 članaka spominje Hajduk"
     },
     {
       "name": "hajduk.hr/raspored",
       "home": "https://hajduk.hr/utakmice",
-      "ok": true,
-      "count": 20
+      "ok": false,
+      "count": 0,
+      "error": "GET https://hajduk.hr/json/ova_sezona/raspored.json failed: HTTP 403 Forbidden"
     },
     {
       "name": "hajduk.hr/poredak",
       "home": "https://hajduk.hr/utakmice",
-      "ok": true,
-      "count": 10
+      "ok": false,
+      "count": 0,
+      "error": "GET https://hajduk.hr/json/ova_sezona/prvenstvo_poredak.json failed: HTTP 403 Forbidden"
     },
     {
       "name": "hajduk.hr/strijelci",
       "home": "https://hajduk.hr/utakmice",
-      "ok": true,
-      "count": 22
+      "ok": false,
+      "count": 0,
+      "error": "GET https://hajduk.hr/json/ova_sezona/sve_utakmice.json failed: HTTP 403 Forbidden"
     }
   ]
 }
