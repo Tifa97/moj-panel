@@ -1,8 +1,44 @@
 {
-  "generatedAt": "2026-12-16T14:01:41.977Z",
+  "generatedAt": "2026-12-16T22:16:31.115Z",
   "live": false,
   "club": "HNK Hajduk Split",
   "news": [
+    {
+      "title": "Hlevnjak je svoj prvi nastup za Hajduk začinio s dva pogotka Milutinu Šoškiću što se desetljećima poslije prepričavalo",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/hlevnjak-je-svoj-prvi-nastup-za-hajduk-zacinio-s-dva-pogotka-milutinu-soskicu-sto-se-desetljecima-poslije-prepricavalo-1596117",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-16T21:59:53.000Z",
+      "summary": "Na Stari plac je dolazio Partizan, u kupu, bio je 16. prosinac 1962., a kad stiže Partizan, takvo je bilo nepisano pravilo, pada kiša, klizav je teren, lumbrele su…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/16/33033774.jpg"
+    },
+    {
+      "title": "Novi Beograd lako preplivao Jadran, na krilima izvrsnog strijelca Martinovića i vratara Mišovića ublježili laku pobjedu",
+      "link": "https://slobodnadalmacija.hr/sport/vaterpolo/novi-beograd-lako-preplivao-jadran-na-krilima-izvrsnog-strijelca-martinovica-i-vratara-misovica-ubljezili-laku-pobjedu-1596110",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-16T21:02:00.000Z",
+      "summary": "Vaterpolisti splitskog Jadrana porazom su se oprostili od ovogodišnjeg nastupa u Ligi prvaka. Na poljudskom bazenu slavio je Novi Beograd u prilično jednosmjernom…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/16/33009276.jpg"
+    },
+    {
+      "title": "Trener Gonzalo Garcia i Khalil Fayad uoči utakmice Midtjylland - Hajduk",
+      "link": "https://hajduk.hr/vijest/trener-gonzalo-garcia-i-khalil-fayad-uoci-utakmice-midtjylland--hajduk/18774",
+      "source": "hajduk.hr",
+      "official": true,
+      "publishedAt": "2026-12-16T18:35:00.000Z",
+      "summary": "Konferencija za medije u Herningu",
+      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-12-16-20-39-9425-.JPG"
+    },
+    {
+      "title": "Hajduk u Herningu lovi europsko proljeće, što Garcia priprema: ‘Pobjeđivali smo i bolje momčadi, moramo to i sutra‘",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/hajduk-u-herningu-lovi-europsko-proljece-sto-garcia-priprema-protiv-danaca-za-vaznu-utakmicu-jesenskog-dijela-1596083",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-16T17:21:00.000Z",
+      "summary": "Hajduk u četvrtak igra posljednju utakmicu ligaške faze Konferencijske lige, Bijeli gostuju kod danskog Midtjyllanda, utakmica je na rasporedu od 21 sata. Splitski klub…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/16/32923067.jpg"
+    },
     {
       "title": "Livaja i još trojica hajdukovaca koji ne mogu igrati putuju u Dansku, poznat je razlog",
       "link": "https://slobodnadalmacija.hr/sport/hajduk/livaja-i-jos-trojica-hajdukovaca-koji-ne-mogu-igrati-putuju-u-dansku-poznat-je-razlog-1596024",
@@ -11,6 +47,15 @@
       "publishedAt": "2026-12-16T12:52:00.000Z",
       "summary": "Hajdukovci su jutros odradili posljednji trening na Poljudu pred put u Dansku, gdje ih u četvrtak (21 sat) očekuje odlučujući dvoboj Konferencijske lige protiv…",
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/16/33015643.jpg"
+    },
+    {
+      "title": "Pripreme prve momčadi održat će se u Antalyji",
+      "link": "https://hajduk.hr/vijest/pripreme-prve-momcadi-odrzat-ce-se-u-antalyji/18773",
+      "source": "hajduk.hr",
+      "official": true,
+      "publishedAt": "2026-12-16T12:16:00.000Z",
+      "summary": "Hajduk će u Turskoj igrati sa slovenskom Murom, ukrajinskim Šahtarom i poljskim Gornikom",
+      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-12-16-14-18-1058-.jpg"
     },
     {
       "title": "Erlić je uzbuđen pred dvoboj s Hajdukom: ‘Bit će mojih, ali sigurno neće navijati za mene‘",
@@ -94,6 +139,15 @@
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/14/33023415.png"
     },
     {
+      "title": "Marine i Bamba, želimo vam uspješan oporavak",
+      "link": "https://hajduk.hr/vijest/marine-i-bamba-zelimo-vam-uspjesan-oporavak/18772",
+      "source": "hajduk.hr",
+      "official": true,
+      "publishedAt": "2026-12-14T18:30:00.000Z",
+      "summary": "Na žalost zbog teške ozljede koljena Marina Šotičeka čeka višemjesečno izbivanje s terena",
+      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-12-14-18-09-6968-.jpg"
+    },
+    {
       "title": "Hajduk u četvrtak igra protiv Midtjyllanda u Herningu",
       "link": "https://hajduk.hr/vijest/hajduk-u-cetvrtak-igra-protiv-midtjyllanda-u-herningu/18771",
       "source": "hajduk.hr",
@@ -128,60 +182,6 @@
       "publishedAt": "2026-12-13T21:13:21.000Z",
       "summary": "Hajduk je doživio novi težak udarac na Poljudu. Nakon što su Bijeli u četvrtak u Konferencijskoj ligi uvjerljivo stradali od Nordsjaellanda u Splitu (0:4), u gradu pod…",
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/13/33015646.jpg"
-    },
-    {
-      "title": "Kontroverzni duel na derbiju podijelio i dvojicu stopera: ‘Tijelo mu govori - udari me!; ‘To je udarac, srušio ga je‘",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/kontroverzni-duel-na-derbiju-podijelio-i-dvojicu-stopera-tijelo-mu-govori-udari-me-to-je-udarac-srusio-ga-je-1595541",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-13T20:40:33.000Z",
-      "summary": "Prvi pogodak Rijeke na Poljudu predmet je svih rasprava i analiza nakon Jadranskog derbija. Je li start Adu-Adjejia prema Marešiću bio očigledan prekršaj ili tek običan…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/13/33015932.jpg"
-    },
-    {
-      "title": "VIDEO Žestoka reakcija Hajduka nakon derbija: objavili spornu snimku, prozvali suce, ali i vodstvo hrvatskog nogometa",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/video-zestoka-reakcija-hajduka-nakon-derbija-objavili-spornu-snimku-prozvali-suce-ali-i-vodstvo-hrvatskog-nogometa-1595534",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-13T19:48:07.000Z",
-      "summary": "Težak udarac dobili su Bijeli na Poljud, Rijeka je slavila i odnijela tri boda u utakmici u kojoj niti jedna momčad nije baš briljirala. Gosti su igrali na rezultat, s…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/13/33000173.jpg"
-    },
-    {
-      "title": "Trener Gonzalo Garcia nakon utakmice Hajduk - Rijeka",
-      "link": "https://hajduk.hr/vijest/trener-gonzalo-garcia-nakon-utakmice-hajduk--rijeka/18770",
-      "source": "hajduk.hr",
-      "official": true,
-      "publishedAt": "2026-12-13T19:10:00.000Z",
-      "summary": "Konferencija za medije nakon poraza u 17. kolu SuperSport HNL",
-      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-12-13-21-10-5768-.JPG"
-    },
-    {
-      "title": "Hajduk se muči u napadu, a Livaja na tribinama Poljuda: pogledajte u čijem je društvu pratio Jadranski derbi",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/hajduk-se-muci-u-napadu-a-livaja-na-tribinama-poljuda-pogledajte-u-cijem-je-drustvu-pratio-jadranski-derbi-1595504",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-13T17:38:36.000Z",
-      "summary": "Rijeka je na Poljudu s 2:0 pobijedila Hajduk te se s dramatičnog jadranskog derbija na Kvarner vraća s punim plijenom. Pogotke odluke za goste postigli su Daniel…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/13/33015641.jpg"
-    },
-    {
-      "title": "Policija potvrdila: Šest osoba uhićeno na nogometnoj utakmici u Splitu",
-      "link": "https://slobodnadalmacija.hr/split-i-zupanija/split/policija-potvrdila-sest-osoba-uhiceno-na-nogometnoj-utakmici-u-splitu-1595503",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-13T17:26:00.000Z",
-      "summary": "Nogometna nedjelja u Splitu nije prošla bez postupanja policije. Kako nam je potvrđeno iz Policijske uprave splitsko-dalmatinske, u sklopu osiguranja današnje utakmice…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/13/32496227.jpg"
-    },
-    {
-      "title": "Kek odgovorio na pitanje o Fruku: ‘Želim Hajduku da prođe dalje. Mi smo igrali s Midtjyllandom, vjerujem da to može‘",
-      "link": "https://slobodnadalmacija.hr/sport/domaci-nogomet/kek-odgovorio-na-pitanje-o-fruku-zelim-hajduku-da-prode-dalje-mi-smo-igrali-s-midtjyllandom-vjerujem-da-to-moze-1595491",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-13T16:50:46.000Z",
-      "summary": "Poslije 2:0 pobjede Rijeke na Poljudu u jadranskom derbiju pred sedmu silu izišao je trener Rijeke Matjaž Kek. - Uvijek je jadranski derbi uzbudljiv. Konačno da i mi…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/13/33016037.jpg"
     }
   ],
   "nextMatch": {
@@ -1030,35 +1030,32 @@
       "name": "hajduk.hr",
       "home": "https://hajduk.hr",
       "ok": true,
-      "count": 0
+      "count": 35
     },
     {
       "name": "Slobodna Dalmacija",
       "home": "https://www.slobodnadalmacija.hr",
       "ok": true,
-      "count": 2,
-      "note": "2 od 50 članaka spominje Hajduk"
+      "count": 3,
+      "note": "3 od 50 članaka spominje Hajduk"
     },
     {
       "name": "hajduk.hr/raspored",
       "home": "https://hajduk.hr/utakmice",
-      "ok": false,
-      "count": 0,
-      "error": "GET https://hajduk.hr/json/ova_sezona/raspored.json failed: HTTP 403 Forbidden"
+      "ok": true,
+      "count": 20
     },
     {
       "name": "hajduk.hr/poredak",
       "home": "https://hajduk.hr/utakmice",
-      "ok": false,
-      "count": 0,
-      "error": "GET https://hajduk.hr/json/ova_sezona/prvenstvo_poredak.json failed: HTTP 403 Forbidden"
+      "ok": true,
+      "count": 10
     },
     {
       "name": "hajduk.hr/strijelci",
       "home": "https://hajduk.hr/utakmice",
-      "ok": false,
-      "count": 0,
-      "error": "GET https://hajduk.hr/json/ova_sezona/sve_utakmice.json failed: HTTP 403 Forbidden"
+      "ok": true,
+      "count": 22
     }
   ]
 }
