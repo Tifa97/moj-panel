@@ -136,6 +136,15 @@
       "image": "https://cdn.dulist.hr/wp-content/uploads/2026/12/bakalar-2026-960x1200.png"
     },
     {
+      "title": "Na Vojnoviću u ponudi omiljena blagdanska delicija: Bakalar na bijelo i na gulaš",
+      "link": "https://dulist.hr/na-vojnovicu-u-ponudi-omiljena-blagdanska-delicija-bakalar-na-bijelo-i-na-gulas/1063692/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-12-16T16:54:13.000Z",
+      "summary": "Blagdani su nezamislivi bez mirisa i okusa tradicionalnog bakalara, a upravo će ova omiljena delicija biti u središtu blagdanske ponude Akademis Academije, u sklopu Studentskog centra…",
+      "image": "https://cdn.dulist.hr/wp-content/uploads/2026/12/bakalar-2026-960x1200.png"
+    },
+    {
       "title": "Bakalar na blagdanskom meniju Akademis Academie od 17. do 24. prosinca",
       "link": "https://www.dubrovniknet.hr/bakalar-na-blagdanskom-meniju-akademis-academie-od-17-do-24-prosinca/",
       "source": "DubrovnikNet",
@@ -710,15 +719,6 @@
       "publishedAt": "2026-12-14T21:03:43.000Z",
       "summary": "Pred nama je još jedan uzbudljiv tjedan na Adventu na Vojnoviću 2026. koji od 14. do 20. prosinca donosi spoj vrhunske glazbe, blagdanskog ugođaja i sadržaja za cijelu obitelj. Uz bogatu…",
       "image": "https://www.dubrovniknet.hr/wp-content/uploads/2026/12/Najava-BBM-16.12.2026-819x1024.png"
-    },
-    {
-      "title": "Županija objavila odluke o dodjeli stipendija, potpisivanje ugovora u četvrtak u Čingriji",
-      "link": "https://dulist.hr/zupanija-objavila-odluke-o-dodjeli-stipendija-potpisivanje-ugovora-u-cetvrtak-u-cingriji/1063479/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-12-14T20:26:00.000Z",
-      "summary": "Dubrovačko-neretvanska županija će u četvrtak, 17. prosinca 2026. godine s početkom u 13 sati, u Akademisu Vila Čingrija upriličiti svečano potpisivanje ugovora o stipendiranju za darovite…",
-      "image": ""
     }
   ],
   "hajdukNews": [
@@ -1869,28 +1869,17 @@
           "wind": "km/h"
         },
         "current": {
-          "time": "2026-12-16T23:15",
+          "time": "2026-12-17T03:30",
           "temp": 10,
-          "feelsLike": 8,
-          "humidity": 63,
-          "code": 0,
-          "wind": 9,
-          "windDir": 36,
+          "feelsLike": 7,
+          "humidity": 66,
+          "code": 2,
+          "wind": 10,
+          "windDir": 34,
           "isDay": false,
           "precipitation": 0
         },
         "days": [
-          {
-            "date": "2026-12-16",
-            "code": 1,
-            "max": 14,
-            "min": 9,
-            "precipProb": 0,
-            "precipSum": 0,
-            "windMax": 11,
-            "sunrise": "2026-12-16T07:11",
-            "sunset": "2026-12-16T16:14"
-          },
           {
             "date": "2026-12-17",
             "code": 3,
@@ -1898,7 +1887,7 @@
             "min": 10,
             "precipProb": 0,
             "precipSum": 0,
-            "windMax": 10,
+            "windMax": 11,
             "sunrise": "2026-12-17T07:11",
             "sunset": "2026-12-17T16:15"
           },
@@ -1908,7 +1897,7 @@
             "max": 15,
             "min": 11,
             "precipProb": 94,
-            "precipSum": 3.6,
+            "precipSum": 4.5,
             "windMax": 33,
             "sunrise": "2026-12-18T07:12",
             "sunset": "2026-12-18T16:15"
@@ -1919,19 +1908,19 @@
             "max": 15,
             "min": 14,
             "precipProb": 99,
-            "precipSum": 50.5,
+            "precipSum": 42.3,
             "windMax": 30,
             "sunrise": "2026-12-19T07:13",
             "sunset": "2026-12-19T16:16"
           },
           {
             "date": "2026-12-20",
-            "code": 95,
-            "max": 16,
+            "code": 80,
+            "max": 15,
             "min": 15,
             "precipProb": 90,
-            "precipSum": 26.1,
-            "windMax": 42,
+            "precipSum": 21.9,
+            "windMax": 44,
             "sunrise": "2026-12-20T07:13",
             "sunset": "2026-12-20T16:16"
           },
@@ -1941,8 +1930,8 @@
             "max": 15,
             "min": 13,
             "precipProb": 100,
-            "precipSum": 68.8,
-            "windMax": 42,
+            "precipSum": 60.45,
+            "windMax": 46,
             "sunrise": "2026-12-21T07:14",
             "sunset": "2026-12-21T16:16"
           },
@@ -1956,153 +1945,20 @@
             "windMax": 17,
             "sunrise": "2026-12-22T07:14",
             "sunset": "2026-12-22T16:17"
+          },
+          {
+            "date": "2026-12-23",
+            "code": 3,
+            "max": 17,
+            "min": 10,
+            "precipProb": 96,
+            "precipSum": 0,
+            "windMax": 11,
+            "sunrise": "2026-12-23T07:15",
+            "sunset": "2026-12-23T16:18"
           }
         ],
         "hours": [
-          {
-            "time": "2026-12-16T00:00",
-            "temp": 10,
-            "code": 0,
-            "precipProb": 0
-          },
-          {
-            "time": "2026-12-16T01:00",
-            "temp": 10,
-            "code": 0,
-            "precipProb": 0
-          },
-          {
-            "time": "2026-12-16T02:00",
-            "temp": 10,
-            "code": 0,
-            "precipProb": 0
-          },
-          {
-            "time": "2026-12-16T03:00",
-            "temp": 9,
-            "code": 0,
-            "precipProb": 0
-          },
-          {
-            "time": "2026-12-16T04:00",
-            "temp": 9,
-            "code": 0,
-            "precipProb": 0
-          },
-          {
-            "time": "2026-12-16T05:00",
-            "temp": 9,
-            "code": 0,
-            "precipProb": 0
-          },
-          {
-            "time": "2026-12-16T06:00",
-            "temp": 9,
-            "code": 0,
-            "precipProb": 0
-          },
-          {
-            "time": "2026-12-16T07:00",
-            "temp": 9,
-            "code": 1,
-            "precipProb": 0
-          },
-          {
-            "time": "2026-12-16T08:00",
-            "temp": 9,
-            "code": 1,
-            "precipProb": 0
-          },
-          {
-            "time": "2026-12-16T09:00",
-            "temp": 10,
-            "code": 0,
-            "precipProb": 0
-          },
-          {
-            "time": "2026-12-16T10:00",
-            "temp": 11,
-            "code": 0,
-            "precipProb": 0
-          },
-          {
-            "time": "2026-12-16T11:00",
-            "temp": 12,
-            "code": 0,
-            "precipProb": 0
-          },
-          {
-            "time": "2026-12-16T12:00",
-            "temp": 13,
-            "code": 0,
-            "precipProb": 0
-          },
-          {
-            "time": "2026-12-16T13:00",
-            "temp": 14,
-            "code": 0,
-            "precipProb": 0
-          },
-          {
-            "time": "2026-12-16T14:00",
-            "temp": 14,
-            "code": 0,
-            "precipProb": 0
-          },
-          {
-            "time": "2026-12-16T15:00",
-            "temp": 13,
-            "code": 0,
-            "precipProb": 0
-          },
-          {
-            "time": "2026-12-16T16:00",
-            "temp": 14,
-            "code": 0,
-            "precipProb": 0
-          },
-          {
-            "time": "2026-12-16T17:00",
-            "temp": 13,
-            "code": 0,
-            "precipProb": 0
-          },
-          {
-            "time": "2026-12-16T18:00",
-            "temp": 13,
-            "code": 0,
-            "precipProb": 0
-          },
-          {
-            "time": "2026-12-16T19:00",
-            "temp": 11,
-            "code": 0,
-            "precipProb": 0
-          },
-          {
-            "time": "2026-12-16T20:00",
-            "temp": 11,
-            "code": 0,
-            "precipProb": 0
-          },
-          {
-            "time": "2026-12-16T21:00",
-            "temp": 11,
-            "code": 0,
-            "precipProb": 0
-          },
-          {
-            "time": "2026-12-16T22:00",
-            "temp": 11,
-            "code": 0,
-            "precipProb": 0
-          },
-          {
-            "time": "2026-12-16T23:00",
-            "temp": 10,
-            "code": 0,
-            "precipProb": 0
-          },
           {
             "time": "2026-12-17T00:00",
             "temp": 10,
@@ -2124,25 +1980,25 @@
           {
             "time": "2026-12-17T03:00",
             "temp": 10,
-            "code": 0,
+            "code": 1,
             "precipProb": 0
           },
           {
             "time": "2026-12-17T04:00",
             "temp": 10,
-            "code": 1,
+            "code": 2,
             "precipProb": 0
           },
           {
             "time": "2026-12-17T05:00",
             "temp": 10,
-            "code": 1,
+            "code": 2,
             "precipProb": 0
           },
           {
             "time": "2026-12-17T06:00",
             "temp": 10,
-            "code": 1,
+            "code": 2,
             "precipProb": 0
           },
           {
@@ -2172,12 +2028,12 @@
           {
             "time": "2026-12-17T11:00",
             "temp": 13,
-            "code": 3,
+            "code": 2,
             "precipProb": 0
           },
           {
             "time": "2026-12-17T12:00",
-            "temp": 14,
+            "temp": 13,
             "code": 3,
             "precipProb": 0
           },
@@ -2195,7 +2051,7 @@
           },
           {
             "time": "2026-12-17T15:00",
-            "temp": 14,
+            "temp": 13,
             "code": 3,
             "precipProb": 0
           },
@@ -2231,13 +2087,13 @@
           },
           {
             "time": "2026-12-17T21:00",
-            "temp": 11,
+            "temp": 12,
             "code": 3,
             "precipProb": 0
           },
           {
             "time": "2026-12-17T22:00",
-            "temp": 11,
+            "temp": 12,
             "code": 3,
             "precipProb": 0
           },
@@ -2261,7 +2117,7 @@
           },
           {
             "time": "2026-12-18T02:00",
-            "temp": 12,
+            "temp": 11,
             "code": 3,
             "precipProb": 0
           },
@@ -2279,7 +2135,7 @@
           },
           {
             "time": "2026-12-18T05:00",
-            "temp": 13,
+            "temp": 12,
             "code": 3,
             "precipProb": 0
           },
@@ -2291,7 +2147,7 @@
           },
           {
             "time": "2026-12-18T07:00",
-            "temp": 14,
+            "temp": 13,
             "code": 3,
             "precipProb": 0
           },
@@ -2304,13 +2160,13 @@
           {
             "time": "2026-12-18T09:00",
             "temp": 14,
-            "code": 3,
+            "code": 80,
             "precipProb": 8
           },
           {
             "time": "2026-12-18T10:00",
-            "temp": 14,
-            "code": 3,
+            "temp": 15,
+            "code": 80,
             "precipProb": 8
           },
           {
@@ -2321,26 +2177,26 @@
           },
           {
             "time": "2026-12-18T12:00",
-            "temp": 15,
-            "code": 3,
+            "temp": 14,
+            "code": 61,
             "precipProb": 20
           },
           {
             "time": "2026-12-18T13:00",
-            "temp": 14,
+            "temp": 15,
             "code": 3,
             "precipProb": 10
           },
           {
             "time": "2026-12-18T14:00",
-            "temp": 14,
+            "temp": 15,
             "code": 2,
             "precipProb": 10
           },
           {
             "time": "2026-12-18T15:00",
-            "temp": 14,
-            "code": 2,
+            "temp": 15,
+            "code": 3,
             "precipProb": 23
           },
           {
@@ -2430,19 +2286,19 @@
           {
             "time": "2026-12-19T06:00",
             "temp": 14,
-            "code": 95,
+            "code": 80,
             "precipProb": 92
           },
           {
             "time": "2026-12-19T07:00",
             "temp": 14,
-            "code": 81,
+            "code": 80,
             "precipProb": 93
           },
           {
             "time": "2026-12-19T08:00",
             "temp": 14,
-            "code": 81,
+            "code": 95,
             "precipProb": 95
           },
           {
@@ -2459,32 +2315,32 @@
           },
           {
             "time": "2026-12-19T11:00",
-            "temp": 14,
+            "temp": 15,
             "code": 95,
             "precipProb": 99
           },
           {
             "time": "2026-12-19T12:00",
-            "temp": 14,
+            "temp": 15,
             "code": 95,
             "precipProb": 99
           },
           {
             "time": "2026-12-19T13:00",
-            "temp": 14,
-            "code": 95,
+            "temp": 15,
+            "code": 80,
             "precipProb": 98
           },
           {
             "time": "2026-12-19T14:00",
-            "temp": 14,
-            "code": 81,
+            "temp": 15,
+            "code": 80,
             "precipProb": 96
           },
           {
             "time": "2026-12-19T15:00",
-            "temp": 15,
-            "code": 61,
+            "temp": 14,
+            "code": 80,
             "precipProb": 92
           },
           {
@@ -2507,31 +2363,31 @@
           },
           {
             "time": "2026-12-19T19:00",
-            "temp": 14,
+            "temp": 15,
             "code": 80,
             "precipProb": 90
           },
           {
             "time": "2026-12-19T20:00",
-            "temp": 14,
-            "code": 61,
+            "temp": 15,
+            "code": 80,
             "precipProb": 89
           },
           {
             "time": "2026-12-19T21:00",
-            "temp": 14,
+            "temp": 15,
             "code": 61,
             "precipProb": 87
           },
           {
             "time": "2026-12-19T22:00",
-            "temp": 14,
+            "temp": 15,
             "code": 61,
             "precipProb": 86
           },
           {
             "time": "2026-12-19T23:00",
-            "temp": 14,
+            "temp": 15,
             "code": 61,
             "precipProb": 85
           },
@@ -2591,13 +2447,13 @@
           },
           {
             "time": "2026-12-20T09:00",
-            "temp": 16,
+            "temp": 15,
             "code": 80,
             "precipProb": 87
           },
           {
             "time": "2026-12-20T10:00",
-            "temp": 16,
+            "temp": 15,
             "code": 80,
             "precipProb": 88
           },
@@ -2658,19 +2514,19 @@
           {
             "time": "2026-12-20T20:00",
             "temp": 15,
-            "code": 95,
+            "code": 80,
             "precipProb": 85
           },
           {
             "time": "2026-12-20T21:00",
             "temp": 15,
-            "code": 95,
+            "code": 80,
             "precipProb": 86
           },
           {
             "time": "2026-12-20T22:00",
             "temp": 15,
-            "code": 95,
+            "code": 80,
             "precipProb": 87
           },
           {
@@ -2694,19 +2550,19 @@
           {
             "time": "2026-12-21T02:00",
             "temp": 15,
-            "code": 80,
+            "code": 95,
             "precipProb": 91
           },
           {
             "time": "2026-12-21T03:00",
             "temp": 15,
-            "code": 80,
+            "code": 95,
             "precipProb": 93
           },
           {
             "time": "2026-12-21T04:00",
             "temp": 15,
-            "code": 80,
+            "code": 95,
             "precipProb": 94
           },
           {
@@ -2747,31 +2603,31 @@
           },
           {
             "time": "2026-12-21T11:00",
-            "temp": 14,
-            "code": 63,
+            "temp": 15,
+            "code": 81,
             "precipProb": 100
           },
           {
             "time": "2026-12-21T12:00",
-            "temp": 14,
-            "code": 63,
+            "temp": 15,
+            "code": 81,
             "precipProb": 100
           },
           {
             "time": "2026-12-21T13:00",
-            "temp": 13,
-            "code": 63,
+            "temp": 15,
+            "code": 81,
             "precipProb": 100
           },
           {
             "time": "2026-12-21T14:00",
-            "temp": 13,
+            "temp": 14,
             "code": 63,
             "precipProb": 100
           },
           {
             "time": "2026-12-21T15:00",
-            "temp": 13,
+            "temp": 14,
             "code": 63,
             "precipProb": 100
           },
@@ -2784,19 +2640,19 @@
           {
             "time": "2026-12-21T17:00",
             "temp": 14,
-            "code": 95,
+            "code": 80,
             "precipProb": 99
           },
           {
             "time": "2026-12-21T18:00",
             "temp": 14,
-            "code": 95,
+            "code": 80,
             "precipProb": 99
           },
           {
             "time": "2026-12-21T19:00",
             "temp": 14,
-            "code": 95,
+            "code": 80,
             "precipProb": 100
           },
           {
@@ -2966,6 +2822,150 @@
             "temp": 10,
             "code": 1,
             "precipProb": 97
+          },
+          {
+            "time": "2026-12-23T00:00",
+            "temp": 10,
+            "code": 1,
+            "precipProb": 96
+          },
+          {
+            "time": "2026-12-23T01:00",
+            "temp": 10,
+            "code": 1,
+            "precipProb": 95
+          },
+          {
+            "time": "2026-12-23T02:00",
+            "temp": 10,
+            "code": 2,
+            "precipProb": 93
+          },
+          {
+            "time": "2026-12-23T03:00",
+            "temp": 10,
+            "code": 2,
+            "precipProb": 90
+          },
+          {
+            "time": "2026-12-23T04:00",
+            "temp": 10,
+            "code": 2,
+            "precipProb": 86
+          },
+          {
+            "time": "2026-12-23T05:00",
+            "temp": 10,
+            "code": 3,
+            "precipProb": 82
+          },
+          {
+            "time": "2026-12-23T06:00",
+            "temp": 10,
+            "code": 3,
+            "precipProb": 78
+          },
+          {
+            "time": "2026-12-23T07:00",
+            "temp": 11,
+            "code": 3,
+            "precipProb": 73
+          },
+          {
+            "time": "2026-12-23T08:00",
+            "temp": 12,
+            "code": 2,
+            "precipProb": 68
+          },
+          {
+            "time": "2026-12-23T09:00",
+            "temp": 13,
+            "code": 2,
+            "precipProb": 64
+          },
+          {
+            "time": "2026-12-23T10:00",
+            "temp": 14,
+            "code": 2,
+            "precipProb": 59
+          },
+          {
+            "time": "2026-12-23T11:00",
+            "temp": 15,
+            "code": 3,
+            "precipProb": 55
+          },
+          {
+            "time": "2026-12-23T12:00",
+            "temp": 16,
+            "code": 3,
+            "precipProb": 52
+          },
+          {
+            "time": "2026-12-23T13:00",
+            "temp": 17,
+            "code": 3,
+            "precipProb": 50
+          },
+          {
+            "time": "2026-12-23T14:00",
+            "temp": 17,
+            "code": 2,
+            "precipProb": 48
+          },
+          {
+            "time": "2026-12-23T15:00",
+            "temp": 16,
+            "code": 2,
+            "precipProb": 47
+          },
+          {
+            "time": "2026-12-23T16:00",
+            "temp": 16,
+            "code": 2,
+            "precipProb": 47
+          },
+          {
+            "time": "2026-12-23T17:00",
+            "temp": 14,
+            "code": 0,
+            "precipProb": 47
+          },
+          {
+            "time": "2026-12-23T18:00",
+            "temp": 13,
+            "code": 0,
+            "precipProb": 47
+          },
+          {
+            "time": "2026-12-23T19:00",
+            "temp": 11,
+            "code": 0,
+            "precipProb": 47
+          },
+          {
+            "time": "2026-12-23T20:00",
+            "temp": 11,
+            "code": 0,
+            "precipProb": 48
+          },
+          {
+            "time": "2026-12-23T21:00",
+            "temp": 12,
+            "code": 0,
+            "precipProb": 48
+          },
+          {
+            "time": "2026-12-23T22:00",
+            "temp": 12,
+            "code": 0,
+            "precipProb": 49
+          },
+          {
+            "time": "2026-12-23T23:00",
+            "temp": 12,
+            "code": 0,
+            "precipProb": 49
           }
         ]
       },
@@ -2979,33 +2979,22 @@
           "wind": "km/h"
         },
         "current": {
-          "time": "2026-12-16T23:15",
-          "temp": 3,
-          "feelsLike": 0,
-          "humidity": 91,
+          "time": "2026-12-17T03:30",
+          "temp": 1,
+          "feelsLike": -1,
+          "humidity": 90,
           "code": 1,
           "wind": 5,
-          "windDir": 253,
+          "windDir": 261,
           "isDay": false,
           "precipitation": 0
         },
         "days": [
           {
-            "date": "2026-12-16",
-            "code": 45,
-            "max": 9,
-            "min": -2,
-            "precipProb": 0,
-            "precipSum": 0,
-            "windMax": 5,
-            "sunrise": "2026-12-16T07:30",
-            "sunset": "2026-12-16T16:12"
-          },
-          {
             "date": "2026-12-17",
             "code": 3,
             "max": 13,
-            "min": 2,
+            "min": 1,
             "precipProb": 0,
             "precipSum": 0,
             "windMax": 14,
@@ -3014,11 +3003,11 @@
           },
           {
             "date": "2026-12-18",
-            "code": 61,
-            "max": 12,
+            "code": 80,
+            "max": 11,
             "min": 7,
             "precipProb": 20,
-            "precipSum": 0,
+            "precipSum": 0.4,
             "windMax": 5,
             "sunrise": "2026-12-18T07:32",
             "sunset": "2026-12-18T16:12"
@@ -3026,11 +3015,11 @@
           {
             "date": "2026-12-19",
             "code": 61,
-            "max": 14,
+            "max": 15,
             "min": 7,
             "precipProb": 20,
-            "precipSum": 0.4,
-            "windMax": 15,
+            "precipSum": 0.15,
+            "windMax": 19,
             "sunrise": "2026-12-19T07:32",
             "sunset": "2026-12-19T16:13"
           },
@@ -3040,19 +3029,19 @@
             "max": 17,
             "min": 8,
             "precipProb": 36,
-            "precipSum": 0.6,
-            "windMax": 22,
+            "precipSum": 1.2,
+            "windMax": 19,
             "sunrise": "2026-12-20T07:33",
             "sunset": "2026-12-20T16:13"
           },
           {
             "date": "2026-12-21",
             "code": 61,
-            "max": 12,
+            "max": 11,
             "min": 8,
             "precipProb": 70,
-            "precipSum": 6.6,
-            "windMax": 5,
+            "precipSum": 10.8,
+            "windMax": 4,
             "sunrise": "2026-12-21T07:34",
             "sunset": "2026-12-21T16:14"
           },
@@ -3066,169 +3055,36 @@
             "windMax": 9,
             "sunrise": "2026-12-22T07:34",
             "sunset": "2026-12-22T16:14"
+          },
+          {
+            "date": "2026-12-23",
+            "code": 45,
+            "max": 8,
+            "min": 1,
+            "precipProb": 27,
+            "precipSum": 0,
+            "windMax": 7,
+            "sunrise": "2026-12-23T07:35",
+            "sunset": "2026-12-23T16:15"
           }
         ],
         "hours": [
           {
-            "time": "2026-12-16T00:00",
-            "temp": 3,
-            "code": 2,
-            "precipProb": 0
-          },
-          {
-            "time": "2026-12-16T01:00",
-            "temp": 4,
-            "code": 1,
-            "precipProb": 0
-          },
-          {
-            "time": "2026-12-16T02:00",
-            "temp": 2,
-            "code": 1,
-            "precipProb": 0
-          },
-          {
-            "time": "2026-12-16T03:00",
-            "temp": 1,
-            "code": 2,
-            "precipProb": 0
-          },
-          {
-            "time": "2026-12-16T04:00",
-            "temp": 0,
-            "code": 45,
-            "precipProb": 0
-          },
-          {
-            "time": "2026-12-16T05:00",
-            "temp": 0,
-            "code": 45,
-            "precipProb": 0
-          },
-          {
-            "time": "2026-12-16T06:00",
-            "temp": 0,
-            "code": 45,
-            "precipProb": 0
-          },
-          {
-            "time": "2026-12-16T07:00",
-            "temp": 0,
-            "code": 45,
-            "precipProb": 0
-          },
-          {
-            "time": "2026-12-16T08:00",
-            "temp": -1,
-            "code": 2,
-            "precipProb": 0
-          },
-          {
-            "time": "2026-12-16T09:00",
-            "temp": -1,
-            "code": 45,
-            "precipProb": 0
-          },
-          {
-            "time": "2026-12-16T10:00",
-            "temp": 1,
-            "code": 2,
-            "precipProb": 0
-          },
-          {
-            "time": "2026-12-16T11:00",
-            "temp": 3,
-            "code": 1,
-            "precipProb": 0
-          },
-          {
-            "time": "2026-12-16T12:00",
-            "temp": 5,
-            "code": 0,
-            "precipProb": 0
-          },
-          {
-            "time": "2026-12-16T13:00",
-            "temp": 7,
-            "code": 0,
-            "precipProb": 0
-          },
-          {
-            "time": "2026-12-16T14:00",
-            "temp": 8,
-            "code": 0,
-            "precipProb": 0
-          },
-          {
-            "time": "2026-12-16T15:00",
-            "temp": 9,
-            "code": 0,
-            "precipProb": 0
-          },
-          {
-            "time": "2026-12-16T16:00",
-            "temp": 8,
-            "code": 0,
-            "precipProb": 0
-          },
-          {
-            "time": "2026-12-16T17:00",
-            "temp": 7,
-            "code": 0,
-            "precipProb": 0
-          },
-          {
-            "time": "2026-12-16T18:00",
-            "temp": 5,
-            "code": 0,
-            "precipProb": 0
-          },
-          {
-            "time": "2026-12-16T19:00",
-            "temp": 5,
-            "code": 1,
-            "precipProb": 0
-          },
-          {
-            "time": "2026-12-16T20:00",
-            "temp": 5,
-            "code": 1,
-            "precipProb": 0
-          },
-          {
-            "time": "2026-12-16T21:00",
-            "temp": 3,
-            "code": 0,
-            "precipProb": 0
-          },
-          {
-            "time": "2026-12-16T22:00",
-            "temp": 3,
-            "code": 1,
-            "precipProb": 0
-          },
-          {
-            "time": "2026-12-16T23:00",
-            "temp": 3,
-            "code": 1,
-            "precipProb": 0
-          },
-          {
             "time": "2026-12-17T00:00",
-            "temp": 3,
+            "temp": 2,
             "code": 1,
             "precipProb": 0
           },
           {
             "time": "2026-12-17T01:00",
             "temp": 2,
-            "code": 0,
+            "code": 1,
             "precipProb": 0
           },
           {
             "time": "2026-12-17T02:00",
             "temp": 2,
-            "code": 0,
+            "code": 1,
             "precipProb": 0
           },
           {
@@ -3245,68 +3101,68 @@
           },
           {
             "time": "2026-12-17T05:00",
-            "temp": 3,
+            "temp": 2,
             "code": 1,
             "precipProb": 0
           },
           {
             "time": "2026-12-17T06:00",
-            "temp": 3,
+            "temp": 2,
             "code": 1,
             "precipProb": 0
           },
           {
             "time": "2026-12-17T07:00",
-            "temp": 4,
+            "temp": 3,
             "code": 1,
             "precipProb": 0
           },
           {
             "time": "2026-12-17T08:00",
-            "temp": 4,
+            "temp": 3,
             "code": 1,
             "precipProb": 0
           },
           {
             "time": "2026-12-17T09:00",
-            "temp": 5,
+            "temp": 4,
             "code": 1,
             "precipProb": 0
           },
           {
             "time": "2026-12-17T10:00",
-            "temp": 7,
-            "code": 1,
+            "temp": 6,
+            "code": 2,
             "precipProb": 0
           },
           {
             "time": "2026-12-17T11:00",
-            "temp": 9,
-            "code": 2,
+            "temp": 8,
+            "code": 3,
             "precipProb": 0
           },
           {
             "time": "2026-12-17T12:00",
             "temp": 10,
-            "code": 3,
-            "precipProb": 0
-          },
-          {
-            "time": "2026-12-17T13:00",
-            "temp": 12,
             "code": 2,
             "precipProb": 0
           },
           {
+            "time": "2026-12-17T13:00",
+            "temp": 11,
+            "code": 1,
+            "precipProb": 0
+          },
+          {
             "time": "2026-12-17T14:00",
-            "temp": 13,
+            "temp": 12,
             "code": 1,
             "precipProb": 0
           },
           {
             "time": "2026-12-17T15:00",
             "temp": 13,
-            "code": 2,
+            "code": 3,
             "precipProb": 0
           },
           {
@@ -3317,20 +3173,20 @@
           },
           {
             "time": "2026-12-17T17:00",
-            "temp": 11,
-            "code": 3,
-            "precipProb": 0
-          },
-          {
-            "time": "2026-12-17T18:00",
             "temp": 10,
             "code": 3,
             "precipProb": 0
           },
           {
-            "time": "2026-12-17T19:00",
+            "time": "2026-12-17T18:00",
             "temp": 9,
             "code": 3,
+            "precipProb": 0
+          },
+          {
+            "time": "2026-12-17T19:00",
+            "temp": 8,
+            "code": 2,
             "precipProb": 0
           },
           {
@@ -3347,37 +3203,37 @@
           },
           {
             "time": "2026-12-17T22:00",
-            "temp": 8,
+            "temp": 7,
             "code": 3,
             "precipProb": 0
           },
           {
             "time": "2026-12-17T23:00",
-            "temp": 8,
-            "code": 3,
+            "temp": 7,
+            "code": 2,
             "precipProb": 0
           },
           {
             "time": "2026-12-18T00:00",
-            "temp": 8,
-            "code": 3,
+            "temp": 7,
+            "code": 2,
             "precipProb": 0
           },
           {
             "time": "2026-12-18T01:00",
-            "temp": 8,
+            "temp": 7,
             "code": 3,
             "precipProb": 0
           },
           {
             "time": "2026-12-18T02:00",
-            "temp": 8,
-            "code": 3,
+            "temp": 7,
+            "code": 2,
             "precipProb": 0
           },
           {
             "time": "2026-12-18T03:00",
-            "temp": 8,
+            "temp": 7,
             "code": 3,
             "precipProb": 0
           },
@@ -3389,8 +3245,8 @@
           },
           {
             "time": "2026-12-18T05:00",
-            "temp": 8,
-            "code": 2,
+            "temp": 7,
+            "code": 3,
             "precipProb": 0
           },
           {
@@ -3402,7 +3258,7 @@
           {
             "time": "2026-12-18T07:00",
             "temp": 7,
-            "code": 3,
+            "code": 2,
             "precipProb": 5
           },
           {
@@ -3413,8 +3269,8 @@
           },
           {
             "time": "2026-12-18T09:00",
-            "temp": 8,
-            "code": 61,
+            "temp": 7,
+            "code": 3,
             "precipProb": 0
           },
           {
@@ -3425,7 +3281,7 @@
           },
           {
             "time": "2026-12-18T11:00",
-            "temp": 10,
+            "temp": 9,
             "code": 3,
             "precipProb": 10
           },
@@ -3437,55 +3293,55 @@
           },
           {
             "time": "2026-12-18T13:00",
-            "temp": 11,
-            "code": 3,
+            "temp": 10,
+            "code": 61,
             "precipProb": 20
           },
           {
             "time": "2026-12-18T14:00",
-            "temp": 12,
-            "code": 3,
+            "temp": 10,
+            "code": 80,
             "precipProb": 8
           },
           {
             "time": "2026-12-18T15:00",
-            "temp": 12,
+            "temp": 11,
             "code": 3,
             "precipProb": 10
           },
           {
             "time": "2026-12-18T16:00",
-            "temp": 12,
-            "code": 3,
+            "temp": 10,
+            "code": 2,
             "precipProb": 8
           },
           {
             "time": "2026-12-18T17:00",
-            "temp": 12,
-            "code": 3,
+            "temp": 9,
+            "code": 2,
             "precipProb": 3
           },
           {
             "time": "2026-12-18T18:00",
-            "temp": 11,
+            "temp": 9,
             "code": 3,
             "precipProb": 0
           },
           {
             "time": "2026-12-18T19:00",
-            "temp": 10,
-            "code": 3,
+            "temp": 9,
+            "code": 2,
             "precipProb": 0
           },
           {
             "time": "2026-12-18T20:00",
-            "temp": 10,
+            "temp": 9,
             "code": 2,
             "precipProb": 2
           },
           {
             "time": "2026-12-18T21:00",
-            "temp": 10,
+            "temp": 9,
             "code": 3,
             "precipProb": 6
           },
@@ -3497,104 +3353,104 @@
           },
           {
             "time": "2026-12-18T23:00",
-            "temp": 8,
+            "temp": 9,
             "code": 3,
             "precipProb": 12
           },
           {
             "time": "2026-12-19T00:00",
-            "temp": 8,
-            "code": 61,
+            "temp": 9,
+            "code": 3,
             "precipProb": 14
           },
           {
             "time": "2026-12-19T01:00",
             "temp": 8,
-            "code": 61,
+            "code": 1,
             "precipProb": 15
           },
           {
             "time": "2026-12-19T02:00",
-            "temp": 8,
-            "code": 2,
+            "temp": 9,
+            "code": 3,
             "precipProb": 14
           },
           {
             "time": "2026-12-19T03:00",
-            "temp": 8,
-            "code": 1,
+            "temp": 9,
+            "code": 2,
             "precipProb": 12
           },
           {
             "time": "2026-12-19T04:00",
-            "temp": 9,
-            "code": 3,
+            "temp": 8,
+            "code": 1,
             "precipProb": 10
           },
           {
             "time": "2026-12-19T05:00",
-            "temp": 8,
-            "code": 1,
+            "temp": 7,
+            "code": 3,
             "precipProb": 7
           },
           {
             "time": "2026-12-19T06:00",
             "temp": 7,
-            "code": 0,
+            "code": 2,
             "precipProb": 5
           },
           {
             "time": "2026-12-19T07:00",
             "temp": 7,
-            "code": 1,
+            "code": 2,
             "precipProb": 3
           },
           {
             "time": "2026-12-19T08:00",
-            "temp": 8,
-            "code": 3,
+            "temp": 7,
+            "code": 2,
             "precipProb": 4
           },
           {
             "time": "2026-12-19T09:00",
             "temp": 9,
-            "code": 3,
+            "code": 2,
             "precipProb": 5
           },
           {
             "time": "2026-12-19T10:00",
             "temp": 10,
-            "code": 3,
+            "code": 61,
             "precipProb": 8
           },
           {
             "time": "2026-12-19T11:00",
             "temp": 12,
-            "code": 3,
+            "code": 1,
             "precipProb": 13
           },
           {
             "time": "2026-12-19T12:00",
-            "temp": 13,
-            "code": 3,
+            "temp": 15,
+            "code": 2,
             "precipProb": 18
           },
           {
             "time": "2026-12-19T13:00",
-            "temp": 13,
-            "code": 2,
+            "temp": 15,
+            "code": 1,
             "precipProb": 20
           },
           {
             "time": "2026-12-19T14:00",
-            "temp": 14,
-            "code": 3,
+            "temp": 15,
+            "code": 2,
             "precipProb": 15
           },
           {
             "time": "2026-12-19T15:00",
-            "temp": 14,
-            "code": 2,
+            "temp": 15,
+            "code": 3,
             "precipProb": 6
           },
           {
@@ -3606,13 +3462,13 @@
           {
             "time": "2026-12-19T17:00",
             "temp": 12,
-            "code": 3,
+            "code": 1,
             "precipProb": 7
           },
           {
             "time": "2026-12-19T18:00",
             "temp": 11,
-            "code": 3,
+            "code": 1,
             "precipProb": 3
           },
           {
@@ -3623,20 +3479,20 @@
           },
           {
             "time": "2026-12-19T20:00",
-            "temp": 10,
-            "code": 3,
+            "temp": 9,
+            "code": 1,
             "precipProb": 0
           },
           {
             "time": "2026-12-19T21:00",
-            "temp": 10,
-            "code": 3,
+            "temp": 9,
+            "code": 2,
             "precipProb": 0
           },
           {
             "time": "2026-12-19T22:00",
-            "temp": 9,
-            "code": 3,
+            "temp": 8,
+            "code": 2,
             "precipProb": 0
           },
           {
@@ -3671,13 +3527,13 @@
           },
           {
             "time": "2026-12-20T04:00",
-            "temp": 8,
+            "temp": 9,
             "code": 3,
             "precipProb": 2
           },
           {
             "time": "2026-12-20T05:00",
-            "temp": 8,
+            "temp": 9,
             "code": 3,
             "precipProb": 3
           },
@@ -3695,25 +3551,25 @@
           },
           {
             "time": "2026-12-20T08:00",
-            "temp": 10,
-            "code": 2,
+            "temp": 11,
+            "code": 3,
             "precipProb": 6
           },
           {
             "time": "2026-12-20T09:00",
-            "temp": 11,
-            "code": 2,
+            "temp": 13,
+            "code": 3,
             "precipProb": 7
           },
           {
             "time": "2026-12-20T10:00",
-            "temp": 12,
-            "code": 2,
+            "temp": 14,
+            "code": 3,
             "precipProb": 9
           },
           {
             "time": "2026-12-20T11:00",
-            "temp": 14,
+            "temp": 15,
             "code": 3,
             "precipProb": 10
           },
@@ -3731,19 +3587,19 @@
           },
           {
             "time": "2026-12-20T14:00",
-            "temp": 17,
+            "temp": 16,
             "code": 61,
             "precipProb": 14
           },
           {
             "time": "2026-12-20T15:00",
-            "temp": 16,
+            "temp": 15,
             "code": 61,
             "precipProb": 15
           },
           {
             "time": "2026-12-20T16:00",
-            "temp": 15,
+            "temp": 14,
             "code": 61,
             "precipProb": 15
           },
@@ -3755,91 +3611,91 @@
           },
           {
             "time": "2026-12-20T18:00",
-            "temp": 14,
+            "temp": 12,
             "code": 3,
             "precipProb": 18
           },
           {
             "time": "2026-12-20T19:00",
-            "temp": 13,
+            "temp": 12,
             "code": 3,
             "precipProb": 20
           },
           {
             "time": "2026-12-20T20:00",
-            "temp": 12,
-            "code": 0,
+            "temp": 11,
+            "code": 61,
             "precipProb": 23
           },
           {
             "time": "2026-12-20T21:00",
-            "temp": 12,
-            "code": 0,
+            "temp": 11,
+            "code": 61,
             "precipProb": 27
           },
           {
             "time": "2026-12-20T22:00",
             "temp": 11,
-            "code": 0,
+            "code": 61,
             "precipProb": 32
           },
           {
             "time": "2026-12-20T23:00",
             "temp": 11,
-            "code": 2,
+            "code": 61,
             "precipProb": 36
           },
           {
             "time": "2026-12-21T00:00",
             "temp": 11,
-            "code": 2,
+            "code": 61,
             "precipProb": 41
           },
           {
             "time": "2026-12-21T01:00",
             "temp": 11,
-            "code": 2,
+            "code": 61,
             "precipProb": 45
           },
           {
             "time": "2026-12-21T02:00",
-            "temp": 10,
-            "code": 61,
+            "temp": 11,
+            "code": 3,
             "precipProb": 50
           },
           {
             "time": "2026-12-21T03:00",
-            "temp": 8,
-            "code": 61,
+            "temp": 10,
+            "code": 3,
             "precipProb": 55
           },
           {
             "time": "2026-12-21T04:00",
-            "temp": 8,
-            "code": 61,
+            "temp": 10,
+            "code": 3,
             "precipProb": 60
           },
           {
             "time": "2026-12-21T05:00",
-            "temp": 8,
+            "temp": 10,
             "code": 61,
             "precipProb": 64
           },
           {
             "time": "2026-12-21T06:00",
-            "temp": 8,
+            "temp": 10,
             "code": 61,
             "precipProb": 67
           },
           {
             "time": "2026-12-21T07:00",
-            "temp": 8,
+            "temp": 10,
             "code": 61,
             "precipProb": 68
           },
           {
             "time": "2026-12-21T08:00",
-            "temp": 9,
+            "temp": 10,
             "code": 61,
             "precipProb": 66
           },
@@ -3851,7 +3707,7 @@
           },
           {
             "time": "2026-12-21T10:00",
-            "temp": 10,
+            "temp": 9,
             "code": 61,
             "precipProb": 57
           },
@@ -3863,50 +3719,50 @@
           },
           {
             "time": "2026-12-21T12:00",
-            "temp": 11,
+            "temp": 10,
             "code": 61,
             "precipProb": 46
           },
           {
             "time": "2026-12-21T13:00",
-            "temp": 12,
+            "temp": 11,
             "code": 61,
             "precipProb": 43
           },
           {
             "time": "2026-12-21T14:00",
-            "temp": 12,
+            "temp": 11,
             "code": 61,
             "precipProb": 42
           },
           {
             "time": "2026-12-21T15:00",
-            "temp": 12,
+            "temp": 11,
             "code": 61,
             "precipProb": 43
           },
           {
             "time": "2026-12-21T16:00",
-            "temp": 11,
+            "temp": 10,
             "code": 61,
             "precipProb": 44
           },
           {
             "time": "2026-12-21T17:00",
-            "temp": 11,
-            "code": 61,
+            "temp": 10,
+            "code": 45,
             "precipProb": 49
           },
           {
             "time": "2026-12-21T18:00",
-            "temp": 10,
-            "code": 61,
+            "temp": 9,
+            "code": 45,
             "precipProb": 54
           },
           {
             "time": "2026-12-21T19:00",
-            "temp": 10,
-            "code": 61,
+            "temp": 8,
+            "code": 45,
             "precipProb": 59
           },
           {
@@ -4076,6 +3932,150 @@
             "temp": 3,
             "code": 45,
             "precipProb": 26
+          },
+          {
+            "time": "2026-12-23T00:00",
+            "temp": 3,
+            "code": 45,
+            "precipProb": 26
+          },
+          {
+            "time": "2026-12-23T01:00",
+            "temp": 3,
+            "code": 45,
+            "precipProb": 25
+          },
+          {
+            "time": "2026-12-23T02:00",
+            "temp": 3,
+            "code": 45,
+            "precipProb": 24
+          },
+          {
+            "time": "2026-12-23T03:00",
+            "temp": 3,
+            "code": 45,
+            "precipProb": 24
+          },
+          {
+            "time": "2026-12-23T04:00",
+            "temp": 3,
+            "code": 45,
+            "precipProb": 24
+          },
+          {
+            "time": "2026-12-23T05:00",
+            "temp": 3,
+            "code": 45,
+            "precipProb": 23
+          },
+          {
+            "time": "2026-12-23T06:00",
+            "temp": 3,
+            "code": 45,
+            "precipProb": 23
+          },
+          {
+            "time": "2026-12-23T07:00",
+            "temp": 4,
+            "code": 45,
+            "precipProb": 23
+          },
+          {
+            "time": "2026-12-23T08:00",
+            "temp": 4,
+            "code": 3,
+            "precipProb": 23
+          },
+          {
+            "time": "2026-12-23T09:00",
+            "temp": 5,
+            "code": 3,
+            "precipProb": 23
+          },
+          {
+            "time": "2026-12-23T10:00",
+            "temp": 6,
+            "code": 3,
+            "precipProb": 23
+          },
+          {
+            "time": "2026-12-23T11:00",
+            "temp": 7,
+            "code": 3,
+            "precipProb": 23
+          },
+          {
+            "time": "2026-12-23T12:00",
+            "temp": 7,
+            "code": 3,
+            "precipProb": 23
+          },
+          {
+            "time": "2026-12-23T13:00",
+            "temp": 8,
+            "code": 3,
+            "precipProb": 23
+          },
+          {
+            "time": "2026-12-23T14:00",
+            "temp": 8,
+            "code": 3,
+            "precipProb": 23
+          },
+          {
+            "time": "2026-12-23T15:00",
+            "temp": 7,
+            "code": 3,
+            "precipProb": 23
+          },
+          {
+            "time": "2026-12-23T16:00",
+            "temp": 7,
+            "code": 3,
+            "precipProb": 24
+          },
+          {
+            "time": "2026-12-23T17:00",
+            "temp": 6,
+            "code": 45,
+            "precipProb": 24
+          },
+          {
+            "time": "2026-12-23T18:00",
+            "temp": 5,
+            "code": 45,
+            "precipProb": 25
+          },
+          {
+            "time": "2026-12-23T19:00",
+            "temp": 4,
+            "code": 45,
+            "precipProb": 25
+          },
+          {
+            "time": "2026-12-23T20:00",
+            "temp": 3,
+            "code": 45,
+            "precipProb": 26
+          },
+          {
+            "time": "2026-12-23T21:00",
+            "temp": 2,
+            "code": 45,
+            "precipProb": 26
+          },
+          {
+            "time": "2026-12-23T22:00",
+            "temp": 2,
+            "code": 45,
+            "precipProb": 27
+          },
+          {
+            "time": "2026-12-23T23:00",
+            "temp": 1,
+            "code": 45,
+            "precipProb": 27
           }
         ]
       }
@@ -4099,7 +4099,7 @@
       "zagreb": "https://api.open-meteo.com/v1/forecast?latitude=45.815&longitude=15.9819&current=temperature_2m%2Capparent_temperature%2Crelative_humidity_2m%2Cweather_code%2Cwind_speed_10m%2Cwind_direction_10m%2Cis_day%2Cprecipitation&hourly=temperature_2m%2Cweather_code%2Cprecipitation_probability&daily=weather_code%2Ctemperature_2m_max%2Ctemperature_2m_min%2Cprecipitation_probability_max%2Cprecipitation_sum%2Cwind_speed_10m_max%2Csunrise%2Csunset&timezone=Europe%2FZagreb&forecast_days=7"
     }
   },
-  "weatherGeneratedAt": "2026-12-16T22:16:31.115Z",
+  "weatherGeneratedAt": "2026-12-17T02:41:18.793Z",
   "hajdukResults": [
     {
       "home": "Hajduk",
@@ -4575,116 +4575,60 @@
   ],
   "events": [
     {
-      "title": "Izložba SAX! THE STORY",
-      "url": "https://experiencedubrovnik.com/dogadanja/8836-izlozba-sax-the-story-20261216-A1Q6",
-      "start": "2026-12-16T09:00:00+01:00",
-      "end": "2026-12-16T15:00:00+01:00",
-      "category": "Izložbe",
-      "venue": "Lazareti, lađe IV i V",
-      "free": true,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Izložbe, Lazareti, lađe IV i V, 16.12. u 09:00."
-    },
-    {
-      "title": "Vilina špilja iznad izvora Omble – svetište, stanište i mjesto pokopavanja",
-      "url": "https://experiencedubrovnik.com/dogadanja/9492-vilina-spilja-iznad-izvora-omble-svetiste-staniste-i-mjesto-pokopavanja-20261216-sYoz",
-      "start": "2026-12-16T09:00:00+01:00",
-      "end": "2026-12-16T16:00:00+01:00",
-      "category": "Izložbe",
-      "venue": "Knežev dvor",
+      "title": "Open Dubrovnik 2026. Međunarodni turnir u šahu",
+      "url": "https://experiencedubrovnik.com/dogadanja/8313-open-dubrovnik-2026-medunarodni-turnir-u-sahu",
+      "start": "2026-12-17",
+      "end": "2026-12-20",
+      "category": "Sport",
+      "venue": "Dubrovnik, Valamar Lacroma Dubrovnik Hotel,",
       "free": false,
       "price": null,
       "currency": "EUR",
       "cancelled": false,
       "ongoing": false,
-      "summary": "Izložbe, Knežev dvor, 16.12. u 09:00."
+      "summary": "Sport, Dubrovnik, Valamar Lacroma Dubrovnik Hotel,, 17.12."
     },
     {
-      "title": "AMELA FRANKL: ....UPRAVO TAKO, UNEDOGLED!",
-      "url": "https://experiencedubrovnik.com/dogadanja/10041-amela-frankl-upravo-tako-unedogled-20261216-uGuo",
-      "start": "2026-12-16T09:00:00+01:00",
-      "end": "2026-12-16T20:00:00+01:00",
-      "category": "Izložbe",
-      "venue": "Umjetnička galerija Dubrovnik",
+      "title": "Open Dubrovnik 2026. Međunarodni turnir u šahu",
+      "url": "https://experiencedubrovnik.com/dogadanja/8313-open-dubrovnik-2026-medunarodni-turnir-u-sahu",
+      "start": "2026-12-17",
+      "end": "2026-12-20",
+      "category": "Sport",
+      "venue": "Dubrovnik, Valamar Lacroma Dubrovnik Hotel,",
       "free": false,
       "price": null,
       "currency": "EUR",
       "cancelled": false,
       "ongoing": false,
-      "summary": "Izložbe, Umjetnička galerija Dubrovnik, 16.12. u 09:00."
+      "summary": "Sport, Dubrovnik, Valamar Lacroma Dubrovnik Hotel,, 17.12."
     },
     {
-      "title": "NEVENKA ĐORĐEVIĆ-TOMAŠEVIĆ (1899. - 1975.): DONIRANE SLIKE",
-      "url": "https://experiencedubrovnik.com/dogadanja/10050-nevenka-dordevic-tomasevic-1899-1975-donirane-slike-20261216-Xlgy",
-      "start": "2026-12-16T09:00:00+01:00",
-      "end": "2026-12-16T20:00:00+01:00",
-      "category": "Izložbe",
-      "venue": "Galerija Dulčić Masle Pulitika",
+      "title": "Open Dubrovnik 2026. Međunarodni turnir u šahu",
+      "url": "https://experiencedubrovnik.com/dogadanja/8313-open-dubrovnik-2026-medunarodni-turnir-u-sahu",
+      "start": "2026-12-17",
+      "end": "2026-12-20",
+      "category": "Sport",
+      "venue": "Dubrovnik, Valamar Lacroma Dubrovnik Hotel,",
       "free": false,
       "price": null,
       "currency": "EUR",
       "cancelled": false,
       "ongoing": false,
-      "summary": "Izložbe, Galerija Dulčić Masle Pulitika, 16.12. u 09:00."
+      "summary": "Sport, Dubrovnik, Valamar Lacroma Dubrovnik Hotel,, 17.12."
     },
     {
-      "title": "PRIGODNA KREATIVNA RADIONICA",
-      "url": "https://experiencedubrovnik.com/dogadanja/8475-prigodna-kreativna-radionica",
-      "start": "2026-12-16T18:00:00+01:00",
-      "end": "2026-12-16T19:00:00+01:00",
-      "category": "Ostala događanja",
-      "venue": "Ogranak Lapad (Atlant centar 1. kat)",
+      "title": "Open Dubrovnik 2026. Međunarodni turnir u šahu",
+      "url": "https://experiencedubrovnik.com/dogadanja/8313-open-dubrovnik-2026-medunarodni-turnir-u-sahu",
+      "start": "2026-12-17",
+      "end": "2026-12-20",
+      "category": "Sport",
+      "venue": "Dubrovnik, Valamar Lacroma Dubrovnik Hotel,",
       "free": false,
       "price": null,
       "currency": "EUR",
       "cancelled": false,
       "ongoing": false,
-      "summary": "Ostala događanja, Ogranak Lapad (Atlant centar 1. kat), 16.12. u 18:00."
-    },
-    {
-      "title": "Otvorenje izložbe; Katarina Alamat Kusijanović: Ja i moja none, moja majka i njena none, moja kćer i moja majka, moj unuk i ja.",
-      "url": "https://experiencedubrovnik.com/dogadanja/9569-ja-i-moja-none-moja-majka-i-njena-none-moja-kcer-i-moja-majka-moj-unuk-i-ja",
-      "start": "2026-12-16T19:00:00+01:00",
-      "end": "2026-12-16T21:00:00+01:00",
-      "category": "Izložbe",
-      "venue": "Art radionica Lazareti, Galerija Otok",
-      "free": false,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Izložbe, Art radionica Lazareti, Galerija Otok, 16.12. u 19:00."
-    },
-    {
-      "title": "\"Zaljubljenici\"",
-      "url": "https://experiencedubrovnik.com/dogadanja/8521-zaljubljenici-20261216-CAh8",
-      "start": "2026-12-16T20:00:00+01:00",
-      "end": "2026-12-16",
-      "category": "Kazališna predstava",
-      "venue": "Kazalište Marina Držića",
-      "free": false,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Kazališna predstava, Kazalište Marina Držića, 16.12. u 20:00."
-    },
-    {
-      "title": "Aleks Curać Šarić: 20 godina karijere | Stand-up by Lajnap",
-      "url": "https://experiencedubrovnik.com/dogadanja/9576-aleks-curac-saric-20-godina-karijere-stand-up-by-lajnap",
-      "start": "2026-12-16T20:00:00+01:00",
-      "end": "2026-12-16",
-      "category": "Scenske umjetnosti",
-      "venue": "Love Bar",
-      "free": false,
-      "price": 12,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Scenske umjetnosti, Love Bar, 16.12. u 20:00."
+      "summary": "Sport, Dubrovnik, Valamar Lacroma Dubrovnik Hotel,, 17.12."
     },
     {
       "title": "Advent na Vojnoviću",
@@ -4783,62 +4727,6 @@
       "cancelled": false,
       "ongoing": true,
       "summary": "Izložbe, Dom Marina Držića, 10.12. u 19:00."
-    },
-    {
-      "title": "Open Dubrovnik 2026. Međunarodni turnir u šahu",
-      "url": "https://experiencedubrovnik.com/dogadanja/8313-open-dubrovnik-2026-medunarodni-turnir-u-sahu",
-      "start": "2026-12-17",
-      "end": "2026-12-20",
-      "category": "Sport",
-      "venue": "Dubrovnik, Valamar Lacroma Dubrovnik Hotel,",
-      "free": false,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Sport, Dubrovnik, Valamar Lacroma Dubrovnik Hotel,, 17.12."
-    },
-    {
-      "title": "Open Dubrovnik 2026. Međunarodni turnir u šahu",
-      "url": "https://experiencedubrovnik.com/dogadanja/8313-open-dubrovnik-2026-medunarodni-turnir-u-sahu",
-      "start": "2026-12-17",
-      "end": "2026-12-20",
-      "category": "Sport",
-      "venue": "Dubrovnik, Valamar Lacroma Dubrovnik Hotel,",
-      "free": false,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Sport, Dubrovnik, Valamar Lacroma Dubrovnik Hotel,, 17.12."
-    },
-    {
-      "title": "Open Dubrovnik 2026. Međunarodni turnir u šahu",
-      "url": "https://experiencedubrovnik.com/dogadanja/8313-open-dubrovnik-2026-medunarodni-turnir-u-sahu",
-      "start": "2026-12-17",
-      "end": "2026-12-20",
-      "category": "Sport",
-      "venue": "Dubrovnik, Valamar Lacroma Dubrovnik Hotel,",
-      "free": false,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Sport, Dubrovnik, Valamar Lacroma Dubrovnik Hotel,, 17.12."
-    },
-    {
-      "title": "Open Dubrovnik 2026. Međunarodni turnir u šahu",
-      "url": "https://experiencedubrovnik.com/dogadanja/8313-open-dubrovnik-2026-medunarodni-turnir-u-sahu",
-      "start": "2026-12-17",
-      "end": "2026-12-20",
-      "category": "Sport",
-      "venue": "Dubrovnik, Valamar Lacroma Dubrovnik Hotel,",
-      "free": false,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Sport, Dubrovnik, Valamar Lacroma Dubrovnik Hotel,, 17.12."
     },
     {
       "title": "Vilina špilja iznad izvora Omble – svetište, stanište i mjesto pokopavanja",
@@ -5133,6 +5021,118 @@
       "cancelled": false,
       "ongoing": false,
       "summary": "Izložbe, Umjetnička galerija Dubrovnik, 18.12. u 09:00."
+    },
+    {
+      "title": "Dubrovački baluni",
+      "url": "https://experiencedubrovnik.com/dogadanja/10430-dubrovacki-baluni-20261218-Ul4W",
+      "start": "2026-12-18T10:00:00+01:00",
+      "end": "2026-12-18T11:00:00+01:00",
+      "category": "Ostala događanja",
+      "venue": "Prirodoslovni muzej Dubrovnik",
+      "free": false,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Ostala događanja, Prirodoslovni muzej Dubrovnik, 18.12. u 10:00."
+    },
+    {
+      "title": "Božićni koncert Folklornog ansambla Linđo",
+      "url": "https://experiencedubrovnik.com/dogadanja/8518-bozicni-koncert-folklornog-ansambla-lindo-2",
+      "start": "2026-12-18T20:00:00+01:00",
+      "end": "2026-12-18T21:00:00+01:00",
+      "category": "Koncerti",
+      "venue": "Franjevačka crkva Male braće",
+      "free": false,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Koncerti, Franjevačka crkva Male braće, 18.12. u 20:00."
+    },
+    {
+      "title": "Ča je život vengo...",
+      "url": "https://experiencedubrovnik.com/dogadanja/8525-ca-je-zivot-vengo",
+      "start": "2026-12-18T20:00:00+01:00",
+      "end": "2026-12-18",
+      "category": "Kazališna predstava",
+      "venue": "Kazalište Marina Držića",
+      "free": false,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Kazališna predstava, Kazalište Marina Držića, 18.12. u 20:00."
+    },
+    {
+      "title": "Koncert: AJMO_ LET 3 + SFT",
+      "url": "https://experiencedubrovnik.com/dogadanja/8356-koncert-ajmo-let-3-sft",
+      "start": "2026-12-18T21:30:00+01:00",
+      "end": "2026-12-18T23:45:00+01:00",
+      "category": "Koncerti",
+      "venue": "Klub Lazareti",
+      "free": false,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Koncerti, Klub Lazareti, 18.12. u 21:30."
+    },
+    {
+      "title": "Vilina špilja iznad izvora Omble – svetište, stanište i mjesto pokopavanja",
+      "url": "https://experiencedubrovnik.com/dogadanja/9495-vilina-spilja-iznad-izvora-omble-svetiste-staniste-i-mjesto-pokopavanja-20261219-atbK",
+      "start": "2026-12-19T09:00:00+01:00",
+      "end": "2026-12-19T16:00:00+01:00",
+      "category": "Izložbe",
+      "venue": "Knežev dvor",
+      "free": false,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Izložbe, Knežev dvor, 19.12. u 09:00."
+    },
+    {
+      "title": "NEVENKA ĐORĐEVIĆ-TOMAŠEVIĆ (1899. - 1975.): DONIRANE SLIKE",
+      "url": "https://experiencedubrovnik.com/dogadanja/10053-nevenka-dordevic-tomasevic-1899-1975-donirane-slike-20261219-cnyE",
+      "start": "2026-12-19T09:00:00+01:00",
+      "end": "2026-12-19T20:00:00+01:00",
+      "category": "Izložbe",
+      "venue": "Galerija Dulčić Masle Pulitika",
+      "free": false,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Izložbe, Galerija Dulčić Masle Pulitika, 19.12. u 09:00."
+    },
+    {
+      "title": "ROMANA MILUTIN FABRIS: RETROSPEKTIVNA IZLOŽBA",
+      "url": "https://experiencedubrovnik.com/dogadanja/10367-romana-milutin-fabris-retrospektivna-izlozba-20261219-TTKS",
+      "start": "2026-12-19T09:00:00+01:00",
+      "end": "2026-12-19T20:00:00+01:00",
+      "category": "Izložbe",
+      "venue": "Umjetnička galerija Dubrovnik",
+      "free": false,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Izložbe, Umjetnička galerija Dubrovnik, 19.12. u 09:00."
+    },
+    {
+      "title": "Subotnje zimsko jutro u Dubrovniku - \"Dubrovačka kolenda\"",
+      "url": "https://experiencedubrovnik.com/dogadanja/10288-subotnje-zimsko-jutro-u-dubrovniku-dubrovacka-kolenda",
+      "start": "2026-12-19T09:30:00+01:00",
+      "end": "2026-12-19",
+      "category": "Ostala događanja",
+      "venue": "Dubrovnik, TIC Pile",
+      "free": false,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Ostala događanja, Dubrovnik, TIC Pile, 19.12. u 09:30."
     }
   ],
   "hajdukScorers": [
