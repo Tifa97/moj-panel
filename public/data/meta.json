@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-17T15:58:03.764Z",
+  "generatedAt": "2026-12-17T20:27:49.544Z",
   "live": false,
-  "version": "202612171558",
+  "version": "202612172027",
   "tabs": [
     {
       "id": "dubrovnik",
@@ -11,7 +11,7 @@
     {
       "id": "hajduk",
       "label": "Hajduk",
-      "count": 48
+      "count": 47
     },
     {
       "id": "vrijeme",
@@ -49,14 +49,14 @@
       "name": "Slobodna Dalmacija",
       "home": "https://www.slobodnadalmacija.hr",
       "ok": true,
-      "count": 4,
-      "note": "4 od 50 članaka spominje Hajduk"
+      "count": 5,
+      "note": "5 od 50 članaka spominje Hajduk"
     },
     {
       "name": "hajduk.hr/raspored",
       "home": "https://hajduk.hr/utakmice",
       "ok": true,
-      "count": 20
+      "count": 19
     },
     {
       "name": "hajduk.hr/poredak",
