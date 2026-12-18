@@ -1,8 +1,26 @@
 {
-  "generatedAt": "2026-12-18T10:45:28.300Z",
+  "generatedAt": "2026-12-18T16:38:29.101Z",
   "live": false,
   "club": "HNK Hajduk Split",
   "news": [
+    {
+      "title": "Zna se tko je izbacio Hajduk iz Europe: nedostajao je ‘pravi‘ Livaja, ozbiljne ekipe su ‘ogolile‘ Bijele",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/zna-se-tko-je-izbacio-hajduk-iz-europe-nedostajao-je-pravi-livaja-ozbiljne-ekipe-su-ogolile-bijele-1596424",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-18T14:55:38.000Z",
+      "summary": "Hajduk je ove sezone odigrao osam utakmica kvalifikacija i šest ligaškog dijela u Europi. Posljednja je bila ova protiv Midtyjllanda u kojoj je bila živa nada Bijelih da…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/18/33000263.jpg"
+    },
+    {
+      "title": "Leko najavio utakmicu protiv Hajduka: ‘Derbi se igra i bez jedne noge...‘",
+      "link": "https://slobodnadalmacija.hr/sport/domaci-nogomet/leko-najavio-utakmicu-protiv-hajduka-derbi-se-igra-i-bez-jedne-noge-1596393",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-18T12:53:00.000Z",
+      "summary": "Dinamo u nedjelju od 15 sati na Maksimiru dočekuje Hajduk u posljednjoj utakmici jesenskog dijela prvenstva. Zagrepčani derbi čekaju s pet bodova prednosti na vrhu…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/18/32963606.jpg"
+    },
     {
       "title": "ANKETA Hajduk je ispao iz Europe, je li to neuspjeh ili nije? Recite nam svoje mišljenje",
       "link": "https://slobodnadalmacija.hr/sport/hajduk/anketa-hajduk-je-ispao-iz-europe-je-li-to-neuspjeh-ili-nije-recite-nam-svoje-misljenje-1596362",
@@ -164,24 +182,6 @@
       "publishedAt": "2026-12-17T21:56:00.000Z",
       "summary": "Hajduk je remizirao s Midtjyllandom (0:0) u posljednjem kolu ligaške faze Konferencijske lige, ali taj mu rezultat nije bio dovoljan za nastavak natjecanja. Bijeli su…",
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/17/33000263.jpg"
-    },
-    {
-      "title": "Herning: Midtjylland - Hajduk 0:0",
-      "link": "https://hajduk.hr/vijest/herning-midtjylland--hajduk-0-0/18777",
-      "source": "hajduk.hr",
-      "official": true,
-      "publishedAt": "2026-12-17T20:45:00.000Z",
-      "summary": "Hajduk je remijem u Herningu završio svoj put u Konferencijskoj ligi za ovu sezonu",
-      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-12-18-00-10-5378-.jpeg"
-    },
-    {
-      "title": "Ljubav prema Hajduku ne poznaje granice, udaljenost ni prepreke: s tribina će Bijele bodriti i članovi jedne udruge",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/ljubav-prema-hajduku-ne-poznaje-granice-udaljenost-ni-prepreke-s-tribina-ce-bijele-bodriti-i-clanovi-jedne-udruge-1596278",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-17T18:21:00.000Z",
-      "summary": "Hajduk je puno više od kluba, više i od samog đira. To je svojevrstan način življenja, nešto što je u korijenu dalmatinskog čovjeka. I ta ljubav nema granica, ponekad je…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/17/33038197.jpg"
     }
   ],
   "nextMatch": {
@@ -1021,8 +1021,8 @@
       "name": "Slobodna Dalmacija",
       "home": "https://www.slobodnadalmacija.hr",
       "ok": true,
-      "count": 11,
-      "note": "11 od 50 članaka spominje Hajduk"
+      "count": 2,
+      "note": "2 od 50 članaka spominje Hajduk"
     },
     {
       "name": "hajduk.hr/raspored",
