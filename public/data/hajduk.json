@@ -1,8 +1,17 @@
 {
-  "generatedAt": "2026-12-18T20:57:36.705Z",
+  "generatedAt": "2026-12-19T00:15:45.099Z",
   "live": false,
   "club": "HNK Hajduk Split",
   "news": [
+    {
+      "title": "Hajduk je u Danskoj ubrizgao injekciju optimizma navijačima, a sam sebi i špric dodatnog samopouzdanja pred Dinamo",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/hajduk-je-u-danskoj-ubrizgao-injekciju-optimizma-navijacima-a-sam-sebi-i-spric-dodatnog-samopouzdanja-pred-dinamo-1596478",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-18T21:11:00.000Z",
+      "summary": "Hajduk je ubrizgao injekciju optimizma navijačima, a sam sebi i špric dodatnog samopouzdanja. Jer, mnogi su u Dansku ispratili hajduke unaprijed prežaljene, te…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/18/32933599.jpg"
+    },
     {
       "title": "Veterani Hajduka sutra navečer u Zagrebu ponovno pokazuju svoje veliko srce, ovaj put se igra za Udrugu Iskra",
       "link": "https://slobodnadalmacija.hr/sport/hajduk/veterani-hajduka-sutra-navecer-u-zagrebu-ponovno-pokazuju-svoje-veliko-srce-ovaj-put-se-igra-za-udrugu-iskra-1596445",
@@ -173,15 +182,6 @@
       "publishedAt": "2026-12-17T22:40:27.000Z",
       "summary": "Dario Melnjak nakon utakmice nije skrivao razočaranje zbog Hajdukova ispadanja iz Europe. - Šteta, stvarno. Nismo večeras ispali, nego vjerojatno u prethodne tri…",
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/17/33000173.jpg"
-    },
-    {
-      "title": "Branič Hajduka odigrao je veliku utakmicu, no na kraju i bez happy enda: ‘Bilo je izglednije da ćemo mi pobijediti‘",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/branic-hajduka-je-odigrao-veliku-utakmicu-no-na-kraju-i-bez-happy-enda-bilo-je-izglednije-da-cemo-mi-pobijediti-1596304",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-17T22:39:00.000Z",
-      "summary": "Hajduk je odigrao izvrsnu utakmicu, mušku, hrabru i na kraju nije ostao nagrađen prolaskom dalje. Malo je nedostajalo za nastup u proljetnom dijelu Konferencijske lige…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/17/32943420.jpg"
     }
   ],
   "nextMatch": {
