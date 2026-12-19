@@ -1,8 +1,134 @@
 {
-  "generatedAt": "2026-12-19T11:38:30.823Z",
+  "generatedAt": "2026-12-19T16:40:37.102Z",
   "live": false,
   "city": "Dubrovnik",
   "items": [
+    {
+      "title": "Božićna čarolija ponovno u Kazalištu Marina Držića: „Orašar“ se vraća s obnovljenom scenografijom",
+      "link": "https://dulist.hr/bozicna-carolija-ponovno-u-kazalistu-marina-drzica-orasar-se-vraca-s-obnovljenom-scenografijom/1064420/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-12-19T16:33:00.000Z",
+      "summary": "Božićna čarolija ponovno stiže na pozornicu Kazališta Marina Držića. Omiljena predstava „Orašar“, u režiji Paola Tišljarića, vraća se pred dubrovačku publiku, i to u obnovljenom izdanju…",
+      "image": ""
+    },
+    {
+      "title": "Bijeli Božić u Konavlima: Od domaćeg sira i skute do slastica",
+      "link": "https://www.dubrovniknet.hr/bijeli-bozic-u-konavlima-od-domaceg-sira-i-skute-do-slastica/",
+      "source": "DubrovnikNet",
+      "sourceHome": "https://www.dubrovniknet.hr",
+      "publishedAt": "2026-12-19T16:23:34.000Z",
+      "summary": "U sklopu 19. Mirisa Božića u Konavlima sinoć je u Agroturizmu Brautić održana gastro radionica posvećena proizvodnji i primjeni domaćih mliječnih proizvoda. Mirjana i Niko iz OPG-a Mirjana…",
+      "image": ""
+    },
+    {
+      "title": "DHMZ IZDAO NARANČASTO UPOZORENJE Sutra nas očekuje jako i olujno jugo",
+      "link": "https://dulist.hr/dhmz-izdao-narancasto-upozorenje-sutra-nas-ocekuje-jako-i-olujno-jugo/1064413/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-12-19T16:11:00.000Z",
+      "summary": "Državni hidrometeorološki zavod je za nedjelju, 20. prosinca, izdao upozorenje na jako i olujno jugo za područje Dubrovačko-neretvanske županije. Tijekom dana na snazi će biti žuto, a u…",
+      "image": ""
+    },
+    {
+      "title": "FOTO: Ni kiša nije omela blagdanski đir Stradunom",
+      "link": "https://www.dubrovniknet.hr/foto-ni-kisa-nije-omela-blagdanski-dir-stradunom/",
+      "source": "DubrovnikNet",
+      "sourceHome": "https://www.dubrovniknet.hr",
+      "publishedAt": "2026-12-19T15:39:00.000Z",
+      "summary": "Ni kiša nije omela one koji su danas poželjeli prošetati Gradom i uhvatiti malo blagdanskog ugođaja. Stradunom se điralo pod šarenim kišobranima, zastajalo pred okićenim izlozima i božićnim…",
+      "image": "https://www.dubrovniknet.hr/wp-content/uploads/2026/12/spica_kisa_prosinac__01.jpg"
+    },
+    {
+      "title": "NOVI TJEDAN ADVENTA U GRADU Hiljson Mandela i Miach na Stradunu, Badnji dan uz tradicionalnu kolendu",
+      "link": "https://dulist.hr/novi-tjedan-adventa-u-gradu-hiljson-mandela-i-miach-na-stradunu-badnji-dan-uz-tradicionalnu-kolendu/1064090/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-12-19T15:33:00.000Z",
+      "summary": "Četvrti tjedan Adventa u Gradu donosi bogat blagdanski program za sve generacije. Dubrovčane i njihove goste očekuju brojna događanja, od koncerata i kreativnih radionica do kazališnih…",
+      "image": ""
+    },
+    {
+      "title": "Franković upozorio na povratak starog narativa o Prevlaci: ‘Hrvatska nikada nije tražila tuđe’",
+      "link": "https://dulist.hr/frankovic-upozorio-na-povratak-starog-narativa-o-prevlaci-hrvatska-nikada-nije-trazila-tude/1064418/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-12-19T14:56:32.000Z",
+      "summary": "Mato Franković oglasio se na društvenim mrežama povodom aktualnih izjava crnogorskih političara o Prevlaci, podsjetivši na političke stavove koji su se u Crnoj Gori iznosili uoči i tijekom…",
+      "image": ""
+    },
+    {
+      "title": "Franković o Prevlaci: I nakon 35 godina slušamo isti narativ iz Crne Gore",
+      "link": "https://www.dubrovniknet.hr/frankovic-o-prevlaci-i-nakon-35-godina-slusamo-isti-narativ-iz-crne-gore/",
+      "source": "DubrovnikNet",
+      "sourceHome": "https://www.dubrovniknet.hr",
+      "publishedAt": "2026-12-19T14:24:24.000Z",
+      "summary": "Dubrovački gradonačelnik Mato Franković osvrnuo se na Facebooku na pitanje Prevlake, podsjetivši na izjave crnogorskog političkog vodstva iz 1991. godine i usporedivši tadašnju retoriku s…",
+      "image": ""
+    },
+    {
+      "title": "VELIKA POBJEDA IVE OBERAN Na Mastersu svladala jednu od najboljih judašica svih vremena",
+      "link": "https://dulist.hr/velika-pobjeda-ive-oberan-na-mastersu-svladala-jednu-od-najboljih-judasica-svih-vremena/1064411/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-12-19T14:18:00.000Z",
+      "summary": "Iva Oberan osvojila je sedmo mjesto na Svjetskom judo Mastersu u Dušanbeu, posljednjem velikom turniru u ovoj godini. Dubrovačka judašica ostvarila je dvije vrijedne pobjede, među kojima se…",
+      "image": ""
+    },
+    {
+      "title": "Grmoja prozvao Vladu zbog granice s Crnom Gorom: Za čiji račun dajete ustupke?",
+      "link": "https://www.dubrovniknet.hr/grmoja-prozvao-vladu-zbog-granice-s-crnom-gorom-za-ciji-racun-dajete-ustupke/",
+      "source": "DubrovnikNet",
+      "sourceHome": "https://www.dubrovniknet.hr",
+      "publishedAt": "2026-12-19T14:05:43.000Z",
+      "summary": "Most izražava duboko nezadovoljstvo pasivnošću i popustljivošću Vlade Republike Hrvatske i Ministarstva vanjskih i europskih poslova u završnici pristupnih pregovora Crne Gore s Europskom…",
+      "image": ""
+    },
+    {
+      "title": "LOM OSVAJA SLADOKUSCE Marita Bonačić: „Ja bih to bolje!” rečenica je koja me potakla na prijavu u Startaj Hrvatska",
+      "link": "https://dulist.hr/lom-osvaja-sladokusce-marita-bonacic-ja-bih-to-bolje-recenica-je-koja-me-potakla-na-prijavu-u-startaj-hrvatska/1062619/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-12-19T13:37:00.000Z",
+      "summary": "Dubrovačka dizajnerica Marita Bonačić ove godine pridružila se sedmoj sezoni Startaj Hrvatska, gdje predstavlja svoje ručno rađene veganske, bez glutenske deserte na bazi datulja, LOM…",
+      "image": "https://cdn.dulist.hr/wp-content/uploads/2026/12/marita-1-1200x800.jpg"
+    },
+    {
+      "title": "(FOTO) Dubrovački simfonijski orkestar oduševio publiku na božićnom koncertu u Sarajevu",
+      "link": "https://dulist.hr/foto-dubrovacki-simfonijski-orkestar-odusevio-publiku-na-bozicnom-koncertu-u-sarajevu/1064328/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-12-19T12:58:00.000Z",
+      "summary": "Dubrovački simfonijski orkestar gostovao je u Sarajevu na tradicionalnom svečanom božićnom koncertu Hrvatskog kulturnog društva Napredak u Narodnom pozorištu Sarajevo. Koncert je u četvrtak…",
+      "image": "https://cdn.dulist.hr/wp-content/uploads/2026/12/dso-sarajevo-1.jpg"
+    },
+    {
+      "title": "Nedjeljno jutro za najmlađe na Vojnoviću uz ples, tombulu i vrijedne nagrade",
+      "link": "https://www.dubrovniknet.hr/nedjeljno-jutro-za-najmlade-na-vojnovicu-uz-ples-tombulu-i-vrijedne-nagrade/",
+      "source": "DubrovnikNet",
+      "sourceHome": "https://www.dubrovniknet.hr",
+      "publishedAt": "2026-12-19T12:52:59.000Z",
+      "summary": "Vojnović će i ove nedjelje od 10 sati biti mjesto druženja i zabave za djecu i njihove obitelji. Jutarnji program otvorit će plesni studio DuPoint svojim nastupom na adventskoj pozornici, a…",
+      "image": ""
+    },
+    {
+      "title": "Općina Konavle usvojila proračun od 37,4 milijuna eura za 2027. godinu",
+      "link": "https://www.dubrovniknet.hr/opcina-konavle-usvojila-proracun-od-374-milijuna-eura-za-2027-godinu/",
+      "source": "DubrovnikNet",
+      "sourceHome": "https://www.dubrovniknet.hr",
+      "publishedAt": "2026-12-19T12:23:05.000Z",
+      "summary": "Općinsko vijeće Općine Konavle na sjednici je usvojilo prijedlog Proračuna Općine Konavle za 2027. godinu s projekcijama za 2028. i 2029. Godinu. Glavni financijski document Općine za…",
+      "image": "https://www.dubrovniknet.hr/wp-content/uploads/2026/12/opcinsko_vijece_konavala_02.jpg"
+    },
+    {
+      "title": "(FOTO) STOLNI TENIS SPOJIO GENERACIJE Ljubitelji sporta okupili su se na devetom Međunarodnom božićnom turniru",
+      "link": "https://dulist.hr/foto-stolni-tenis-spojio-generacije-ljubitelji-sporta-okupili-su-se-na-devetom-medunarodnom-bozicnom-turniru/1064374/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-12-19T12:12:00.000Z",
+      "summary": "Od najmlađih do iskusnih veterana, ljubitelji stolnog tenisa različitih generacija okupili su se u subotu u sportskoj dvorani Osnovne škole Luke Paljetka na devetom Međunarodnom otvorenom…",
+      "image": "https://cdn.dulist.hr/wp-content/uploads/2026/12/stolni-tenis-bozicni-turnir-29.jpg"
+    },
     {
       "title": "ZVONIMIR ROKO OTVARA VRATA SVOG ATELJEA Uz slikarstvo i izložbe, priprema i tečajeve crtanja i slikanja",
       "link": "https://dulist.hr/zvonimir-roko-otvara-vrata-svog-ateljea-uz-slikarstvo-i-izlozbe-priprema-i-tecajeve-crtanja-i-slikanja/1064355/",
@@ -55,7 +181,7 @@
       "sourceHome": "https://www.dubrovniknet.hr",
       "publishedAt": "2026-12-19T09:52:06.000Z",
       "summary": "„Božić je obiteljski blagdan, a Linđo je obitelj” – lijepa je poruka kojom je Folklorni ansambl Linđo zaokružio svoju ovogodišnju koncertnu sezonu. Tradicionalni koncert kolendi i božićnih…",
-      "image": ""
+      "image": "https://www.dubrovniknet.hr/wp-content/uploads/2026/12/lindo_bozicni_koncert_mala_braca_01.jpg"
     },
     {
       "title": "Trajektna linija Dubrovnik – Koločep – Lopud – Suđurađ u prekidu od 16 sati",
@@ -92,132 +218,6 @@
       "publishedAt": "2026-12-19T08:10:28.000Z",
       "summary": "Prometna nesreća dogodila se jutros oko 7:45 sati na Vojnoviću, u blizini zavoja kod pizzerije El Toro. Osobno vozilo udarilo je u stupiće uz kolnik, a potom nastavilo kretanje u smjeru…",
       "image": ""
-    },
-    {
-      "title": "Blagdanska košarica ove godine skuplja za gotovo 25 eura, evo koliko košta u DNŽ-u",
-      "link": "https://dulist.hr/blagdanska-kosarica-ove-godine-skuplja-za-gotovo-25-eura-evo-koliko-kosta-u-dnz-u/1064245/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-12-19T07:38:00.000Z",
-      "summary": "Prosječna hrvatska četveročlana obitelj ove će godine za standardnu blagdansku košaricu izdvojiti 367,74 eura, što je 25,49 eura više nego lani, odnosno 7,45 posto. U…",
-      "image": ""
-    },
-    {
-      "title": "Vikend pred nama donosi južinu i kišu, uz temperature do 16 stupnjeva",
-      "link": "https://www.dubrovniknet.hr/vikend-pred-nama-donosi-juzinu-i-kisu-uz-temperature-do-16-stupnjeva/",
-      "source": "DubrovnikNet",
-      "sourceHome": "https://www.dubrovniknet.hr",
-      "publishedAt": "2026-12-19T07:33:31.000Z",
-      "summary": "I subota iznadprosječno topla, uz južinu, promjenjivu naoblaku i povremenu mjestimičnu kišu, češću na Jadranu i uz njega, lokalno i obilnju, praćenu grmljavinom, sažeta je prognoza HRT-a za…",
-      "image": ""
-    },
-    {
-      "title": "Gripa se širi Hrvatskom, među županijama s najvećom stopom oboljelih i Dubrovačko-neretvanska",
-      "link": "https://www.dubrovniknet.hr/gripa-se-siri-hrvatskom-medu-zupanijama-s-najvecom-stopom-oboljelih-i-dubrovacko-neretvanska/",
-      "source": "DubrovnikNet",
-      "sourceHome": "https://www.dubrovniknet.hr",
-      "publishedAt": "2026-12-19T06:57:42.000Z",
-      "summary": "U Hrvatskoj je tijekom sezone gripe 2026./2027., zaključno s 13. prosinca, zaprimljeno ukupno 4324 prijave oboljelih od gripe, od čega čak 1914 tijekom posljednjeg, 50. tjedna. Prema…",
-      "image": "https://www.dubrovniknet.hr/wp-content/uploads/2026/12/gripa_hzjz_1.jpg"
-    },
-    {
-      "title": "POJAČANJE U NASTAVKU SEZONE Jonathan Ileleji novi je igrač KK Dubrovnik",
-      "link": "https://dulist.hr/pojacanje-u-nastavku-sezone-jonathan-ileleji-novi-je-igrac-kk-dubrovnik/1064118/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-12-19T06:47:00.000Z",
-      "summary": "Košarkaški klub Dubrovnik službeno je potvrdio dolazak novog pojačanja. Američki 26-godišnji, Junathan Ileleji, pridružit će se timu u nastavku sezone kao bek-šuter. Ileleji je visok 193…",
-      "image": ""
-    },
-    {
-      "title": "KOLIKO VINA, MEDA I ORAHA PROIZVODIMO? DZS objavio zanimljive blagdanske brojke",
-      "link": "https://dulist.hr/koliko-vina-meda-i-oraha-proizvodimo-dzs-objavio-zanimljive-blagdanske-brojke/1064298/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-12-19T05:56:00.000Z",
-      "summary": "Ušli smo u posljednji adventski vikend, a blagdanska atmosfera osjeća se na trgovima i ulicama diljem Hrvatske. Uz šetnje i prigodna događanja, nezaobilazan dio adventske ponude su topli…",
-      "image": ""
-    },
-    {
-      "title": "Umjetnica Iris Lobas Kukavčić među dobitnicima godišnjih priznanja Sveučilišta",
-      "link": "https://dulist.hr/umjetnica-iris-lobas-kukavcic-medu-dobitnicima-godisnjih-priznanja-sveucilista/1064293/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-12-18T21:28:00.000Z",
-      "summary": "Dubrovačka umjetnica Iris Lobas Kukavčić dobitnica je godišnjeg priznanja Sveučilišta u Dubrovniku za osobito postignuće u umjetničkom radu. Godišnja priznanja Sveučilišta dodijeljena su…",
-      "image": ""
-    },
-    {
-      "title": "Rukometaši Zagreba slavili u Gospinom polju. Ardiaei pružio dobar otpor favoritima",
-      "link": "https://www.dubrovniknet.hr/rukometasi-zagreba-slavili-u-gospinom-polju-ardiaei-pruzio-dobar-otpor-favoritima/",
-      "source": "DubrovnikNet",
-      "sourceHome": "https://www.dubrovniknet.hr",
-      "publishedAt": "2026-12-18T21:16:41.000Z",
-      "summary": "U drugom susretu 14. kola Paket24 Premijer lige – Lige A rukometaši Zagreba pobijedili su Ardiaei 36:27 i tako osvojili 1. mjesto u Ligi A nakon prvog dijela natjecanja. Zagrebaši su…",
-      "image": ""
-    },
-    {
-      "title": "DVOSTRUKO SLAVLJE U TK LIBERTAS Ana Petković najbolja juniorka Hrvatske, Marla Bender najbolja na turniru HTS-a",
-      "link": "https://dulist.hr/dvostruko-slavlje-u-tk-libertas-ana-petkovic-najbolja-juniorka-hrvatske-marla-bender-najbolja-na-turniru-hts-a/1064285/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-12-18T20:42:00.000Z",
-      "summary": "Dvije lijepe vijesti za Teniski klub Libertas stigle su iz Zagreba. Ana Petković proglašena je najboljom juniorkom Hrvatske za 2026. godinu, dok je mlada članica kluba Marla Bender osvojila…",
-      "image": "https://cdn.dulist.hr/wp-content/uploads/2026/12/ana-petkovic-marla-bender-tk-libertas-1.jpg"
-    },
-    {
-      "title": "(FOTO) LINĐOV TRADICIONALNI KONCERT Kolende i božićne pjesme ispunile crkvu Male braće",
-      "link": "https://dulist.hr/foto-lindov-tradicionalni-koncert-kolende-i-bozicne-pjesme-ispunile-crkvu-male-brace/1064296/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-12-18T20:01:31.000Z",
-      "summary": "Folklorni ansambl Linđo tradicionalnim koncertom kolendi i božićnih pjesama u crkvi Male braće zaključio je svoju ovogodišnju koncertnu sezonu. Koncertom je ravnao Vedran Ivanković, koji je…",
-      "image": "https://cdn.dulist.hr/wp-content/uploads/2026/12/fa-lindjo-bozicni-koncert-1.jpg"
-    },
-    {
-      "title": "AKTIVNOSTI GRADA: Završen projekt uređenja prostora Uz Posat, još jedna obitelj useljava u gradski stan unutar povijesne jezgre",
-      "link": "https://www.dubrovniknet.hr/aktivnosti-grada-zavrsen-projekt-uredenja-prostora-uz-posat-jos-jedna-obitelj-useljava-u-gradski-stan-unutar-povijesne-jezgre/",
-      "source": "DubrovnikNet",
-      "sourceHome": "https://www.dubrovniknet.hr",
-      "publishedAt": "2026-12-18T19:48:26.000Z",
-      "summary": "Drvored – zeleni prsten oko Grada: završen projekt uređenja prostora Uz Posat Gradonačelnik Grada Dubrovnika Mato Franković sa suradnicima obišao je završeno uređenje prostora Uz Posat…",
-      "image": "https://www.dubrovnik.hr/uploads/1797597306.png"
-    },
-    {
-      "title": "Odvjetnik Vlaho Hrdalo o aktualnoj situaciji u Vladi: ‘Tvrdnja da premijer nema pravo smijeniti ministra je smiješna’",
-      "link": "https://dulist.hr/odvjetnik-vlaho-hrdalo-o-aktualnoj-situaciji-u-vladi-tvrdnja-da-premijer-nema-pravo-smijeniti-ministra-je-smijesna/1064291/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-12-18T19:39:00.000Z",
-      "summary": "Dubrovački odvjetnik Vlaho Hrdalo osvrnuo se na aktualna zbivanja u vladajućoj koaliciji i pitanje ovlasti predsjednika Vlade u slučaju razrješenja ministara. U objavi na LinkedInu…",
-      "image": ""
-    },
-    {
-      "title": "Pred Dubrovnikom teška utakmica na gostovanju kod Splita",
-      "link": "https://dulist.hr/pred-dubrovnikom-teska-utakmica-na-gostovanju-kod-splita/1064123/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-12-18T18:59:00.000Z",
-      "summary": "Košarkaše Dubrovnika očekuje gostovanje u Splitu na otvaranju drugog kruga SuperSport Premijer lige. Utakmica će se igrati u Športskom centru Gripe, u subotu 19. prosinca, s početkom u 19…",
-      "image": ""
-    },
-    {
-      "title": "Opremanje malog stana u Dubrovniku: kako iskoristiti prostor uz klizne ormare i kutnu garnituru",
-      "link": "https://www.dubrovniknet.hr/opremanje-malog-stana-u-dubrovniku-kako-iskoristiti-prostor-uz-klizne-ormare-i-kutnu-garnituru/",
-      "source": "DubrovnikNet",
-      "sourceHome": "https://www.dubrovniknet.hr",
-      "publishedAt": "2026-12-18T18:50:19.000Z",
-      "summary": "Stan od 40 do 50 četvornih metara u Dubrovniku danas je za mnoge obitelji, mlade parove i samce realnost, a ne prijelazno rješenje. Visoke cijene kvadrata i najma, uz velik broj stanova…",
-      "image": ""
-    },
-    {
-      "title": "(FOTO) Ardiaei u Gospinom polju poražen od Zagreba rezultatom 36:27",
-      "link": "https://dulist.hr/foto-ardiaei-u-gospinom-polju-porazen-od-zagreba-rezultatom-3627/1064262/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-12-18T18:14:47.000Z",
-      "summary": "Rukometaši RK Ardiaeija poraženi su od Zagreba rezultatom 27:36 u susretu 14. kola Paket24 Premijer lige, odigranom u petak u sportskoj dvorani Gospino polje. Dubrovčani su tako u…",
-      "image": "https://cdn.dulist.hr/wp-content/uploads/2026/12/rk-ardiaei-rk-zagreb-1.jpg"
     }
   ],
   "events": [
@@ -784,7 +784,7 @@
   ],
   "counts": {
     "total": 24,
-    "today": 15,
+    "today": 24,
     "events": 40,
     "eventsToday": 29
   },

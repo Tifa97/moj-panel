@@ -1,8 +1,62 @@
 {
-  "generatedAt": "2026-12-19T11:38:30.823Z",
+  "generatedAt": "2026-12-19T16:40:37.102Z",
   "live": false,
   "club": "HNK Hajduk Split",
   "news": [
+    {
+      "title": "VIDEO Pazite sad, ovako u Srbiji naklapaju o Hajduku: ‘To je najtragičniji klub u Europi, gori od Partizana...‘",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/video-pazite-sad-ovako-u-srbiji-naklapaju-o-hajduku-to-je-najtragicniji-klub-u-europi-gori-od-partizana-1596569",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-19T15:46:53.000Z",
+      "summary": "Mišljenje o Hajduku ima svatko. I iznosi ga javno tko god stigne. Tko bi trebao, i tko ne bi... Kome je to priroda posla, ali i kome nije. Društvene mreže rastegnule su…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/19/33040086.jpg"
+    },
+    {
+      "title": "VIDEO Strašna ozljeda u HNL-u, hitna odvezla bivšeg juniora Hajduka sa stadiona",
+      "link": "https://slobodnadalmacija.hr/sport/domaci-nogomet/video-strasna-ozljeda-u-hnl-u-hitna-odvezla-bivseg-juniora-hajduka-sa-stadiona-1596552",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-19T13:28:00.000Z",
+      "summary": "Izrazito sadržajno poluvrijeme derbija za ostanak između Rudeša i Gorice odigralo se u prvom dijelu. Povela je Gorica golom Bogojevića, a do kraja prvog dijela…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/19/33044709.jpg"
+    },
+    {
+      "title": "Garcia uoči derbija s Dinamom: ‘Beljo je ubio ligu, može te uništiti u sekundi. Za nama je odlična polusezona...‘",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/garcia-uoci-derbija-s-dinamom-beljo-je-ubio-ligu-moze-te-unistiti-u-sekundi-za-nama-je-odlicna-polusezona-1596550",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-19T13:10:45.000Z",
+      "summary": "Hajduk će kalendarsku godinu zaključiti gostovanje na Maksimiru kod Dinama, sutra od 15 sati. Najveći derbi za kraj, u posljednjem, 18. kolu ove polusezone. Usprkos…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/19/32923135.jpg"
+    },
+    {
+      "title": "Split postaje veliko sportsko gradilište: stižu deseci milijuna eura, evo što će se sve obnoviti",
+      "link": "https://slobodnadalmacija.hr/sport/ostalo/split-postaje-veliko-sportsko-gradiliste-stizu-deseci-milijuna-eura-evo-sto-ce-se-sve-obnoviti-1596545",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-19T12:57:00.000Z",
+      "summary": "Više od 72 milijuna eura za Gripe, Spaladium Arenu i Park mladeži. Dodatni milijuni za bazene, Hajdukove pomoćne terene, novu dvoranu u Parku mladeži i niz manjih…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/11/32833276.jpg"
+    },
+    {
+      "title": "Prekinuta izvedba kultne ‘Kraljice lopte‘ ima novi termin na Gripama! Grad objavio važnu obavijest za kupce ulaznica",
+      "link": "https://slobodnadalmacija.hr/split-i-zupanija/split/prekinuta-izvedba-kultne-kraljice-lopte-ima-novi-termin-na-gripama-iz-grada-objavili-vaznu-obavijest-za-kupce-ulaznica-1596542",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-19T12:26:00.000Z",
+      "summary": "Objavljen je novi termin izvedbe operete \"Kraljica lopte\" Ive Tijardovića, koja je tijekom ovogodišnje Sudamje prekinuta zbog nepovoljnih vremenskih uvjeta, javljaju iz…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/19/31686094.jpg"
+    },
+    {
+      "title": "Dinamo u derbiju ne može računati na važnog igrača? Leko će tek uoči utakmice znati može li igrati protiv Hajduka",
+      "link": "https://slobodnadalmacija.hr/sport/domaci-nogomet/dinamo-u-derbiju-ne-moze-racunati-na-vaznog-igraca-leko-ce-tek-pred-utakmicu-znati-moze-li-igrati-protiv-hajduka-1596541",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-19T12:07:00.000Z",
+      "summary": "Viroza posljednjih dana vlada, a ima utjecaja i na sportaše. Tako bi mogla uzrokovati i izostanak koji bi uvelike oslabio Dinamo uoči gostovanja Hajduka na Maksimiru…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/19/32979883.jpg"
+    },
     {
       "title": "Hajdukov veznjak se oglasio pred derbi, poslao je snažnu poruku prije gostovanja na Maksimiru",
       "link": "https://slobodnadalmacija.hr/sport/hajduk/hajdukov-veznjak-se-oglasio-pred-derbi-poslao-je-snaznu-poruku-prije-gostovanja-na-maksimiru-1596520",
@@ -128,60 +182,6 @@
       "publishedAt": "2026-12-18T08:44:00.000Z",
       "summary": "Utakmica 18. kola SuperSport HNL igra se u nedjelju s početkom u 15 sati",
       "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-12-18-10-50-927-.jpg"
-    },
-    {
-      "title": "Danci priznali, Hajduk je mogao srušiti Midtjylland",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/danci-priznali-hajduk-je-mogao-srusiti-midtjylland-1596330",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-18T08:03:00.000Z",
-      "summary": "Hajdukova europska avantura završila je remijem protiv danskog Midtjyllanda (0:0) u posljednjem kolu ligaške faze Konferencijske lige. Momčad Gonzala Garcije natjecanje…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/18/33031376.jpg"
-    },
-    {
-      "title": "Ni Hajduk nije imao ovakav peh. Gotovo siguran prolaz pretvorio se u šok",
-      "link": "https://slobodnadalmacija.hr/sport/strani-nogomet/ni-hajduk-nije-imao-ovakav-peh-gotovo-siguran-prolaz-pretvorio-se-u-sok-1596319",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-18T07:01:00.000Z",
-      "summary": "Hajduk je na nevjerojatan način ostao bez plasmana u nokaut-fazu Konferencijske lige, iako je krajem listopada imao čak 98,2 posto izgleda za prolazak. Ipak, Splićani…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/18/33039654.jpg"
-    },
-    {
-      "title": "Trener Garcia: Možemo biti ponosni",
-      "link": "https://hajduk.hr/vijest/trener-garcia-mozemo-biti-ponosni/18779",
-      "source": "hajduk.hr",
-      "official": true,
-      "publishedAt": "2026-12-18T06:59:00.000Z",
-      "summary": "Trener Garcia nakon remija s Midtjyllandom u Danskoj",
-      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-12-18-09-00-9900-.JPG"
-    },
-    {
-      "title": "Dario Melnjak: Napravili smo dobre temelje, momčad se izgradila i na tome treba nastaviti u nedjelju",
-      "link": "https://hajduk.hr/vijest/dario-melnjak-napravili-smo-dobre-temelje-momcad-se-izgradila-i-na-tome-treba-nastaviti-u-nedjelju/18778",
-      "source": "hajduk.hr",
-      "official": true,
-      "publishedAt": "2026-12-18T06:42:00.000Z",
-      "summary": "Dario Melnjak nakon remija u Danskoj",
-      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-12-18-08-43-4375-.JPG"
-    },
-    {
-      "title": "Trener Midtjyllanda nakon Hajduka otkrio zašto je cijelo vrijeme bio miran: ‘Znao sam...‘",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/trener-midtjyllanda-nakon-hajduka-otkrio-zasto-je-cijelo-vrijeme-bio-miran-znao-sam-1596310",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-18T06:03:00.000Z",
-      "summary": "Trener Midtjyllanda Mike Tullberg nakon remija s Hajdukom (0:0) u posljednjem kolu ligaške faze Konferencijske lige nije skrivao zadovoljstvo igrom svoje momčadi…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/18/33030462.jpg"
-    },
-    {
-      "title": "Porazna statistika Hajduka: Bijeli imaju jedan od najgorih napada u Konferencijskoj ligi",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/porazna-statistika-hajduka-bijeli-imaju-jedan-od-najgorih-napada-u-konferencijskoj-ligi-1596307",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-17T23:09:00.000Z",
-      "summary": "Hajduk se od Europe oprostio remijem bez pogodaka protiv Midtjyllanda u Danskoj, čime je zaključio nastup u Konferencijskoj ligi. Momčad Gonzala Garcije tako je europski…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/17/33038875.jpg"
     }
   ],
   "nextMatch": {
@@ -1015,35 +1015,32 @@
       "name": "hajduk.hr",
       "home": "https://hajduk.hr",
       "ok": true,
-      "count": 0
+      "count": 35
     },
     {
       "name": "Slobodna Dalmacija",
       "home": "https://www.slobodnadalmacija.hr",
       "ok": true,
-      "count": 2,
-      "note": "2 od 50 članaka spominje Hajduk"
+      "count": 6,
+      "note": "6 od 50 članaka spominje Hajduk"
     },
     {
       "name": "hajduk.hr/raspored",
       "home": "https://hajduk.hr/utakmice",
-      "ok": false,
-      "count": 0,
-      "error": "GET https://hajduk.hr/json/ova_sezona/raspored.json failed: HTTP 403 Forbidden"
+      "ok": true,
+      "count": 19
     },
     {
       "name": "hajduk.hr/poredak",
       "home": "https://hajduk.hr/utakmice",
-      "ok": false,
-      "count": 0,
-      "error": "GET https://hajduk.hr/json/ova_sezona/prvenstvo_poredak.json failed: HTTP 403 Forbidden"
+      "ok": true,
+      "count": 10
     },
     {
       "name": "hajduk.hr/strijelci",
       "home": "https://hajduk.hr/utakmice",
-      "ok": false,
-      "count": 0,
-      "error": "GET https://hajduk.hr/json/ova_sezona/sve_utakmice.json failed: HTTP 403 Forbidden"
+      "ok": true,
+      "count": 22
     }
   ]
 }
