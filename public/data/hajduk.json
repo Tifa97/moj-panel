@@ -1,8 +1,26 @@
 {
-  "generatedAt": "2026-12-19T05:37:56.958Z",
+  "generatedAt": "2026-12-19T11:38:30.823Z",
   "live": false,
   "club": "HNK Hajduk Split",
   "news": [
+    {
+      "title": "Hajdukov veznjak se oglasio pred derbi, poslao je snažnu poruku prije gostovanja na Maksimiru",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/hajdukov-veznjak-se-oglasio-pred-derbi-poslao-je-snaznu-poruku-prije-gostovanja-na-maksimiru-1596520",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-19T09:51:00.000Z",
+      "summary": "Gostovanjem u Zagrebu kod Dinama zaključit će Hajduk ovu polusezonu i kalendarsku godinu. Bijeli onamo putuju nakon što su u četvrtak odigrali 0:0 protiv Midtjyllanda, a…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/19/32930011.jpg"
+    },
+    {
+      "title": "Uoči derbija objavljeno Livajino glasanje za najboljeg u HNL-u, evo tko je njegov odabir za ovu godinu",
+      "link": "https://slobodnadalmacija.hr/sport/domaci-nogomet/uoci-derbija-objavljeno-livajino-glasanje-za-najboljeg-u-hnl-u-evo-tko-je-njegov-odabir-za-ovu-godinu-1596502",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-19T07:47:48.000Z",
+      "summary": "Još je ostao derbi za zaokružiti polusezonu Hajduku. Gostovanje u Zagrebu bit će posljednja utakmica ove godine za Bijele koji su zaključili europsku sezonu remijem u…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/19/33015627.jpg"
+    },
     {
       "title": "Hajduk je u Danskoj ubrizgao injekciju optimizma navijačima, a sam sebi i špric dodatnog samopouzdanja pred Dinamo",
       "link": "https://slobodnadalmacija.hr/sport/hajduk/hajduk-je-u-danskoj-ubrizgao-injekciju-optimizma-navijacima-a-sam-sebi-i-spric-dodatnog-samopouzdanja-pred-dinamo-1596478",
@@ -164,24 +182,6 @@
       "publishedAt": "2026-12-17T23:09:00.000Z",
       "summary": "Hajduk se od Europe oprostio remijem bez pogodaka protiv Midtjyllanda u Danskoj, čime je zaključio nastup u Konferencijskoj ligi. Momčad Gonzala Garcije tako je europski…",
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/17/33038875.jpg"
-    },
-    {
-      "title": "Hajduk završio europski put, evo koliko mu je novca donio",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/hajduk-zavrsio-europski-put-evo-koliko-mu-je-novca-donio-1596306",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-17T22:54:00.000Z",
-      "summary": "Hajdukova europska avantura završila je remijem protiv danskog Midtjyllanda (0:0) u posljednjem kolu ligaške faze Konferencijske lige. Momčad Gonzala Garcije natjecanje…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/17/33016511.jpg"
-    },
-    {
-      "title": "Melnjak iskreno nakon bolnog europskog oproštaja: ‘Nismo ispali večeras...‘",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/melnjak-iskreno-nakon-bolnog-europskog-oprostaja-nismo-ispali-veceras-1596305",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-17T22:40:27.000Z",
-      "summary": "Dario Melnjak nakon utakmice nije skrivao razočaranje zbog Hajdukova ispadanja iz Europe. - Šteta, stvarno. Nismo večeras ispali, nego vjerojatno u prethodne tri…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/17/33000173.jpg"
     }
   ],
   "nextMatch": {
