@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T00:15:45.099Z",
+  "generatedAt": "2026-12-19T05:37:56.958Z",
   "live": false,
   "city": "Dubrovnik",
   "items": [
@@ -798,8 +798,9 @@
     {
       "name": "DubrovnikNet",
       "home": "https://www.dubrovniknet.hr",
-      "ok": true,
-      "count": 10
+      "ok": false,
+      "count": 0,
+      "error": "GET https://www.dubrovniknet.hr/feed/ failed: fetch failed"
     },
     {
       "name": "Kalendar događanja",
