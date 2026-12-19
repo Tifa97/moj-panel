@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-19T20:04:27.862Z",
+  "generatedAt": "2026-12-19T23:18:45.036Z",
   "live": false,
   "club": "HNK Hajduk Split",
   "news": [
+    {
+      "title": "Prisjetite se legendarnog derbija Dinama i Hajduka na Maksimiru. Tko će ovu nedjelju biti Slišković, a tko Mlinarić?",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/legendarni-derbi-dinama-i-hajduka-na-maksimiru-tko-je-ove-nedjelje-sliskovic-a-tko-mlinaric-1596610",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-19T20:37:00.000Z",
+      "summary": "Kažu mi prijatelji, oni što „kontroliraju” moje uratke, vole se, naime, vozit ajmo reć‘ mojim vremeplovom, pa mi, dakle kažu Dinamo – Hajduk u prosincu, tri si izdvojio…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/19/29898832.jpg"
+    },
     {
       "title": "Spektakl u humanitarnom okršaju Dinamovih i Hajdukovih legendi, pogledajte galeriju",
       "link": "https://slobodnadalmacija.hr/sport/hajduk/spektakl-u-humanitarnom-okrsaju-dinamovih-i-hajdukovih-legendi-pogledajte-galeriju-1596600",
       "source": "Slobodna Dalmacija",
       "official": false,
-      "publishedAt": "2026-12-19T19:23:00.000Z",
+      "publishedAt": "2026-12-19T19:53:00.000Z",
       "summary": "Spektakl između Dinama i Hajduka započeo je točno 20 sati prije zakazane bitke na Maksimiru. Prije igrača \"modrih\" i \"bilih\" na travnjaku, teren Agram Cluba na…",
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/19/33046521.jpg"
     },
@@ -20,6 +29,15 @@
       "publishedAt": "2026-12-19T19:03:00.000Z",
       "summary": "Jerko Leko u devet provjera na maksimirskoj klupi je rotirao igrače, žonglirao sa snagama, dijelio minute između udarnih karika i alternativa, ali zato će za 10…",
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/19/32979887.jpg"
+    },
+    {
+      "title": "Trener Gonzalo Garcia uoči derbija na Maksimiru",
+      "link": "https://hajduk.hr/vijest/trener-gonzalo-garcia-uoci-derbija-na-maksimiru/18785",
+      "source": "hajduk.hr",
+      "official": true,
+      "publishedAt": "2026-12-19T18:04:00.000Z",
+      "summary": "Konferencija za medije uoči utakmice 18. kola SuperSport HNL",
+      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-12-19-20-04-8767-.JPG"
     },
     {
       "title": "VIDEO Pazite sad, ovako u Srbiji naklapaju o Hajduku: ‘To je najtragičniji klub u Europi, gori od Partizana...‘",
@@ -164,24 +182,6 @@
       "publishedAt": "2026-12-18T12:53:00.000Z",
       "summary": "Dinamo u nedjelju od 15 sati na Maksimiru dočekuje Hajduk u posljednjoj utakmici jesenskog dijela prvenstva. Zagrepčani derbi čekaju s pet bodova prednosti na vrhu…",
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/18/32963606.jpg"
-    },
-    {
-      "title": "ANKETA Hajduk je ispao iz Europe, je li to neuspjeh ili nije? Recite nam svoje mišljenje",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/anketa-hajduk-je-ispao-iz-europe-je-li-to-neuspjeh-ili-nije-recite-nam-svoje-misljenje-1596362",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-18T10:30:38.000Z",
-      "summary": "Hajduk je sinoć u danskom Herningu odigralo 0:0 s Midtjyllandom i tako završio natjecanje u ligaškoj fazi Konferencijske lige na 26. mjestu, što znači da nije izborio…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/18/33040188.jpg"
-    },
-    {
-      "title": "VIDEO Erlić nakon utakmice otišao pozdraviti Bijele, družio se s Livajom. Otkrio je o čemu su razgovarali",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/video-erlic-nakon-utakmice-otisao-pozdraviti-bijele-druzio-se-s-livajom-otkrio-je-o-cemu-su-pricali-1596350",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-18T09:45:00.000Z",
-      "summary": "Hajduk se sinoć u Danskoj oprostio od Europe, u zadnjoj utakmici ligaške faze Konferencijske lige odigrao je neriješeno protiv Midtjyllanda. Bijeli su završili na 26…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/18/33040061.jpg"
     }
   ],
   "nextMatch": {
@@ -1021,8 +1021,8 @@
       "name": "Slobodna Dalmacija",
       "home": "https://www.slobodnadalmacija.hr",
       "ok": true,
-      "count": 4,
-      "note": "4 od 50 članaka spominje Hajduk"
+      "count": 3,
+      "note": "3 od 50 članaka spominje Hajduk"
     },
     {
       "name": "hajduk.hr/raspored",
