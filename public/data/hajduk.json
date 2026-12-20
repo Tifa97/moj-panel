@@ -1,8 +1,71 @@
 {
-  "generatedAt": "2026-12-20T08:37:37.737Z",
+  "generatedAt": "2026-12-20T15:07:20.641Z",
   "live": false,
   "club": "HNK Hajduk Split",
   "news": [
+    {
+      "title": "VIDEO Dinamov stoper je pocrvenio, činilo se da će Hajduku olakšati, a onda je pred kraj poluvremena uslijedio šok",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/video-dinamov-stoper-je-pocrvenio-cinilo-se-da-ce-hajduku-olaksati-a-onda-je-pred-kraj-poluvremena-uslijedio-sok-1596702",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-20T15:02:16.000Z",
+      "summary": "Dinamo i Hajduk derbijem na Maksimiru zaključit će ovu polusezonu HNL-a. Kako to običava u derbijima ni u ovom nije nedostajalo uzbuđenja o kojima će se pričati još…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/20/33049994.jpg"
+    },
+    {
+      "title": "DINAMO - HAJDUK 0:1; Šok za Bijele na kraju prvog dijela! Dinamo poveo s igračem manje",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/ovo-je-sastav-s-kojim-hajduk-napada-dinamo-pogledajte-koje-je-promjene-napravio-garcia-1596692",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-20T14:53:00.000Z",
+      "summary": "Posljednju službenu utakmicu ove kalendarske godine odigrat će Hajduk na gostovanju u Maksimiru kod Dinama u sklopu 18. kola HNL-a. Dinamo je trenutno vodeća momčad lige…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/20/33050163.jpg"
+    },
+    {
+      "title": "Propala tučnjava uoči derbija: policija brzom reakcijom spriječila sukob Torcide i Bad Blue Boysa",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/propala-tucnjava-pred-derbi-policija-brzom-reakcijom-sprijecila-sukob-torcide-i-bad-blue-boysa-1596690",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-20T12:21:00.000Z",
+      "summary": "Dinamo i Hajduk danas od 15 sati na Maksimiru igraju susret 18. kola SuperSport HNL-a, posljednjeg u jesenskom dijelu sezone. Iz MUP-a su izvijestili kako je brzom…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/20/29351540.jpg"
+    },
+    {
+      "title": "Pitali smo vas tko će pobijediti u derbiju: evo što većina misli, pa gdje je nestao optimizam?!",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/pitali-smo-vas-tko-ce-pobijediti-u-derbiju-evo-sto-vecina-misli-pa-gdje-je-nestao-optimizam-1596686",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-20T12:15:00.000Z",
+      "summary": "U zagrijavanju za derbi između Dinama i Hajduka u 18. kolu domaćeg prvenstva, u anketi smo vas pitali da prognozirate rezultat derbija. Pobjeda Bijelih, Modrih ili pak…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/20/33015645.jpg"
+    },
+    {
+      "title": "Dinamo se hvali: Maksimir je rasprodan! Evo kako se pripremaju za Hajduk, na stadionu služena sveta misa...",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/dinamo-se-hvali-maksimir-je-rasprodan-evo-kako-se-pripremaju-za-hajduk-na-stadionu-sluzena-sveta-misa-1596680",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-20T11:26:01.000Z",
+      "summary": "Samo dva i pol sata preostala su do početka najvećeg derbija između Hajduka i Dinama. Završno, 18. kolo polusezone od 15 sati nosi nam dvoboj ljutih rivala. Dinamo je…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/20/32979883.jpg"
+    },
+    {
+      "title": "ANKETA Pitamo vas, vraća li se Hajduk ili Dinamo povećava prednost? Recite nam što mislite...",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/anketa-pitamo-vas-vraca-li-se-hajduk-ili-dinamo-povecava-prednost-recite-nam-sto-mislite-1596671",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-20T10:25:36.000Z",
+      "summary": "Hajduk i Dinamo za kraj polusezone. Nije moglo bolje, možda ni pravednije. Dvojac koji će se do kraja \"tući\" za prvo mjesto, odmjerit će snage još jednom prije odmora…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/20/32643771.jpg"
+    },
+    {
+      "title": "Derbi vam danas ne može promaknuti! Prenose ga čak tri kanala, evo gdje sve možete gledati",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/derbi-vam-danas-ne-moze-promaknuti-prenose-ga-cak-tri-kanala-evo-gdje-sve-mozete-gledati-1596658",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-20T09:25:21.000Z",
+      "summary": "Dinamo i Hajduk danas od 15 sati na zagrebačkom Maksimiru igraju drugi ovosezonski derbi, ujedno posljednju utakmicu jesenskog dijela prvenstva. Bez obzira na ishod…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/20/32644004.jpg"
+    },
     {
       "title": "Hajduk na Maksimir ide po svoj poklon ispod bora: evo koga Garcia šalje na teren protiv Dinama",
       "link": "https://slobodnadalmacija.hr/sport/hajduk/hajduk-na-maksimir-ide-po-svoj-poklon-ispod-bora-evo-koga-garcia-salje-na-teren-protiv-dinama-1596645",
@@ -119,69 +182,6 @@
       "publishedAt": "2026-12-19T09:51:00.000Z",
       "summary": "Gostovanjem u Zagrebu kod Dinama zaključit će Hajduk ovu polusezonu i kalendarsku godinu. Bijeli onamo putuju nakon što su u četvrtak odigrali 0:0 protiv Midtjyllanda, a…",
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/19/32930011.jpg"
-    },
-    {
-      "title": "Uoči derbija objavljeno Livajino glasanje za najboljeg u HNL-u, evo tko je njegov odabir za ovu godinu",
-      "link": "https://slobodnadalmacija.hr/sport/domaci-nogomet/uoci-derbija-objavljeno-livajino-glasanje-za-najboljeg-u-hnl-u-evo-tko-je-njegov-odabir-za-ovu-godinu-1596502",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-19T07:47:48.000Z",
-      "summary": "Još je ostao derbi za zaokružiti polusezonu Hajduku. Gostovanje u Zagrebu bit će posljednja utakmica ove godine za Bijele koji su zaključili europsku sezonu remijem u…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/19/33015627.jpg"
-    },
-    {
-      "title": "Hajduk je u Danskoj ubrizgao injekciju optimizma navijačima, a sam sebi i špric dodatnog samopouzdanja pred Dinamo",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/hajduk-je-u-danskoj-ubrizgao-injekciju-optimizma-navijacima-a-sam-sebi-i-spric-dodatnog-samopouzdanja-pred-dinamo-1596478",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-18T21:11:00.000Z",
-      "summary": "Hajduk je ubrizgao injekciju optimizma navijačima, a sam sebi i špric dodatnog samopouzdanja. Jer, mnogi su u Dansku ispratili hajduke unaprijed prežaljene, te…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/18/32933599.jpg"
-    },
-    {
-      "title": "Veterani Hajduka sutra navečer u Zagrebu ponovno pokazuju svoje veliko srce, ovaj put se igra za Udrugu Iskra",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/veterani-hajduka-sutra-navecer-u-zagrebu-ponovno-pokazuju-svoje-veliko-srce-ovaj-put-se-igra-za-udrugu-iskra-1596445",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-18T17:49:08.000Z",
-      "summary": "Veterani Dinama i Hajduka ponovno će zajedno na parket u još jednoj humanitarnoj akciji. Ovaj put će se susresti u Agram Clubu u Zagrebu, a svrha cijelog turnira bit će…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/18/33041687.jpg"
-    },
-    {
-      "title": "Hajduk i RNK Split organizirali sportsko druženje s korisnicima Udruge Autizam 365",
-      "link": "https://hajduk.hr/vijest/hajduk-i-rnk-split-organizirali-sportsko-druzenje-s-korisnicima-udruge-autizam-365-/18783",
-      "source": "hajduk.hr",
-      "official": true,
-      "publishedAt": "2026-12-18T17:07:00.000Z",
-      "summary": "U središtu druženja bio je sport kao prilika za međusobno upoznavanje, igru i zajedničko provođenje vremena",
-      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-12-18-19-09-5484-.jpg"
-    },
-    {
-      "title": "Od subote u prodaji ulaznice za utakmicu Dinamo - Hajduk",
-      "link": "https://hajduk.hr/vijest/od-subote-u-prodaji-ulaznice-za-utakmicu-dinamo--hajduk/18782",
-      "source": "hajduk.hr",
-      "official": true,
-      "publishedAt": "2026-12-18T16:59:00.000Z",
-      "summary": "",
-      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-12-18-19-00-224-.jpg"
-    },
-    {
-      "title": "Zna se tko je izbacio Hajduk iz Europe: nedostajao je ‘pravi‘ Livaja, ozbiljne ekipe su ‘ogolile‘ Bijele",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/zna-se-tko-je-izbacio-hajduk-iz-europe-nedostajao-je-pravi-livaja-ozbiljne-ekipe-su-ogolile-bijele-1596424",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-18T14:55:38.000Z",
-      "summary": "Hajduk je ove sezone odigrao osam utakmica kvalifikacija i šest ligaškog dijela u Europi. Posljednja je bila ova protiv Midtyjllanda u kojoj je bila živa nada Bijelih da…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/18/33000263.jpg"
-    },
-    {
-      "title": "Pioniri dočekuju Adriatic u polufinalu Kupa",
-      "link": "https://hajduk.hr/vijest/pioniri-docekuju-adriatic-u-polufinalu-kupa/18781",
-      "source": "hajduk.hr",
-      "official": true,
-      "publishedAt": "2026-12-18T14:29:00.000Z",
-      "summary": "Igra se u subotu",
-      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-12-18-16-37-7333-.jpg"
     }
   ],
   "nextMatch": {
@@ -1015,32 +1015,35 @@
       "name": "hajduk.hr",
       "home": "https://hajduk.hr",
       "ok": true,
-      "count": 35
+      "count": 0
     },
     {
       "name": "Slobodna Dalmacija",
       "home": "https://www.slobodnadalmacija.hr",
       "ok": true,
-      "count": 4,
-      "note": "4 od 50 članaka spominje Hajduk"
+      "count": 7,
+      "note": "7 od 50 članaka spominje Hajduk"
     },
     {
       "name": "hajduk.hr/raspored",
       "home": "https://hajduk.hr/utakmice",
-      "ok": true,
-      "count": 19
+      "ok": false,
+      "count": 0,
+      "error": "GET https://hajduk.hr/json/ova_sezona/raspored.json failed: HTTP 403 Forbidden"
     },
     {
       "name": "hajduk.hr/poredak",
       "home": "https://hajduk.hr/utakmice",
-      "ok": true,
-      "count": 10
+      "ok": false,
+      "count": 0,
+      "error": "GET https://hajduk.hr/json/ova_sezona/prvenstvo_poredak.json failed: HTTP 403 Forbidden"
     },
     {
       "name": "hajduk.hr/strijelci",
       "home": "https://hajduk.hr/utakmice",
-      "ok": true,
-      "count": 22
+      "ok": false,
+      "count": 0,
+      "error": "GET https://hajduk.hr/json/ova_sezona/sve_utakmice.json failed: HTTP 403 Forbidden"
     }
   ]
 }

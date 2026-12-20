@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T08:37:37.737Z",
+  "generatedAt": "2026-12-20T15:07:20.641Z",
   "live": false,
   "places": [
     {
@@ -2231,14 +2231,16 @@
     {
       "name": "Open-Meteo (Dubrovnik)",
       "home": "https://open-meteo.com",
-      "ok": true,
-      "count": 7
+      "ok": false,
+      "count": 0,
+      "error": "GET https://api.open-meteo.com/v1/forecast failed: HTTP 429 Too Many Requests"
     },
     {
       "name": "Open-Meteo (Zagreb)",
       "home": "https://open-meteo.com",
-      "ok": true,
-      "count": 7
+      "ok": false,
+      "count": 0,
+      "error": "GET https://api.open-meteo.com/v1/forecast failed: HTTP 429 Too Many Requests"
     }
   ]
 }
