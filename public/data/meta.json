@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-20T02:10:53.783Z",
+  "generatedAt": "2026-12-20T08:37:37.737Z",
   "live": false,
-  "version": "202612200210",
+  "version": "202612200837",
   "tabs": [
     {
       "id": "dubrovnik",
@@ -37,7 +37,7 @@
       "home": "https://dubrovnikdanas.com/kalendar-dogadanja-dubrovnik/",
       "ok": true,
       "count": 40,
-      "note": "82 u kalendaru, 40 od danas nadalje"
+      "note": "86 u kalendaru, 40 od danas nadalje"
     },
     {
       "name": "hajduk.hr",
@@ -49,8 +49,8 @@
       "name": "Slobodna Dalmacija",
       "home": "https://www.slobodnadalmacija.hr",
       "ok": true,
-      "count": 3,
-      "note": "3 od 50 članaka spominje Hajduk"
+      "count": 4,
+      "note": "4 od 50 članaka spominje Hajduk"
     },
     {
       "name": "hajduk.hr/raspored",
