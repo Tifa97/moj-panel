@@ -1,25 +1,88 @@
 {
-  "generatedAt": "2026-12-20T15:07:20.641Z",
+  "generatedAt": "2026-12-20T19:28:41.806Z",
   "live": false,
   "club": "HNK Hajduk Split",
   "news": [
+    {
+      "title": "Mirta Šurjak iznervirala trenera Hajduka: ‘Molim? Koja je poanta toga?...‘",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/mirta-surjak-iznervirala-trenera-hajduka-molim-koja-je-poanta-toga-1596727",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-20T18:18:00.000Z",
+      "summary": "Hajdukov trener Gonzalo Garcia nakon utakmice razgovarao je s HRT-ovom novinarkom Mirtom Šurjak. Prvo pitanje bilo je o formaciji, odnosno zašto Hajduk nije odmah prešao…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/20/31641372.jpg"
+    },
+    {
+      "title": "Garcia zaboravio na Gattusa, a i još neke: Ovo nije utrka već 20 godina. Morate biti realni, inače je to deluzija",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/garcia-zaboravio-na-gattusa-a-i-jos-neke-ovo-nije-utrka-vec-20-godina-morate-biti-realni-inace-je-to-deluzija-1596723",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-20T17:41:00.000Z",
+      "summary": "– Zasluženo smo pobijedili. Početak utakmice je pripao Hajduku, kažnjeni smo zbog toga. Nakon toga smo se stabilizirali, čak smo i poveli s igračem manje, a u drugom…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/20/33049926.jpg"
+    },
+    {
+      "title": "Šego: ‘Dobro smo ušli u utakmicu, onda smo upali u zamku‘; Hrgović: ‘Bili smo bolji, ali...‘",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/sego-dobro-smo-usli-u-utakmicu-onda-smo-upali-u-zamku-hrgovic-bili-smo-bolji-ali-1596715",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-20T16:48:00.000Z",
+      "summary": "Poraz od Dinama prokomentirali su i igrači Hajduka. Ovako je prokomentirao utakmicu Michele Šego. – Ne znam što bih pametno rekao, čudna utakmica, raznolika…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/20/33050095.jpg"
+    },
+    {
+      "title": "Garcia nakon poraza u derbiju: ‘Kako nismo danas pobijedili teško je objasniti, osjećam se prazno‘",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/garcia-nakon-poraza-u-derbiju-kako-nismo-danas-pobijedili-tesko-je-objasniti-osjecam-se-prazno-1596714",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-20T16:34:00.000Z",
+      "summary": "Hajduk je završio godinu porazom u derbiju protiv Dinama, a komentar utakmice u Maksimiru dao je trener Gonzalo Garcia. – Mislim da smo 30 minuta ili više igrali jako…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/20/33050012.jpg"
+    },
+    {
+      "title": "Garcia je ovaj derbi davno izgubio! Utakmicu je završio u 64. minuti. Ni sat vremena s igračem više nije pomoglo",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/garcia-je-ovaj-derbi-davno-izgubio-utakmicu-je-zavrsio-u-64-minuti-ni-sat-vremena-s-igracem-vise-nije-pomoglo-1596713",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-20T16:30:53.000Z",
+      "summary": "Kada bi postojala utakmice koja služi kao kakav diplomski rad za trenere, onda bi ovaj derbi bio jedna od takvih. Barem tri puta treneri su morali mijenjati sustav i…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/20/33050163.jpg"
+    },
+    {
+      "title": "Crveni na obje strane, zakuhalo se nakon derbija u kojem je Dinamo pobjegao na plus osam Hajduku",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/ovo-je-sastav-s-kojim-hajduk-napada-dinamo-pogledajte-koje-je-promjene-napravio-garcia-1596692",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-20T15:36:00.000Z",
+      "summary": "Posljednju službenu utakmicu ove kalendarske godine odigrao je Hajduk na gostovanju u Maksimiru kod Dinama u sklopu 18. kola HNL-a. Dinamo je i nakon ovog derbija ostao…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/20/33050386.jpg"
+    },
+    {
+      "title": "Hajduku isključen stoper, provjerite ispravnost odluke Patrika Pavlešića",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/hajduku-iskljucen-stoper-provjerite-ispravnost-odluke-patrika-pavlesica-1596708",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-20T15:33:00.000Z",
+      "summary": "Nakon što je Dinamo u derbiju još od desete minute igrao s desetoricom zbog isključenja Nike Galešića, nakon sličnog prekršaja je i Hajduk ostao bez jednog igrača…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/20/33050090.jpg"
+    },
+    {
+      "title": "Hajduk poveo, ali nakon VAR provjere gol poništen, pogledajte situaciju",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/hajduk-poveo-ali-nakon-var-provjere-gol-ponisten-pogledajte-situaciju-1596707",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-20T15:17:00.000Z",
+      "summary": "Mladi Adam Huram u samo tri minute dva puta je zatresao mrežu Dinama u velikom derbiju na Maksimiru. Bio je to veliki preokret Bijelih, ali drugi pogodak Hajdukova…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/20/33050095.jpg"
+    },
     {
       "title": "VIDEO Dinamov stoper je pocrvenio, činilo se da će Hajduku olakšati, a onda je pred kraj poluvremena uslijedio šok",
       "link": "https://slobodnadalmacija.hr/sport/hajduk/video-dinamov-stoper-je-pocrvenio-cinilo-se-da-ce-hajduku-olaksati-a-onda-je-pred-kraj-poluvremena-uslijedio-sok-1596702",
       "source": "Slobodna Dalmacija",
       "official": false,
-      "publishedAt": "2026-12-20T15:02:16.000Z",
+      "publishedAt": "2026-12-20T15:02:00.000Z",
       "summary": "Dinamo i Hajduk derbijem na Maksimiru zaključit će ovu polusezonu HNL-a. Kako to običava u derbijima ni u ovom nije nedostajalo uzbuđenja o kojima će se pričati još…",
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/20/33049994.jpg"
-    },
-    {
-      "title": "DINAMO - HAJDUK 0:1; Šok za Bijele na kraju prvog dijela! Dinamo poveo s igračem manje",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/ovo-je-sastav-s-kojim-hajduk-napada-dinamo-pogledajte-koje-je-promjene-napravio-garcia-1596692",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-20T14:53:00.000Z",
-      "summary": "Posljednju službenu utakmicu ove kalendarske godine odigrat će Hajduk na gostovanju u Maksimiru kod Dinama u sklopu 18. kola HNL-a. Dinamo je trenutno vodeća momčad lige…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/20/33050163.jpg"
     },
     {
       "title": "Propala tučnjava uoči derbija: policija brzom reakcijom spriječila sukob Torcide i Bad Blue Boysa",
@@ -119,100 +182,23 @@
       "publishedAt": "2026-12-19T15:46:53.000Z",
       "summary": "Mišljenje o Hajduku ima svatko. I iznosi ga javno tko god stigne. Tko bi trebao, i tko ne bi... Kome je to priroda posla, ali i kome nije. Društvene mreže rastegnule su…",
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/19/33040086.jpg"
-    },
-    {
-      "title": "VIDEO Strašna ozljeda u HNL-u, hitna odvezla bivšeg juniora Hajduka sa stadiona",
-      "link": "https://slobodnadalmacija.hr/sport/domaci-nogomet/video-strasna-ozljeda-u-hnl-u-hitna-odvezla-bivseg-juniora-hajduka-sa-stadiona-1596552",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-19T13:28:00.000Z",
-      "summary": "Izrazito sadržajno poluvrijeme derbija za ostanak između Rudeša i Gorice odigralo se u prvom dijelu. Povela je Gorica golom Bogojevića, a do kraja prvog dijela…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/19/33044709.jpg"
-    },
-    {
-      "title": "Garcia uoči derbija s Dinamom: ‘Beljo je ubio ligu, može te uništiti u sekundi. Za nama je odlična polusezona...‘",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/garcia-uoci-derbija-s-dinamom-beljo-je-ubio-ligu-moze-te-unistiti-u-sekundi-za-nama-je-odlicna-polusezona-1596550",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-19T13:10:45.000Z",
-      "summary": "Hajduk će kalendarsku godinu zaključiti gostovanje na Maksimiru kod Dinama, sutra od 15 sati. Najveći derbi za kraj, u posljednjem, 18. kolu ove polusezone. Usprkos…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/19/32923135.jpg"
-    },
-    {
-      "title": "Split postaje veliko sportsko gradilište: stižu deseci milijuna eura, evo što će se sve obnoviti",
-      "link": "https://slobodnadalmacija.hr/sport/ostalo/split-postaje-veliko-sportsko-gradiliste-stizu-deseci-milijuna-eura-evo-sto-ce-se-sve-obnoviti-1596545",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-19T12:57:00.000Z",
-      "summary": "Više od 72 milijuna eura za Gripe, Spaladium Arenu i Park mladeži. Dodatni milijuni za bazene, Hajdukove pomoćne terene, novu dvoranu u Parku mladeži i niz manjih…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/11/32833276.jpg"
-    },
-    {
-      "title": "Prekinuta izvedba kultne ‘Kraljice lopte‘ ima novi termin na Gripama! Grad objavio važnu obavijest za kupce ulaznica",
-      "link": "https://slobodnadalmacija.hr/split-i-zupanija/split/prekinuta-izvedba-kultne-kraljice-lopte-ima-novi-termin-na-gripama-iz-grada-objavili-vaznu-obavijest-za-kupce-ulaznica-1596542",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-19T12:26:00.000Z",
-      "summary": "Objavljen je novi termin izvedbe operete \"Kraljica lopte\" Ive Tijardovića, koja je tijekom ovogodišnje Sudamje prekinuta zbog nepovoljnih vremenskih uvjeta, javljaju iz…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/19/31686094.jpg"
-    },
-    {
-      "title": "Dinamo u derbiju ne može računati na važnog igrača? Leko će tek uoči utakmice znati može li igrati protiv Hajduka",
-      "link": "https://slobodnadalmacija.hr/sport/domaci-nogomet/dinamo-u-derbiju-ne-moze-racunati-na-vaznog-igraca-leko-ce-tek-pred-utakmicu-znati-moze-li-igrati-protiv-hajduka-1596541",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-19T12:07:00.000Z",
-      "summary": "Viroza posljednjih dana vlada, a ima utjecaja i na sportaše. Tako bi mogla uzrokovati i izostanak koji bi uvelike oslabio Dinamo uoči gostovanja Hajduka na Maksimiru…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/19/32979883.jpg"
-    },
-    {
-      "title": "Pioniri pobijedili Adriatic i plasirali se u finale Kupa mladeži NS Split",
-      "link": "https://hajduk.hr/vijest/pioniri-pobijedili-adriatic-i-plasirali-se-u-finale-kupa-mladezi-ns-split-/18784",
-      "source": "hajduk.hr",
-      "official": true,
-      "publishedAt": "2026-12-19T10:50:00.000Z",
-      "summary": "Dvostruki strijelci bili su Tomaš i Bjeloš",
-      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-12-19-17-56-5856-.jpg"
-    },
-    {
-      "title": "Hajdukov veznjak se oglasio pred derbi, poslao je snažnu poruku prije gostovanja na Maksimiru",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/hajdukov-veznjak-se-oglasio-pred-derbi-poslao-je-snaznu-poruku-prije-gostovanja-na-maksimiru-1596520",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-19T09:51:00.000Z",
-      "summary": "Gostovanjem u Zagrebu kod Dinama zaključit će Hajduk ovu polusezonu i kalendarsku godinu. Bijeli onamo putuju nakon što su u četvrtak odigrali 0:0 protiv Midtjyllanda, a…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/19/32930011.jpg"
     }
   ],
   "nextMatch": {
-    "home": "Dinamo (Z)",
+    "home": "Varaždin",
     "away": "Hajduk",
-    "label": "Dinamo (Z) - Hajduk",
+    "label": "Varaždin - Hajduk",
     "isHome": false,
-    "venue": "Zagreb · Gost",
+    "venue": "Varaždin · Gost",
     "competition": "PRV",
     "competitionName": "SuperSport HNL",
-    "round": "18. kolo",
-    "dateText": "20. prosinca u 15:00h",
-    "monthLabel": "Prosinac 2026.",
-    "startsAt": "2026-12-20T14:00:00.000Z",
-    "timeKnown": true
+    "round": "19. kolo",
+    "dateText": "23. siječnja u 00:00h",
+    "monthLabel": "Siječanj 2027.",
+    "startsAt": "2027-01-23T11:00:00.000Z",
+    "timeKnown": false
   },
   "fixtures": [
-    {
-      "home": "Dinamo (Z)",
-      "away": "Hajduk",
-      "label": "Dinamo (Z) - Hajduk",
-      "isHome": false,
-      "venue": "Zagreb · Gost",
-      "competition": "PRV",
-      "competitionName": "SuperSport HNL",
-      "round": "18. kolo",
-      "dateText": "20. prosinca u 15:00h",
-      "monthLabel": "Prosinac 2026.",
-      "startsAt": "2026-12-20T14:00:00.000Z",
-      "timeKnown": true
-    },
     {
       "home": "Varaždin",
       "away": "Hajduk",
@@ -638,131 +624,131 @@
     {
       "position": 1,
       "club": "Dinamo (Z)",
-      "played": 16,
-      "won": 12,
+      "played": 18,
+      "won": 14,
       "drawn": 1,
       "lost": 3,
-      "goalsFor": 43,
-      "goalsAgainst": 18,
-      "goalDiff": 25,
-      "points": 37,
+      "goalsFor": 49,
+      "goalsAgainst": 19,
+      "goalDiff": 30,
+      "points": 43,
       "isHajduk": false
     },
     {
       "position": 2,
       "club": "Hajduk",
-      "played": 16,
+      "played": 17,
       "won": 11,
       "drawn": 2,
-      "lost": 3,
-      "goalsFor": 33,
-      "goalsAgainst": 15,
-      "goalDiff": 18,
+      "lost": 4,
+      "goalsFor": 34,
+      "goalsAgainst": 17,
+      "goalDiff": 17,
       "points": 35,
       "isHajduk": true
     },
     {
       "position": 3,
       "club": "Osijek",
-      "played": 17,
-      "won": 8,
+      "played": 18,
+      "won": 9,
       "drawn": 2,
       "lost": 7,
-      "goalsFor": 25,
-      "goalsAgainst": 27,
-      "goalDiff": -2,
-      "points": 26,
+      "goalsFor": 28,
+      "goalsAgainst": 28,
+      "goalDiff": 0,
+      "points": 29,
       "isHajduk": false
     },
     {
       "position": 4,
       "club": "Rijeka",
-      "played": 17,
-      "won": 7,
+      "played": 18,
+      "won": 8,
       "drawn": 4,
       "lost": 6,
-      "goalsFor": 26,
-      "goalsAgainst": 23,
-      "goalDiff": 3,
-      "points": 25,
+      "goalsFor": 28,
+      "goalsAgainst": 24,
+      "goalDiff": 4,
+      "points": 28,
       "isHajduk": false
     },
     {
       "position": 5,
       "club": "Varaždin",
-      "played": 17,
+      "played": 18,
       "won": 6,
-      "drawn": 5,
+      "drawn": 6,
       "lost": 6,
-      "goalsFor": 21,
-      "goalsAgainst": 18,
+      "goalsFor": 23,
+      "goalsAgainst": 20,
       "goalDiff": 3,
-      "points": 23,
+      "points": 24,
       "isHajduk": false
     },
     {
       "position": 6,
       "club": "Istra 1961",
-      "played": 16,
+      "played": 17,
       "won": 6,
       "drawn": 4,
-      "lost": 6,
-      "goalsFor": 28,
-      "goalsAgainst": 25,
-      "goalDiff": 3,
+      "lost": 7,
+      "goalsFor": 29,
+      "goalsAgainst": 28,
+      "goalDiff": 1,
       "points": 22,
       "isHajduk": false
     },
     {
       "position": 7,
       "club": "Slaven Belupo",
-      "played": 16,
+      "played": 17,
       "won": 6,
       "drawn": 1,
-      "lost": 9,
-      "goalsFor": 22,
-      "goalsAgainst": 32,
-      "goalDiff": -10,
+      "lost": 10,
+      "goalsFor": 23,
+      "goalsAgainst": 34,
+      "goalDiff": -11,
       "points": 19,
       "isHajduk": false
     },
     {
       "position": 8,
       "club": "Rudeš",
-      "played": 16,
+      "played": 17,
       "won": 6,
       "drawn": 1,
-      "lost": 9,
-      "goalsFor": 17,
-      "goalsAgainst": 33,
-      "goalDiff": -16,
+      "lost": 10,
+      "goalsFor": 18,
+      "goalsAgainst": 35,
+      "goalDiff": -17,
       "points": 19,
       "isHajduk": false
     },
     {
       "position": 9,
       "club": "Lokomotiva",
-      "played": 16,
+      "played": 18,
       "won": 4,
-      "drawn": 3,
-      "lost": 9,
-      "goalsFor": 19,
-      "goalsAgainst": 26,
-      "goalDiff": -7,
-      "points": 15,
+      "drawn": 4,
+      "lost": 10,
+      "goalsFor": 21,
+      "goalsAgainst": 32,
+      "goalDiff": -11,
+      "points": 16,
       "isHajduk": false
     },
     {
       "position": 10,
       "club": "Gorica",
-      "played": 17,
-      "won": 2,
+      "played": 18,
+      "won": 3,
       "drawn": 5,
       "lost": 10,
-      "goalsFor": 12,
-      "goalsAgainst": 30,
-      "goalDiff": -18,
-      "points": 11,
+      "goalsFor": 14,
+      "goalsAgainst": 31,
+      "goalDiff": -17,
+      "points": 14,
       "isHajduk": false
     }
   ],
@@ -812,6 +798,17 @@
       "tied": false
     },
     {
+      "player": "Adam Huram",
+      "goals": 4,
+      "league": 2,
+      "cup": 1,
+      "europe": 1,
+      "supercup": 0,
+      "profile": "https://hajduk.hr/prva-momcad/adam-huram/26",
+      "rank": 4,
+      "tied": true
+    },
+    {
       "player": "Carlos Martín",
       "goals": 4,
       "league": 4,
@@ -845,17 +842,6 @@
       "tied": true
     },
     {
-      "player": "Adam Huram",
-      "goals": 3,
-      "league": 1,
-      "cup": 1,
-      "europe": 1,
-      "supercup": 0,
-      "profile": "https://hajduk.hr/prva-momcad/adam-huram/26",
-      "rank": 8,
-      "tied": false
-    },
-    {
       "player": "Marko Livaja",
       "goals": 3,
       "league": 3,
@@ -863,8 +849,8 @@
       "europe": 0,
       "supercup": 0,
       "profile": "https://hajduk.hr/prva-momcad/marko-livaja/10",
-      "rank": 8,
-      "tied": true
+      "rank": 9,
+      "tied": false
     },
     {
       "player": "Khalil Fayad",
@@ -1015,35 +1001,32 @@
       "name": "hajduk.hr",
       "home": "https://hajduk.hr",
       "ok": true,
-      "count": 0
+      "count": 35
     },
     {
       "name": "Slobodna Dalmacija",
       "home": "https://www.slobodnadalmacija.hr",
       "ok": true,
-      "count": 7,
-      "note": "7 od 50 članaka spominje Hajduk"
+      "count": 12,
+      "note": "12 od 50 članaka spominje Hajduk"
     },
     {
       "name": "hajduk.hr/raspored",
       "home": "https://hajduk.hr/utakmice",
-      "ok": false,
-      "count": 0,
-      "error": "GET https://hajduk.hr/json/ova_sezona/raspored.json failed: HTTP 403 Forbidden"
+      "ok": true,
+      "count": 18
     },
     {
       "name": "hajduk.hr/poredak",
       "home": "https://hajduk.hr/utakmice",
-      "ok": false,
-      "count": 0,
-      "error": "GET https://hajduk.hr/json/ova_sezona/prvenstvo_poredak.json failed: HTTP 403 Forbidden"
+      "ok": true,
+      "count": 10
     },
     {
       "name": "hajduk.hr/strijelci",
       "home": "https://hajduk.hr/utakmice",
-      "ok": false,
-      "count": 0,
-      "error": "GET https://hajduk.hr/json/ova_sezona/sve_utakmice.json failed: HTTP 403 Forbidden"
+      "ok": true,
+      "count": 22
     }
   ]
 }
