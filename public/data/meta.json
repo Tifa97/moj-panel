@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-21T01:54:17.014Z",
+  "generatedAt": "2026-12-21T08:33:22.457Z",
   "live": false,
-  "version": "202612210154",
+  "version": "202612210833",
   "tabs": [
     {
       "id": "dubrovnik",
@@ -29,9 +29,8 @@
     {
       "name": "DubrovnikNet",
       "home": "https://www.dubrovniknet.hr",
-      "ok": false,
-      "count": 0,
-      "error": "GET https://www.dubrovniknet.hr/feed/ failed: fetch failed"
+      "ok": true,
+      "count": 10
     },
     {
       "name": "Kalendar događanja",
@@ -44,35 +43,32 @@
       "name": "hajduk.hr",
       "home": "https://hajduk.hr",
       "ok": true,
-      "count": 0
+      "count": 35
     },
     {
       "name": "Slobodna Dalmacija",
       "home": "https://www.slobodnadalmacija.hr",
       "ok": true,
-      "count": 9,
-      "note": "9 od 50 članaka spominje Hajduk"
+      "count": 2,
+      "note": "2 od 50 članaka spominje Hajduk"
     },
     {
       "name": "hajduk.hr/raspored",
       "home": "https://hajduk.hr/utakmice",
-      "ok": false,
-      "count": 0,
-      "error": "GET https://hajduk.hr/json/ova_sezona/raspored.json failed: HTTP 403 Forbidden"
+      "ok": true,
+      "count": 18
     },
     {
       "name": "hajduk.hr/poredak",
       "home": "https://hajduk.hr/utakmice",
-      "ok": false,
-      "count": 0,
-      "error": "GET https://hajduk.hr/json/ova_sezona/prvenstvo_poredak.json failed: HTTP 403 Forbidden"
+      "ok": true,
+      "count": 10
     },
     {
       "name": "hajduk.hr/strijelci",
       "home": "https://hajduk.hr/utakmice",
-      "ok": false,
-      "count": 0,
-      "error": "GET https://hajduk.hr/json/ova_sezona/sve_utakmice.json failed: HTTP 403 Forbidden"
+      "ok": true,
+      "count": 22
     },
     {
       "name": "Open-Meteo (Dubrovnik)",
@@ -87,5 +83,5 @@
       "count": 7
     }
   ],
-  "healthy": false
+  "healthy": true
 }

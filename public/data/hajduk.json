@@ -1,8 +1,17 @@
 {
-  "generatedAt": "2026-12-21T01:54:17.014Z",
+  "generatedAt": "2026-12-21T08:33:22.457Z",
   "live": false,
   "club": "HNK Hajduk Split",
   "news": [
+    {
+      "title": "Slažu se, Dinamo je u komfornoj situaciji: ‘Hajduk će ih teško dostići...‘",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/slazu-se-dinamo-je-u-komfornoj-situaciji-hajduk-ce-ih-tesko-dostici-1596752",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-21T06:10:00.000Z",
+      "summary": "Hajduk se porazom oprostio od prvog dijela domaćeg prvenstva, u 18. kolu HNL-a Dinamo je slavio na Maksimiru rezultatom 2:1. Na zimsku stanku Dinamo ide s osam bodova…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/21/33050384.jpg"
+    },
     {
       "title": "Mirta Šurjak iznervirala trenera Hajduka: ‘Molim? Koja je poanta toga?...‘",
       "link": "https://slobodnadalmacija.hr/sport/hajduk/mirta-surjak-iznervirala-trenera-hajduka-molim-koja-je-poanta-toga-1596727",
@@ -173,15 +182,6 @@
       "publishedAt": "2026-12-19T18:04:00.000Z",
       "summary": "Konferencija za medije uoči utakmice 18. kola SuperSport HNL",
       "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-12-19-20-04-8767-.JPG"
-    },
-    {
-      "title": "VIDEO Pazite sad, ovako u Srbiji naklapaju o Hajduku: ‘To je najtragičniji klub u Europi, gori od Partizana...‘",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/video-pazite-sad-ovako-u-srbiji-naklapaju-o-hajduku-to-je-najtragicniji-klub-u-europi-gori-od-partizana-1596569",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-19T15:46:53.000Z",
-      "summary": "Mišljenje o Hajduku ima svatko. I iznosi ga javno tko god stigne. Tko bi trebao, i tko ne bi... Kome je to priroda posla, ali i kome nije. Društvene mreže rastegnule su…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/19/33040086.jpg"
     }
   ],
   "nextMatch": {
@@ -1001,35 +1001,32 @@
       "name": "hajduk.hr",
       "home": "https://hajduk.hr",
       "ok": true,
-      "count": 0
+      "count": 35
     },
     {
       "name": "Slobodna Dalmacija",
       "home": "https://www.slobodnadalmacija.hr",
       "ok": true,
-      "count": 9,
-      "note": "9 od 50 članaka spominje Hajduk"
+      "count": 2,
+      "note": "2 od 50 članaka spominje Hajduk"
     },
     {
       "name": "hajduk.hr/raspored",
       "home": "https://hajduk.hr/utakmice",
-      "ok": false,
-      "count": 0,
-      "error": "GET https://hajduk.hr/json/ova_sezona/raspored.json failed: HTTP 403 Forbidden"
+      "ok": true,
+      "count": 18
     },
     {
       "name": "hajduk.hr/poredak",
       "home": "https://hajduk.hr/utakmice",
-      "ok": false,
-      "count": 0,
-      "error": "GET https://hajduk.hr/json/ova_sezona/prvenstvo_poredak.json failed: HTTP 403 Forbidden"
+      "ok": true,
+      "count": 10
     },
     {
       "name": "hajduk.hr/strijelci",
       "home": "https://hajduk.hr/utakmice",
-      "ok": false,
-      "count": 0,
-      "error": "GET https://hajduk.hr/json/ova_sezona/sve_utakmice.json failed: HTTP 403 Forbidden"
+      "ok": true,
+      "count": 22
     }
   ]
 }
