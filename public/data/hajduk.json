@@ -1,8 +1,44 @@
 {
-  "generatedAt": "2026-12-21T18:42:21.878Z",
+  "generatedAt": "2026-12-22T01:13:17.955Z",
   "live": false,
   "club": "HNK Hajduk Split",
   "news": [
+    {
+      "title": "Mnogo je tekstova plasirano o legendarnoj utakmici: ‘Poljud je gorio, a uzvik Mladena Delića odselio je u legendu...‘",
+      "link": "https://slobodnadalmacija.hr/sport/domaci-nogomet/mnogo-je-tekstova-plasirano-o-legendarnoj-utakmici-poljud-je-gorio-a-uzvik-mladena-delica-odselio-je-u-legendu-1596925",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-21T22:19:00.000Z",
+      "summary": "Bio je 21. prosinac 1983. godine i Mladen Delić, čuveni tv-komentator ispalio je s Poljuda u eter čuvenu rečenicu: - Ljudi moji, pa je li to moguće... Na godišnjicu tog…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/21/33055106.jpg"
+    },
+    {
+      "title": "Pričao je kako mu je na poljudskoj probi društvo pravio Ismajli i da se toga rado sjeća, kasnije se ispriječila odšteta",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/pricao-je-kako-mu-je-na-poljudskoj-probi-drustvo-pravio-ismajli-i-da-se-toga-rado-sjeca-kasnije-se-isprijecila-odsteta-1596920",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-21T20:43:21.000Z",
+      "summary": "U najavi derbija Dinama i Hajduka pitali smo se tko će biti Slišković, a tko Mlinarić, ima li derbi novoga Doktora Baku i Mlinku, a propos derbija koji je završio sa 2:2…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/21/33050567.jpg"
+    },
+    {
+      "title": "Gattuso nema sreće: i u Laziju ga stigli isti problemi kao i u Hajduku",
+      "link": "https://slobodnadalmacija.hr/sport/strani-nogomet/gattuso-nema-srece-i-u-laziju-ga-stigli-isti-problemi-kao-i-u-hajduku-1596919",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-21T20:21:00.000Z",
+      "summary": "Neovisna komisija za nadzor financijskog poslovanja profesionalnih klubova objavila je da dva člana talijanske Serie A nisu pozitivno prošla takvu kontrolu. U pitanju su…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/21/29464216.jpg"
+    },
+    {
+      "title": "PODCAST Vladimir Balić: ’Livaja i Šego moraju zajedno! A Garcia je najviše pogriješio s Dendonckerom’",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/podcast-vladimir-balic-livaja-i-sego-moraju-zajedno-a-garcia-je-najvise-pogrijesio-s-dendonckerom-1596910",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-21T19:30:00.000Z",
+      "summary": "Hajduk je nakon oproštaja od Europe u Danskoj polusezonu zaključio porazom u derbiju od Dinama. Bio je to složen derbi u kojemu se situacija mijenjala iz minute u…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/21/33015627.jpg"
+    },
     {
       "title": "Tko će dobiti lovorike, a tko po ušima? Šuta, Hajduk i KK Split ‘polažu račune‘ u Banovini, nastavlja se sjednica",
       "link": "https://slobodnadalmacija.hr/split-i-zupanija/split/tko-ce-dobiti-lovorike-a-tko-po-usima-suta-hajduk-i-kk-split-polazu-racune-u-banovini-nastavlja-se-sjednica-1596892",
@@ -146,42 +182,6 @@
       "publishedAt": "2026-12-20T11:26:01.000Z",
       "summary": "Samo dva i pol sata preostala su do početka najvećeg derbija između Hajduka i Dinama. Završno, 18. kolo polusezone od 15 sati nosi nam dvoboj ljutih rivala. Dinamo je…",
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/20/32979883.jpg"
-    },
-    {
-      "title": "ANKETA Pitamo vas, vraća li se Hajduk ili Dinamo povećava prednost? Recite nam što mislite...",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/anketa-pitamo-vas-vraca-li-se-hajduk-ili-dinamo-povecava-prednost-recite-nam-sto-mislite-1596671",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-20T10:25:36.000Z",
-      "summary": "Hajduk i Dinamo za kraj polusezone. Nije moglo bolje, možda ni pravednije. Dvojac koji će se do kraja \"tući\" za prvo mjesto, odmjerit će snage još jednom prije odmora…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/20/32643771.jpg"
-    },
-    {
-      "title": "Derbi vam danas ne može promaknuti! Prenose ga čak tri kanala, evo gdje sve možete gledati",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/derbi-vam-danas-ne-moze-promaknuti-prenose-ga-cak-tri-kanala-evo-gdje-sve-mozete-gledati-1596658",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-20T09:25:21.000Z",
-      "summary": "Dinamo i Hajduk danas od 15 sati na zagrebačkom Maksimiru igraju drugi ovosezonski derbi, ujedno posljednju utakmicu jesenskog dijela prvenstva. Bez obzira na ishod…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/20/32644004.jpg"
-    },
-    {
-      "title": "Hajduk na Maksimir ide po svoj poklon ispod bora: evo koga Garcia šalje na teren protiv Dinama",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/hajduk-na-maksimir-ide-po-svoj-poklon-ispod-bora-evo-koga-garcia-salje-na-teren-protiv-dinama-1596645",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-20T08:31:00.000Z",
-      "summary": "Hajduk i Dinamo, dobro, Dinamo i Hajduk. Igra se na Maksimir. Za kraj godine, za kraj polusezone. Nije moglo bolje, možda ni pravednije. Dvojac koji će se do kraja…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/19/33030462.jpg"
-    },
-    {
-      "title": "Hajduk danas od 15 sati igra protiv Dinama na Maksimiru!",
-      "link": "https://hajduk.hr/vijest/hajduk-danas-od-15-sati-igra-protiv-dinama-na-maksimiru-/18786",
-      "source": "hajduk.hr",
-      "official": true,
-      "publishedAt": "2026-12-20T06:00:00.000Z",
-      "summary": "Ajmo Bijeli!",
-      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-12-19-23-29-3575-.jpg"
     }
   ],
   "nextMatch": {
@@ -1006,8 +1006,8 @@
       "name": "Slobodna Dalmacija",
       "home": "https://www.slobodnadalmacija.hr",
       "ok": true,
-      "count": 2,
-      "note": "2 od 50 članaka spominje Hajduk"
+      "count": 5,
+      "note": "5 od 50 članaka spominje Hajduk"
     },
     {
       "name": "hajduk.hr/raspored",
