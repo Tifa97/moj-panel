@@ -1,8 +1,26 @@
 {
-  "generatedAt": "2026-12-22T01:13:17.955Z",
+  "generatedAt": "2026-12-22T07:50:17.879Z",
   "live": false,
   "city": "Dubrovnik",
   "items": [
+    {
+      "title": "Koh Lanta kroz objektiv Ivana Vukovića: Skriveni tajlandski otok u 10 fotografija",
+      "link": "https://dulist.hr/koh-lanta-kroz-objektiv-ivana-vukovica-skriveni-tajlandski-otok-u-10-fotografija/1064684/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-12-22T07:04:52.000Z",
+      "summary": "Dok većina turista koji posjećuju Tajland bira popularni Phuket, postoje i oni koji traže nešto mirnije i drukčije. Jedan od takvih otoka je Koh Lanta, smješten u Andamanskom moru, na jugu…",
+      "image": "https://cdn.dulist.hr/wp-content/uploads/2026/12/koh-lanta-1-900x1200-1.jpg"
+    },
+    {
+      "title": "Ston u spotu za novu pjesmu autora Oliverove ‘Škrinje jubavi’: Joško Bogavčić Joke predstavio ‘Biser života’",
+      "link": "https://dulist.hr/ston-u-spotu-za-novu-pjesmu-autora-oliverove-skrinje-jubavi-josko-bogavcic-joke-predstavio-biser-zivota/1064771/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-12-22T05:46:26.000Z",
+      "summary": "Splitski kantautor Joško Bogavčić Joke, autor brojnih poznatih pjesama hrvatske glazbene scene, predstavlja „Biser života“ u svojoj novoj, osobnoj kantautorskoj izvedbi. Pjesma je dobila i…",
+      "image": "https://i.ytimg.com/vi/r3a4mIX3CW8/maxresdefault.jpg"
+    },
     {
       "title": "NA DANAŠNJI DAN 1873. Rodio se Blagoje Bersa, dubrovački skladatelj koji je hrvatsku glazbu uveo u modernu",
       "link": "https://dulist.hr/na-danasnji-dan-1873-rodio-se-blagoje-bersa-dubrovacki-skladatelj-koji-je-hrvatsku-glazbu-uveo-u-modernu/1064766/",
@@ -199,24 +217,6 @@
       "sourceHome": "https://dulist.hr",
       "publishedAt": "2026-12-21T16:10:37.000Z",
       "summary": "Sve je teže zadržati postojeće zaposlenike, ali i privući nove ljude za rad u gradskoj upravi, istaknuo je gradonačelnik Mato Franković tijekom rasprave o prijedlogu odluke o koeficijentima…",
-      "image": ""
-    },
-    {
-      "title": "Od Korčule do Konavala: Pet priznanja za čuvare tradicije i ruralnog turizma u županiji",
-      "link": "https://dulist.hr/od-korcule-do-konavala-pet-priznanja-za-cuvare-tradicije-i-ruralnog-turizma-u-zupaniji/1064943/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-12-21T15:55:17.000Z",
-      "summary": "Dobitnici nagrade SUNCOKRET ruralnoga turizma – The Sunflower Award iz Dubrovačko-neretvanske županije okupili su se 18. prosinca u Seoskoj kući Čilipi na stručnom susretu posvećenom…",
-      "image": "https://cdn.dulist.hr/wp-content/uploads/2026/12/suncokret-nagrade-zupanija-1-1200x800.jpeg"
-    },
-    {
-      "title": "Privatni investitori financirat će većinu prometnice koja spaja Vukovarsku i Hebrangovu",
-      "link": "https://dulist.hr/privatni-investitori-financirat-ce-vecinu-prometnice-koja-spaja-vukovarsku-i-hebrangovu/1064978/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-12-21T15:52:54.000Z",
-      "summary": "Izgradnju dijela spojne prometnice Vukovarska – Hebrangova u duljini od 67 metara financirala bi tvrtka Spectrum d.o.o., koja na tom području planira izgradnju poslovno-stambene građevine…",
       "image": ""
     }
   ],
@@ -784,7 +784,7 @@
   ],
   "counts": {
     "total": 24,
-    "today": 0,
+    "today": 2,
     "events": 40,
     "eventsToday": 15
   },
@@ -798,8 +798,9 @@
     {
       "name": "DubrovnikNet",
       "home": "https://www.dubrovniknet.hr",
-      "ok": true,
-      "count": 10
+      "ok": false,
+      "count": 0,
+      "error": "GET https://www.dubrovniknet.hr/feed/ failed: fetch failed"
     },
     {
       "name": "Kalendar događanja",
