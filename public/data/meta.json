@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-22T15:38:46.409Z",
+  "generatedAt": "2026-12-22T21:16:11.498Z",
   "live": false,
-  "version": "202612221538",
+  "version": "202612222116",
   "tabs": [
     {
       "id": "dubrovnik",
@@ -11,7 +11,7 @@
     {
       "id": "hajduk",
       "label": "Hajduk",
-      "count": 48
+      "count": 49
     },
     {
       "id": "vrijeme",
@@ -29,65 +29,59 @@
     {
       "name": "DubrovnikNet",
       "home": "https://www.dubrovniknet.hr",
-      "ok": false,
-      "count": 0,
-      "error": "GET https://www.dubrovniknet.hr/feed/ failed: fetch failed"
+      "ok": true,
+      "count": 10
     },
     {
       "name": "Kalendar događanja",
       "home": "https://dubrovnikdanas.com/kalendar-dogadanja-dubrovnik/",
       "ok": true,
       "count": 40,
-      "note": "78 u kalendaru, 40 od danas nadalje"
+      "note": "77 u kalendaru, 40 od danas nadalje"
     },
     {
       "name": "hajduk.hr",
       "home": "https://hajduk.hr",
       "ok": true,
-      "count": 0
+      "count": 35
     },
     {
       "name": "Slobodna Dalmacija",
       "home": "https://www.slobodnadalmacija.hr",
       "ok": true,
-      "count": 4,
-      "note": "4 od 50 članaka spominje Hajduk"
+      "count": 7,
+      "note": "7 od 50 članaka spominje Hajduk"
     },
     {
       "name": "hajduk.hr/raspored",
       "home": "https://hajduk.hr/utakmice",
-      "ok": false,
-      "count": 0,
-      "error": "GET https://hajduk.hr/json/ova_sezona/raspored.json failed: HTTP 403 Forbidden"
+      "ok": true,
+      "count": 19
     },
     {
       "name": "hajduk.hr/poredak",
       "home": "https://hajduk.hr/utakmice",
-      "ok": false,
-      "count": 0,
-      "error": "GET https://hajduk.hr/json/ova_sezona/prvenstvo_poredak.json failed: HTTP 403 Forbidden"
+      "ok": true,
+      "count": 10
     },
     {
       "name": "hajduk.hr/strijelci",
       "home": "https://hajduk.hr/utakmice",
-      "ok": false,
-      "count": 0,
-      "error": "GET https://hajduk.hr/json/ova_sezona/sve_utakmice.json failed: HTTP 403 Forbidden"
+      "ok": true,
+      "count": 22
     },
     {
       "name": "Open-Meteo (Dubrovnik)",
       "home": "https://open-meteo.com",
-      "ok": false,
-      "count": 0,
-      "error": "GET https://api.open-meteo.com/v1/forecast failed: HTTP 429 Too Many Requests"
+      "ok": true,
+      "count": 7
     },
     {
       "name": "Open-Meteo (Zagreb)",
       "home": "https://open-meteo.com",
-      "ok": false,
-      "count": 0,
-      "error": "GET https://api.open-meteo.com/v1/forecast failed: HTTP 429 Too Many Requests"
+      "ok": true,
+      "count": 7
     }
   ],
-  "healthy": false
+  "healthy": true
 }
