@@ -1,8 +1,17 @@
 {
-  "generatedAt": "2026-12-23T01:35:40.448Z",
+  "generatedAt": "2026-12-23T08:27:59.375Z",
   "live": false,
   "club": "HNK Hajduk Split",
   "news": [
+    {
+      "title": "Većina se slaže: ‘Da, pustite Livaju na miru napokon‘",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/vecina-se-slaze-da-pustite-livaju-na-miru-napokon-1597121",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-23T07:18:00.000Z",
+      "summary": "Marko Livaja godinama je najbolji igrač Hajduka, a ove sezone izgubio je status prvotimca. Zadnji službeni nastup za Bijele upisao je 5. studenoga, kada je protiv…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/23/33015627.jpg"
+    },
     {
       "title": "Nekadašnji veznjak Hajduka optmističan uoči nove sezone u Gremiju, što od njega u igri traži trener",
       "link": "https://slobodnadalmacija.hr/sport/domaci-nogomet/nekadasnji-veznjak-hajduka-optmistican-uoci-nove-sezone-u-gremiju-sto-od-njega-u-igri-trazi-trener-1597103",
@@ -26,8 +35,8 @@
       "link": "https://slobodnadalmacija.hr/sport/hajduk/livajin-menadzer-odgovorio-na-brutalnu-prozivku-pavasovica-viskovica-odgovorit-cu-na-neistine-i-predociti-dokaze-1597093",
       "source": "Slobodna Dalmacija",
       "official": false,
-      "publishedAt": "2026-12-22T21:11:45.000Z",
-      "summary": "Nakon što ga je na Skupštini Hajduka prozvao Ljubo Pavasović Visković, javio nam se menadžer Marka Livaje, Vincenzo Cavaliere. Evo što je napisao Sportskim novostima…",
+      "publishedAt": "2026-12-22T21:11:00.000Z",
+      "summary": "Nakon što ga je na skupštini Hajduka prozvao Ljubo Pavasović Visković, javio nam se menadžer Marka Livaje, Vincenzo Cavaliere. Evo što je napisao Sportskim novostima: –…",
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/22/33057490.jpg"
     },
     {
@@ -173,15 +182,6 @@
       "publishedAt": "2026-12-21T19:30:00.000Z",
       "summary": "Hajduk je nakon oproštaja od Europe u Danskoj polusezonu zaključio porazom u derbiju od Dinama. Bio je to složen derbi u kojemu se situacija mijenjala iz minute u…",
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/21/33015627.jpg"
-    },
-    {
-      "title": "Tko će dobiti lovorike, a tko po ušima? Šuta, Hajduk i KK Split ‘polažu račune‘ u Banovini, nastavlja se sjednica",
-      "link": "https://slobodnadalmacija.hr/split-i-zupanija/split/tko-ce-dobiti-lovorike-a-tko-po-usima-suta-hajduk-i-kk-split-polazu-racune-u-banovini-nastavlja-se-sjednica-1596892",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-21T17:48:00.000Z",
-      "summary": "U utorak se nastavlja posljednja ovogodišnja sjednica splitskog Gradskog vijeća, koju su gradski oci započeli u petak, 11. prosinca, ali je toga dana nisu uspjeli…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/21/32587033.jpg"
     }
   ],
   "nextMatch": {
@@ -1020,8 +1020,8 @@
       "name": "Slobodna Dalmacija",
       "home": "https://www.slobodnadalmacija.hr",
       "ok": true,
-      "count": 9,
-      "note": "9 od 50 članaka spominje Hajduk"
+      "count": 4,
+      "note": "4 od 50 članaka spominje Hajduk"
     },
     {
       "name": "hajduk.hr/raspored",
