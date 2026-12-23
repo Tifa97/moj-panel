@@ -1,8 +1,26 @@
 {
-  "generatedAt": "2026-12-22T21:16:11.498Z",
+  "generatedAt": "2026-12-23T01:35:40.448Z",
   "live": false,
   "club": "HNK Hajduk Split",
   "news": [
+    {
+      "title": "Nekadašnji veznjak Hajduka optmističan uoči nove sezone u Gremiju, što od njega u igri traži trener",
+      "link": "https://slobodnadalmacija.hr/sport/domaci-nogomet/nekadasnji-veznjak-hajduka-optmistican-uoci-nove-sezone-u-gremiju-sto-od-njega-u-igri-trazi-trener-1597103",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-22T22:28:51.000Z",
+      "summary": "Hrvatski vezni nogometaš Filip Krovinović otputovao je u Hrvatsku na odmor, a prije odlaska razgovarao je s brazilskim portalom ge.globo o prva četiri mjeseca u Gremiju…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/22/32961164.jpg"
+    },
+    {
+      "title": "Kad je Dinamo ‘prehlađen‘, onda i Hajdukove akcije skaču, dok je Dinamo goropadan i niže pobjede, Hajduku su šanse manje",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/kad-je-dinamo-prehladen-onda-i-hajdukove-akcije-skacu-dok-je-dinamo-goropadan-i-nize-pobjede-hajduku-su-sanse-manje-1597097",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-22T21:50:20.000Z",
+      "summary": "Uspjeh ili neuspjeh, lome se koplja u Hajdukovu okruženju kako ocijeniti prvi dio sezone, a mi bismo se samo podsjetili stare krilatice koja kaže: - Nije toliko važno…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/22/33050153.jpg"
+    },
     {
       "title": "Livajin menadžer odgovorio na brutalnu prozivku Pavasovića Viskovića: ‘Odgovorit ću na neistine i predočiti dokaze‘",
       "link": "https://slobodnadalmacija.hr/sport/hajduk/livajin-menadzer-odgovorio-na-brutalnu-prozivku-pavasovica-viskovica-odgovorit-cu-na-neistine-i-predociti-dokaze-1597093",
@@ -164,24 +182,6 @@
       "publishedAt": "2026-12-21T17:48:00.000Z",
       "summary": "U utorak se nastavlja posljednja ovogodišnja sjednica splitskog Gradskog vijeća, koju su gradski oci započeli u petak, 11. prosinca, ali je toga dana nisu uspjeli…",
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/21/32587033.jpg"
-    },
-    {
-      "title": "Vejić komentirao poništeni pogodak Hajduka: ‘Meni je to krivo...‘",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/vejic-komentirao-ponisteni-pogodak-hajduka-meni-je-to-krivo-1596853",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-21T13:29:00.000Z",
-      "summary": "Dinamo je u najvećem hrvatskom derbiju svladao Hajduk na Maksimiru rezultatom 2:1 i dodatno povećao prednost na vrhu prvenstvene ljestvice. Modri su tako nakon 18. kola…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/21/33054137.jpg"
-    },
-    {
-      "title": "Hajduk U-11 osvojio turnir u Kiseljaku",
-      "link": "https://hajduk.hr/vijest/hajduk-u-11-osvojio-turnir-u-kiseljaku/18788",
-      "source": "hajduk.hr",
-      "official": true,
-      "publishedAt": "2026-12-21T10:11:00.000Z",
-      "summary": "U finalu su pobijedili Zrinjski s 3.2",
-      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-12-21-12-37-1219-.jpeg"
     }
   ],
   "nextMatch": {
@@ -1020,8 +1020,8 @@
       "name": "Slobodna Dalmacija",
       "home": "https://www.slobodnadalmacija.hr",
       "ok": true,
-      "count": 7,
-      "note": "7 od 50 članaka spominje Hajduk"
+      "count": 9,
+      "note": "9 od 50 članaka spominje Hajduk"
     },
     {
       "name": "hajduk.hr/raspored",

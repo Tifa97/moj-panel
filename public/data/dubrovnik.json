@@ -1,8 +1,17 @@
 {
-  "generatedAt": "2026-12-22T21:16:11.498Z",
+  "generatedAt": "2026-12-23T01:35:40.448Z",
   "live": false,
   "city": "Dubrovnik",
   "items": [
+    {
+      "title": "NA DANAŠNJI DAN 1692. Umro Marojica Kaboga, plemić koji se od zatvorenika pretvorio u spasitelja Grada",
+      "link": "https://dulist.hr/na-danasnji-dan-1692-umro-marojica-kaboga-plemic-koji-se-od-zatvorenika-pretvorio-u-spasitelja-grada/1065118/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-12-22T21:31:00.000Z",
+      "summary": "Dvadeset drugog dana prosinca 1692. godine u Dubrovniku je u 62. godini života preminuo Marojica Kaboga (Kabužić), jedan od najintrigantnijih dubrovačkih plemića i diplomata čiji je…",
+      "image": ""
+    },
     {
       "title": "Konavljani se opraštaju od Stane Bagović, čuvarice konavoskih običaja, ljepote i nasljeđa",
       "link": "https://dulist.hr/konavljani-se-oprastaju-od-stane-bagovic-cuvarice-konavoskih-obicaja-ljepote-i-nasljeda/1065290/",
@@ -209,74 +218,9 @@
       "publishedAt": "2026-12-22T12:54:08.000Z",
       "summary": "Zbog radova na vodoopskrbnoj mreži 23. prosinca bez vode će biti Gradićevo i Mirinovo u vremenu od 8.30 do 11.00 sati. Objava Sutra bez vode Mirinovo i Gradićevo pojavila se prvi puta na…",
       "image": ""
-    },
-    {
-      "title": "Stijepo Medo novi je ravnatelj Dubrovačkog simfonijskog orkestra",
-      "link": "https://dulist.hr/stijepo-medo-novi-je-ravnatelj-dubrovackog-simfonijskog-orkestra/1065145/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-12-22T12:36:50.000Z",
-      "summary": "Dosadašnji vršitelj dužnosti ravnatelja Dubrovačkog simfonijskog orkestra Stijepo Medo imenovan je ravnateljem ove ustanove u kulturi na četverogodišnje mandatno razdoblje, od 22. prosinca…",
-      "image": ""
     }
   ],
   "events": [
-    {
-      "title": "Vilina špilja iznad izvora Omble – svetište, stanište i mjesto pokopavanja",
-      "url": "https://experiencedubrovnik.com/dogadanja/9497-vilina-spilja-iznad-izvora-omble-svetiste-staniste-i-mjesto-pokopavanja-20261222-HMje",
-      "start": "2026-12-22T09:00:00+01:00",
-      "end": "2026-12-22T16:00:00+01:00",
-      "category": "Izložbe",
-      "venue": "Knežev dvor",
-      "free": false,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Izložbe, Knežev dvor, 22.12. u 09:00."
-    },
-    {
-      "title": "NEVENKA ĐORĐEVIĆ-TOMAŠEVIĆ (1899. - 1975.): DONIRANE SLIKE",
-      "url": "https://experiencedubrovnik.com/dogadanja/10055-nevenka-dordevic-tomasevic-1899-1975-donirane-slike-20261222-Xk95",
-      "start": "2026-12-22T09:00:00+01:00",
-      "end": "2026-12-22T20:00:00+01:00",
-      "category": "Izložbe",
-      "venue": "Galerija Dulčić Masle Pulitika",
-      "free": false,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Izložbe, Galerija Dulčić Masle Pulitika, 22.12. u 09:00."
-    },
-    {
-      "title": "ROMANA MILUTIN FABRIS: RETROSPEKTIVNA IZLOŽBA",
-      "url": "https://experiencedubrovnik.com/dogadanja/10369-romana-milutin-fabris-retrospektivna-izlozba-20261222-pqZf",
-      "start": "2026-12-22T09:00:00+01:00",
-      "end": "2026-12-22T20:00:00+01:00",
-      "category": "Izložbe",
-      "venue": "Umjetnička galerija Dubrovnik",
-      "free": false,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Izložbe, Umjetnička galerija Dubrovnik, 22.12. u 09:00."
-    },
-    {
-      "title": "Orašar",
-      "url": "https://experiencedubrovnik.com/dogadanja/8539-orasar-20261222-sX8S",
-      "start": "2026-12-22T19:00:00+01:00",
-      "end": "2026-12-22",
-      "category": "Kazališna predstava",
-      "venue": "Kazalište Marina Držića",
-      "free": false,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Kazališna predstava, Kazalište Marina Držića, 22.12. u 19:00."
-    },
     {
       "title": "Dani bakalara",
       "url": "https://experiencedubrovnik.com/dogadanja/8315-dani-bakalara",
@@ -402,20 +346,6 @@
       "cancelled": false,
       "ongoing": true,
       "summary": "Izložbe, Dom Marina Držića, 10.12. u 19:00."
-    },
-    {
-      "title": "Dani bakalara",
-      "url": "https://experiencedubrovnik.com/dogadanja/8315-dani-bakalara",
-      "start": "2026-12-18",
-      "end": "2026-12-24",
-      "category": "Gastronomija",
-      "venue": "Dubrovnik",
-      "free": false,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": true,
-      "summary": "Gastronomija, Dubrovnik, 18.12."
     },
     {
       "title": "Dani bakalara",
@@ -780,13 +710,83 @@
       "cancelled": false,
       "ongoing": false,
       "summary": "Izložbe, Knežev dvor, 29.12. u 09:00."
+    },
+    {
+      "title": "NEVENKA ĐORĐEVIĆ-TOMAŠEVIĆ (1899. - 1975.): DONIRANE SLIKE",
+      "url": "https://experiencedubrovnik.com/dogadanja/10058-nevenka-dordevic-tomasevic-1899-1975-donirane-slike-20261229-exb8",
+      "start": "2026-12-29T09:00:00+01:00",
+      "end": "2026-12-29T20:00:00+01:00",
+      "category": "Izložbe",
+      "venue": "Galerija Dulčić Masle Pulitika",
+      "free": false,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Izložbe, Galerija Dulčić Masle Pulitika, 29.12. u 09:00."
+    },
+    {
+      "title": "ROMANA MILUTIN FABRIS: RETROSPEKTIVNA IZLOŽBA",
+      "url": "https://experiencedubrovnik.com/dogadanja/10374-romana-milutin-fabris-retrospektivna-izlozba-20261229-0WQJ",
+      "start": "2026-12-29T09:00:00+01:00",
+      "end": "2026-12-29T20:00:00+01:00",
+      "category": "Izložbe",
+      "venue": "Umjetnička galerija Dubrovnik",
+      "free": false,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Izložbe, Umjetnička galerija Dubrovnik, 29.12. u 09:00."
+    },
+    {
+      "title": "Božićni i Novogodišnji koncert Glazbe Komolac",
+      "url": "https://experiencedubrovnik.com/dogadanja/9577-bozicni-i-novogodisnji-koncert-glazbe-komolac",
+      "start": "2026-12-29T19:00:00+01:00",
+      "end": "2026-12-29",
+      "category": "Koncerti",
+      "venue": "Franjevački samostan u Rožatu",
+      "free": true,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Koncerti, Franjevački samostan u Rožatu, 29.12. u 19:00."
+    },
+    {
+      "title": "Dubrovačka večer",
+      "url": "https://experiencedubrovnik.com/dogadanja/8406-dubrovacka-vecer",
+      "start": "2026-12-29T20:00:00+01:00",
+      "end": "2026-12-29",
+      "category": "Koncerti",
+      "venue": "Stradun",
+      "free": false,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Koncerti, Stradun, 29.12. u 20:00."
+    },
+    {
+      "title": "Božićni koncert Gradske glazbe Dubrovnik",
+      "url": "https://experiencedubrovnik.com/dogadanja/10435-bozicni-koncert-gradske-glazbe-dubrovnik-2",
+      "start": "2026-12-29T20:00:00+01:00",
+      "end": "2026-12-29T21:30:00+01:00",
+      "category": "Koncerti",
+      "venue": "Kazalište Marina Držića",
+      "free": false,
+      "price": 8,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Koncerti, Kazalište Marina Držića, 29.12. u 20:00."
     }
   ],
   "counts": {
     "total": 24,
-    "today": 24,
+    "today": 0,
     "events": 40,
-    "eventsToday": 15
+    "eventsToday": 14
   },
   "sources": [
     {
@@ -806,7 +806,7 @@
       "home": "https://dubrovnikdanas.com/kalendar-dogadanja-dubrovnik/",
       "ok": true,
       "count": 40,
-      "note": "77 u kalendaru, 40 od danas nadalje"
+      "note": "75 u kalendaru, 40 od danas nadalje"
     }
   ]
 }
