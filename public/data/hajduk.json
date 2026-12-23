@@ -1,8 +1,35 @@
 {
-  "generatedAt": "2026-12-23T15:57:24.271Z",
+  "generatedAt": "2026-12-23T21:13:12.725Z",
   "live": false,
   "club": "HNK Hajduk Split",
   "news": [
+    {
+      "title": "Pitali smo vas kome više vjerujete: klubu ili Livajinu agentu? Odlučili ste, ali ima i treća opcija...",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/pitali-smo-vas-kome-vise-vjerujete-klubu-ili-livajinom-agentu-odlucili-ste-ali-ima-i-treca-opcija-1597252",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-23T19:32:00.000Z",
+      "summary": "Ugovor Marka Livaje, odnosno pitanje njegova produljenja, trenutačno je tema oko koje se lome koplja hajdučke javnosti. Livaja je ušao u posljednjih šest mjeseci…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/23/33060706.jpg"
+    },
+    {
+      "title": "Susret u Matošićevoj uzburkao je emocije i ovih blagdana, te užgao nade i da će nam se Slaviša opet javiti kad-tad...",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/susret-u-matosicevoj-uzburkao-je-emocije-i-ovih-blagdana-te-uzgao-nade-i-da-ce-nam-se-slavisa-opet-javiti-kad-tad-1597243",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-23T18:30:00.000Z",
+      "summary": "Reci nam, Zonzi, tko je taj svemoćni čovjek koji je ojadio Žungula da je utekao iz Hajduka u prosincu 1978. godine i otkrio Ameriku?! Ante Ivković, rečeni Zonzi, viđeni…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/23/1873408.jpg"
+    },
+    {
+      "title": "Hajdukov veznjak oglasio se snažnom porukom: ‘Ova ekipa ima još puno...‘",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/hajdukov-veznjak-oglasio-se-snaznom-porukom-ova-ekipa-ima-jos-puno-1597240",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-23T17:59:00.000Z",
+      "summary": "Hajdukov veznjak Alberto Del Moral oglasio se snažnom porukom na Instagramu: We wanted to end the year on a better note, but we look ahead with confidence and ambition…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/23/32823753.jpg"
+    },
     {
       "title": "Brajković posjetio Šotičeka u bolnici, fotografija dvojice hajdukovaca ima posebnu simboliku",
       "link": "https://slobodnadalmacija.hr/sport/hajduk/brajkovic-posjetio-soticeka-u-bolnici-fotografija-dvojice-hajdukovaca-ima-posebnu-simboliku-1597219",
@@ -155,33 +182,6 @@
       "publishedAt": "2026-12-22T11:21:00.000Z",
       "summary": "Hrvatski nogometni branič Dominik Prpić (22) mogao bi tijekom zimskog prijelaznog roka otići iz Porta na posudbu kako bi u nastavku sezone dobio priliku igrati…",
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/22/30310467.jpg"
-    },
-    {
-      "title": "Trenera Hajduka i najboljeg igrača HNL-a želi isti klub?",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/trenera-hajduka-i-najboljeg-igraca-hnl-a-zeli-isti-klub-1596941",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-22T06:44:00.000Z",
-      "summary": "CSKA iz Moskve navodno je zainteresiran za trenera Hajduka Gonzala Garciju, ruski mediji navode da je među kandidatima za preuzimanje klupe. Ipak, informacije iz Rusije…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/22/33015645.jpg"
-    },
-    {
-      "title": "Talijani javljaju, Gattuso želi Livaju u Laziju!",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/talijani-javljaju-gattuso-zeli-livaju-u-laziju-1596933",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-22T06:09:00.000Z",
-      "summary": "Marko Livaja godinama je najbolji igrač Hajduka, a ove sezone izgubio je status prvotimca. Zadnji službeni nastup za Bijele upisao je 5. studenoga, kada je protiv…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/22/33056112.jpg"
-    },
-    {
-      "title": "Mnogo je tekstova plasirano o legendarnoj utakmici: ‘Poljud je gorio, a uzvik Mladena Delića odselio je u legendu...‘",
-      "link": "https://slobodnadalmacija.hr/sport/domaci-nogomet/mnogo-je-tekstova-plasirano-o-legendarnoj-utakmici-poljud-je-gorio-a-uzvik-mladena-delica-odselio-je-u-legendu-1596925",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-21T22:19:00.000Z",
-      "summary": "Bio je 21. prosinca 1983. godine i Mladen Delić, čuveni TV komentator, ispalio je s Poljuda u eter čuvenu rečenicu: – Ljudi moji, pa je li to moguće... Na godišnjicu…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/21/33055106.jpg"
     }
   ],
   "nextMatch": {
@@ -1020,8 +1020,8 @@
       "name": "Slobodna Dalmacija",
       "home": "https://www.slobodnadalmacija.hr",
       "ok": true,
-      "count": 3,
-      "note": "3 od 50 članaka spominje Hajduk"
+      "count": 4,
+      "note": "4 od 50 članaka spominje Hajduk"
     },
     {
       "name": "hajduk.hr/raspored",
