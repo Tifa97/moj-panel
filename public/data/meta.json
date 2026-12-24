@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-24T15:52:28.824Z",
+  "generatedAt": "2026-12-24T21:06:56.034Z",
   "live": false,
-  "version": "202612241552",
+  "version": "202612242106",
   "tabs": [
     {
       "id": "dubrovnik",
@@ -49,8 +49,8 @@
       "name": "Slobodna Dalmacija",
       "home": "https://www.slobodnadalmacija.hr",
       "ok": true,
-      "count": 3,
-      "note": "3 od 50 članaka spominje Hajduk"
+      "count": 5,
+      "note": "5 od 50 članaka spominje Hajduk"
     },
     {
       "name": "hajduk.hr/raspored",

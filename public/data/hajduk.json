@@ -1,8 +1,35 @@
 {
-  "generatedAt": "2026-12-24T15:52:28.824Z",
+  "generatedAt": "2026-12-24T21:06:56.034Z",
   "live": false,
   "club": "HNK Hajduk Split",
   "news": [
+    {
+      "title": "Vejić nahvalio mladog hajdukovca na posudbi: ‘Zaslužio je da se vrati. Da je ovo napravio Modrić...‘",
+      "link": "https://slobodnadalmacija.hr/sport/domaci-nogomet/vejic-nahvalio-mladog-hajdukovca-na-posudbi-zasluzio-je-da-se-vrati-da-je-ovo-napravio-modric-1597397",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-24T20:41:22.000Z",
+      "summary": "Noa Skoko (20) sve više privlači pozornost svojim igrama u dresu Rudeša, u kojem nastupa kao Hajdukov igrač na posudbi. Mladi veznjak posebno se istaknuo u posljednjem…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/24/30172264.jpg"
+    },
+    {
+      "title": "Poratni Božić, kad je ruski sudac ojadio Splićane: Hajduk igrao protiv Sovjeta, a publika na Starom placu pobjesnjela",
+      "link": "https://slobodnadalmacija.hr/sport/vise-od-sporta/poratni-bozic-kad-je-ruski-sudac-ojadio-splicane-hajduk-igrao-protiv-sovjeta-a-publika-na-starom-placu-pobjesnila-1597385",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-24T18:34:00.000Z",
+      "summary": "Datum je zimski i ne nosi uspomenu ni na jedan trofej, ali tog 16. prosinca 1945. godine, prije više od 80 godina, Stari plac bio je poprište povijesnih događanja…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/24/1872615.jpg"
+    },
+    {
+      "title": "Mladi hajdukovac oglasio se nakon završetka polusezone, poslao je kratku poruku...",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/mladi-hajdukovac-se-oglasio-nakon-zavrsetka-polusezone-poslao-je-kratku-poruku-1597375",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-24T16:30:00.000Z",
+      "summary": "Adam Huram oglasio se nakon završetka prvog dijela sezone. Mladi ukrajinski nogometaš, rođen 2009. godine, u prvom je dijelu prvenstva upisao 25 nastupa za Hajduk, uz…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/24/32956618.jpg"
+    },
     {
       "title": "Hajdukovac nije sam u kući, u legendarnoj dvorani gledao je poraz prvaka koji su dulje od Bijelih čekali na titulu",
       "link": "https://slobodnadalmacija.hr/sport/hajduk/hajdukovac-nije-sam-u-kuci-u-legendarnoj-dvorani-gledao-je-poraz-prvaka-koji-su-duze-od-bijelih-cekali-na-titulu-1597361",
@@ -155,33 +182,6 @@
       "publishedAt": "2026-12-22T19:09:00.000Z",
       "summary": "Ugovor Marka Livaje, odnosno pitanje njegova produljenja, trenutačno je tema oko koje se lome koplja hajdučke javnosti. Livaja je ušao u posljednjih šest mjeseci…",
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/22/33057485.jpg"
-    },
-    {
-      "title": "Hajdukov predsjednik iznio zanimljiv plan vezan uz plaće igrača: ‘Želimo dio troškova prebaciti na uspjeh. Imamo model‘",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/hajdukov-predsjednik-iznio-zanimljiv-plan-vezan-uz-place-igraca-zelimo-dio-troskova-prebaciti-na-uspjeh-imamo-model-1597067",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-22T18:25:00.000Z",
-      "summary": "Plaće i smanjenje troškova ključna je tema koja se provlačila kroz izlaganja tijekom skupštine. U jednom razdoblju primanja su \"nabubrila\" do ogromnih 15 milijuna eura…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/22/33057477.jpg"
-    },
-    {
-      "title": "Glavna skupština Hajduka protekla u radnoj atmosferi: protresle su se financije, pitanje stadion i Livajinog ugovora",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/je-li-hajduk-poslovao-s-dobiti-u-ovoj-godini-pocinje-glavna-skupstina-hajduka-pretresat-ce-od-financija-do-livaje-1597043",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-22T17:42:00.000Z",
-      "summary": "Glavna skupština Hajduka održala se danas od 16 sati u kinodvorani na Poljudu. Na dnevnom redu su, između ostalog, bile točke vezane uz rad kluba, osvrt Uprave na stanje…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/22/33057496.jpg"
-    },
-    {
-      "title": "Šef Torcide Raba nepravomoćno osuđen na sedam mjeseci zatvora! Sud mu odmah zamijenio kaznu...",
-      "link": "https://slobodnadalmacija.hr/split-i-zupanija/split/sef-torcide-raba-nepravomocno-osuden-na-sedam-mjeseci-zatvora-sud-mu-odmah-zamijenio-kaznu-1597061",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-22T17:30:00.000Z",
-      "summary": "Sedam mjeseci zatvora dobio je Ante Stipetić Raba, predsjednik Kluba navijača Torcida! Nije u pitanju slučaj otprije mjesec-dva, onaj u vezi s utakmicom s Ajaxom, nego…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/22/32857696.jpg"
     }
   ],
   "nextMatch": {
@@ -1020,8 +1020,8 @@
       "name": "Slobodna Dalmacija",
       "home": "https://www.slobodnadalmacija.hr",
       "ok": true,
-      "count": 3,
-      "note": "3 od 50 članaka spominje Hajduk"
+      "count": 5,
+      "note": "5 od 50 članaka spominje Hajduk"
     },
     {
       "name": "hajduk.hr/raspored",
