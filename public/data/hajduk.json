@@ -1,8 +1,17 @@
 {
-  "generatedAt": "2026-12-23T21:13:12.725Z",
+  "generatedAt": "2026-12-24T01:43:02.735Z",
   "live": false,
   "club": "HNK Hajduk Split",
   "news": [
+    {
+      "title": "Bio je velikan, takav nam je zauvijek u sjećanju i osam godina nakon smrti zvone nam one riječi: ‘Hajduk je neuništiv‘",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/bio-je-velikan-takav-nam-je-zauvijek-u-sjecanju-i-osam-godina-nakon-smrti-zvone-nam-one-rijeci-hajduk-je-neunistiv-1597274",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-23T23:07:00.000Z",
+      "summary": "Adio, šjor Špaco, gorko je odjeknulo tog Badnjaka 2018. godine, umro je Stanko Poklepović, baš na Badnjak, 24. prosinca. Osam je godina prošlo, otišao je na sveti dan…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/23/33060930.jpg"
+    },
     {
       "title": "Pitali smo vas kome više vjerujete: klubu ili Livajinu agentu? Odlučili ste, ali ima i treća opcija...",
       "link": "https://slobodnadalmacija.hr/sport/hajduk/pitali-smo-vas-kome-vise-vjerujete-klubu-ili-livajinom-agentu-odlucili-ste-ali-ima-i-treca-opcija-1597252",
@@ -173,15 +182,6 @@
       "publishedAt": "2026-12-22T12:16:00.000Z",
       "summary": "Predsjednik Uprave Hajduka Ivan Bilić predstavio je splitskim gradskim vijećnicima izvještaj o poslovanju kluba za 2025. godinu, a na raspravi je govorio i o…",
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/22/31292100.jpg"
-    },
-    {
-      "title": "Hajduku je donio milijune, a sada mora tražiti novi klub. Evo pod kojim uvjetima može na posudbu",
-      "link": "https://slobodnadalmacija.hr/sport/strani-nogomet/hajduku-je-donio-milijune-sada-mora-traziti-novi-klub-evo-pod-kojim-uvjetima-moze-otici-1596999",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-22T11:21:00.000Z",
-      "summary": "Hrvatski nogometni branič Dominik Prpić (22) mogao bi tijekom zimskog prijelaznog roka otići iz Porta na posudbu kako bi u nastavku sezone dobio priliku igrati…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/22/30310467.jpg"
     }
   ],
   "nextMatch": {
