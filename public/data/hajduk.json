@@ -1,8 +1,35 @@
 {
-  "generatedAt": "2026-12-24T08:27:04.725Z",
+  "generatedAt": "2026-12-24T15:52:28.824Z",
   "live": false,
   "club": "HNK Hajduk Split",
   "news": [
+    {
+      "title": "Hajdukovac nije sam u kući, u legendarnoj dvorani gledao je poraz prvaka koji su dulje od Bijelih čekali na titulu",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/hajdukovac-nije-sam-u-kuci-u-legendarnoj-dvorani-gledao-je-poraz-prvaka-koji-su-duze-od-bijelih-cekali-na-titulu-1597361",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-24T14:24:00.000Z",
+      "summary": "Veznjak Hajduka Khalil Fayad provodi Badnjak u Sjedinjenim Američkim Državama. Na svom Instagramu Marokonac je objavio kako je u New Yorku. Podijelio je Fayad story iz…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/24/32930011.jpg"
+    },
+    {
+      "title": "Opet se ‘kuha‘? Hajduk ne odustaje od talenta iz regije, majka mu je bila europska prvakinja",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/opet-se-kuha-hajduk-ne-odustaje-od-talenta-iz-regije-majka-mu-je-bila-europska-prvakinja-1597358",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-24T13:50:00.000Z",
+      "summary": "Mladog slovenskog vratara Jaku Zrneca ponovno se dovodi u kontekst dolaska u Hajduk. Talentirani 20-godišnji čuvar mreže slovenskog Brinja Grosuplja i dalje je navodno…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/24/32999534.jpg"
+    },
+    {
+      "title": "Nije Marko Livaja jedini, ovo stvarno nije normalno. Je li najveći problem u igračima, menadžerima ili u klubovima?",
+      "link": "https://slobodnadalmacija.hr/sport/domaci-nogomet/nije-marko-livaja-jedini-ovo-stvarno-nije-normalno-je-li-najveci-problem-u-igracima-menadzerima-ili-u-klubovima-1597340",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-24T12:11:39.000Z",
+      "summary": "Slučaj statusa Marka Livaje (33) u Hajduku ponovno je dospio u fokus javnosti nakon intervjua sportskog direktora Bijelih Roberta Grafa te Skupštine kluba i istupa…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/24/23916395.jpg"
+    },
     {
       "title": "Bio je velikan, takav nam je zauvijek u sjećanju i osam godina nakon smrti zvone nam one riječi: ‘Hajduk je neuništiv‘",
       "link": "https://slobodnadalmacija.hr/sport/hajduk/bio-je-velikan-takav-nam-je-zauvijek-u-sjecanju-i-osam-godina-nakon-smrti-zvone-nam-one-rijeci-hajduk-je-neunistiv-1597274",
@@ -155,33 +182,6 @@
       "publishedAt": "2026-12-22T17:30:00.000Z",
       "summary": "Sedam mjeseci zatvora dobio je Ante Stipetić Raba, predsjednik Kluba navijača Torcida! Nije u pitanju slučaj otprije mjesec-dva, onaj u vezi s utakmicom s Ajaxom, nego…",
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/22/32857696.jpg"
-    },
-    {
-      "title": "Mislite da je iza Hajduka loša polusezona? Sjetite se što je bilo u lipnju, a s čime su se tek Garcia i igrači nosili...",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/mislite-da-je-iza-hajduka-losa-polusezona-sjetite-se-sto-je-bilo-u-lipnju-a-s-cime-su-se-tek-garcia-i-igraci-nosili-1597035",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-22T14:19:21.000Z",
-      "summary": "Ako ste navijač bilo kojeg kluba u bilo kojem sportu često je teško donositi objektivne zaključke o istom. Evo na primjer kad netko od vas očekuje ocjenu u presjeku…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/21/32999466.jpg"
-    },
-    {
-      "title": "Odgođena utakmica između Slaven Belupa i Hajduka igrat će se 3. veljače 2027. godine",
-      "link": "https://hajduk.hr/vijest/odgodena-utakmica-izmedu-slaven-belupa-i-hajduka-igrat-ce-se-3-veljace-2027-godine/18789",
-      "source": "hajduk.hr",
-      "official": true,
-      "publishedAt": "2026-12-22T14:13:00.000Z",
-      "summary": "Natjecateljska komicija HNS-a donijela je odluku",
-      "image": "https://hajduk.hr/sadrzaj/slike-za-vijesti/800x400/2026-12-22-16-16-8527-.jpg"
-    },
-    {
-      "title": "Ivan Bilić otkrio: ‘Pitanje je vremena kada više nećemo moći koristiti sve tribine Poljuda‘",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/ivan-bilic-otkrio-pitanje-je-vremena-kada-vise-necemo-moci-koristiti-sve-tribine-poljuda-1597011",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-22T12:16:00.000Z",
-      "summary": "Predsjednik Uprave Hajduka Ivan Bilić predstavio je splitskim gradskim vijećnicima izvještaj o poslovanju kluba za 2025. godinu, a na raspravi je govorio i o…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/22/31292100.jpg"
     }
   ],
   "nextMatch": {
@@ -1014,32 +1014,35 @@
       "name": "hajduk.hr",
       "home": "https://hajduk.hr",
       "ok": true,
-      "count": 35
+      "count": 0
     },
     {
       "name": "Slobodna Dalmacija",
       "home": "https://www.slobodnadalmacija.hr",
       "ok": true,
-      "count": 2,
-      "note": "2 od 50 članaka spominje Hajduk"
+      "count": 3,
+      "note": "3 od 50 članaka spominje Hajduk"
     },
     {
       "name": "hajduk.hr/raspored",
       "home": "https://hajduk.hr/utakmice",
-      "ok": true,
-      "count": 19
+      "ok": false,
+      "count": 0,
+      "error": "GET https://hajduk.hr/json/ova_sezona/raspored.json failed: HTTP 403 Forbidden"
     },
     {
       "name": "hajduk.hr/poredak",
       "home": "https://hajduk.hr/utakmice",
-      "ok": true,
-      "count": 10
+      "ok": false,
+      "count": 0,
+      "error": "GET https://hajduk.hr/json/ova_sezona/prvenstvo_poredak.json failed: HTTP 403 Forbidden"
     },
     {
       "name": "hajduk.hr/strijelci",
       "home": "https://hajduk.hr/utakmice",
-      "ok": true,
-      "count": 22
+      "ok": false,
+      "count": 0,
+      "error": "GET https://hajduk.hr/json/ova_sezona/sve_utakmice.json failed: HTTP 403 Forbidden"
     }
   ]
 }
