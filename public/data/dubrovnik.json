@@ -1,8 +1,17 @@
 {
-  "generatedAt": "2026-12-24T21:06:56.034Z",
+  "generatedAt": "2026-12-25T01:35:35.486Z",
   "live": false,
   "city": "Dubrovnik",
   "items": [
+    {
+      "title": "Nova pravila donose veća prava za korisnike interneta",
+      "link": "https://dulist.hr/nova-pravila-donose-veca-prava-za-korisnike-interneta/1065449/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-12-24T21:55:00.000Z",
+      "summary": "Iz HAKOM-a su na društvenim mrežama objavili kako su donijeli izmjene Pravilnika koje donose jasnije informacije o cijenama, strože zahtjeve za brzinu interneta i bolju zaštitu od…",
+      "image": ""
+    },
     {
       "title": "Od Nove godine nova pravila za ugostitelje i iznajmljivače, evo što se sve mijenja",
       "link": "https://dulist.hr/od-nove-godine-nova-pravila-za-ugostitelje-i-iznajmljivace-evo-sto-se-sve-mijenja/1065247/",
@@ -209,73 +218,36 @@
       "publishedAt": "2026-12-24T10:32:38.000Z",
       "summary": "Dubrovnik je zasigurno najljepši grad kad se odjene ovim blagdanskim ruhom koje čine ljude! Badnje jutro u Gradu je neprocjenjiv osjećaj zajedništva jedne zajednice koja živi kroz svoju…",
       "image": "https://www.dubrovniknet.hr/wp-content/uploads/2026/12/IMG-20261224-WA0037-1024x682.jpg"
-    },
-    {
-      "title": "NOVI PROGRAM SUBVENCIONIRANIH LETOVA Dubrovnik će se zračno povezati i s Pulom preko Zadra",
-      "link": "https://dulist.hr/novi-program-subvencioniranih-letova-dubrovnik-ce-se-zracno-povezati-i-s-pulom-preko-zadra/1065389/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-12-24T09:48:09.000Z",
-      "summary": "Dubrovnik bi od kraja listopada iduće godine trebao biti zračno povezan i s Pulom preko Zadra. Ta je linija novost u odnosu na dosadašnji program subvencioniranog domaćeg zračnog prijevoza…",
-      "image": ""
     }
   ],
   "events": [
     {
-      "title": "Vilina špilja iznad izvora Omble – svetište, stanište i mjesto pokopavanja",
-      "url": "https://experiencedubrovnik.com/dogadanja/9499-vilina-spilja-iznad-izvora-omble-svetiste-staniste-i-mjesto-pokopavanja-20261224-2nf1",
-      "start": "2026-12-24T09:00:00+01:00",
-      "end": "2026-12-24T16:00:00+01:00",
-      "category": "Izložbe",
-      "venue": "Knežev dvor",
+      "title": "The sound of ‘80s & ‘90s by Vego & Miro",
+      "url": "https://experiencedubrovnik.com/dogadanja/10437-the-sound-of-80s-90s-by-vego-miro",
+      "start": "2026-12-25",
+      "end": "2026-12-26",
+      "category": "Ostala događanja",
+      "venue": "Club Lazareti Dubrovnik",
       "free": false,
       "price": null,
       "currency": "EUR",
       "cancelled": false,
       "ongoing": false,
-      "summary": "Izložbe, Knežev dvor, 24.12. u 09:00."
+      "summary": "Ostala događanja, Club Lazareti Dubrovnik, 25.12."
     },
     {
-      "title": "ROMANA MILUTIN FABRIS: RETROSPEKTIVNA IZLOŽBA",
-      "url": "https://experiencedubrovnik.com/dogadanja/10371-romana-milutin-fabris-retrospektivna-izlozba-20261224-t55d",
-      "start": "2026-12-24T09:00:00+01:00",
-      "end": "2026-12-24T20:00:00+01:00",
-      "category": "Izložbe",
-      "venue": "Umjetnička galerija Dubrovnik",
+      "title": "The sound of ‘80s & ‘90s by Vego & Miro",
+      "url": "https://experiencedubrovnik.com/dogadanja/10437-the-sound-of-80s-90s-by-vego-miro",
+      "start": "2026-12-25",
+      "end": "2026-12-26",
+      "category": "Ostala događanja",
+      "venue": "Club Lazareti Dubrovnik",
       "free": false,
       "price": null,
       "currency": "EUR",
       "cancelled": false,
       "ongoing": false,
-      "summary": "Izložbe, Umjetnička galerija Dubrovnik, 24.12. u 09:00."
-    },
-    {
-      "title": "Christmas Eve at Lucia – Dani bakalara, kolende & DJ BOZZO",
-      "url": "https://experiencedubrovnik.com/dogadanja/8600-christmas-eve-at-lucia-dani-bakalara-i-kolende",
-      "start": "2026-12-24T10:00:00+01:00",
-      "end": "2026-12-24",
-      "category": "Gastronomija",
-      "venue": "Heritage Hotel Lucia",
-      "free": false,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Gastronomija, Heritage Hotel Lucia, 24.12. u 10:00."
-    },
-    {
-      "title": "Dani bakalara",
-      "url": "https://experiencedubrovnik.com/dogadanja/8315-dani-bakalara",
-      "start": "2026-12-18",
-      "end": "2026-12-24",
-      "category": "Gastronomija",
-      "venue": "Dubrovnik",
-      "free": false,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": true,
-      "summary": "Gastronomija, Dubrovnik, 18.12."
+      "summary": "Ostala događanja, Club Lazareti Dubrovnik, 25.12."
     },
     {
       "title": "Advent na Vojnoviću",
@@ -390,20 +362,6 @@
       "summary": "Izložbe, Dom Marina Držića, 10.12. u 19:00."
     },
     {
-      "title": "REVEL EVE PARTY | 24.12.2026.",
-      "url": "https://experiencedubrovnik.com/dogadanja/8517-revel-eve-party-24122026",
-      "start": "2026-12-24T22:30:00+01:00",
-      "end": "2026-12-24T05:30:00+01:00",
-      "category": "Ostala događanja",
-      "venue": "Culture Club Revelin",
-      "free": false,
-      "price": 20,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Ostala događanja, Culture Club Revelin, 24.12. u 22:30."
-    },
-    {
       "title": "BADNJAK U LAZARETIMA ZOOKEY i FOX",
       "url": "https://experiencedubrovnik.com/dogadanja/10438-badnjak-u-lazaretima-zookey-i-fox",
       "start": "2026-12-24T23:00:00+01:00",
@@ -414,50 +372,8 @@
       "price": null,
       "currency": "EUR",
       "cancelled": false,
-      "ongoing": false,
+      "ongoing": true,
       "summary": "Ostala događanja, Club Lazareti Dubrovnik, 24.12. u 23:00."
-    },
-    {
-      "title": "BADNJAK U LAZARETIMA ZOOKEY i FOX",
-      "url": "https://experiencedubrovnik.com/dogadanja/10438-badnjak-u-lazaretima-zookey-i-fox",
-      "start": "2026-12-24T23:00:00+01:00",
-      "end": "2026-12-25",
-      "category": "Ostala događanja",
-      "venue": "Club Lazareti Dubrovnik",
-      "free": false,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Ostala događanja, Club Lazareti Dubrovnik, 24.12. u 23:00."
-    },
-    {
-      "title": "The sound of ‘80s & ‘90s by Vego & Miro",
-      "url": "https://experiencedubrovnik.com/dogadanja/10437-the-sound-of-80s-90s-by-vego-miro",
-      "start": "2026-12-25",
-      "end": "2026-12-26",
-      "category": "Ostala događanja",
-      "venue": "Club Lazareti Dubrovnik",
-      "free": false,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Ostala događanja, Club Lazareti Dubrovnik, 25.12."
-    },
-    {
-      "title": "The sound of ‘80s & ‘90s by Vego & Miro",
-      "url": "https://experiencedubrovnik.com/dogadanja/10437-the-sound-of-80s-90s-by-vego-miro",
-      "start": "2026-12-25",
-      "end": "2026-12-26",
-      "category": "Ostala događanja",
-      "venue": "Club Lazareti Dubrovnik",
-      "free": false,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Ostala događanja, Club Lazareti Dubrovnik, 25.12."
     },
     {
       "title": "BOŽIĆNI KAZIN / 25.12.",
@@ -780,13 +696,97 @@
       "cancelled": false,
       "ongoing": false,
       "summary": "Izložbe, Umjetnička galerija Dubrovnik, 30.12. u 09:00."
+    },
+    {
+      "title": "Jelena Rozga",
+      "url": "https://experiencedubrovnik.com/dogadanja/8407-jelena-rozga",
+      "start": "2026-12-30T20:00:00+01:00",
+      "end": "2026-12-30",
+      "category": "Koncerti",
+      "venue": "Stradun",
+      "free": false,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Koncerti, Stradun, 30.12. u 20:00."
+    },
+    {
+      "title": "SAŠA MATIĆ 30.12.2026. @ CULTURE CLUB REVELIN",
+      "url": "https://experiencedubrovnik.com/dogadanja/8515-sasa-matic-30122026-at-culture-club-revelin",
+      "start": "2026-12-30T22:30:00+01:00",
+      "end": "2026-12-30T05:30:00+01:00",
+      "category": "Koncerti",
+      "venue": "Culture Club Revelin",
+      "free": false,
+      "price": 20,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Koncerti, Culture Club Revelin, 30.12. u 22:30."
+    },
+    {
+      "title": "Vilina špilja iznad izvora Omble – svetište, stanište i mjesto pokopavanja",
+      "url": "https://experiencedubrovnik.com/dogadanja/9504-vilina-spilja-iznad-izvora-omble-svetiste-staniste-i-mjesto-pokopavanja-20261231-ZSXd",
+      "start": "2026-12-31T09:00:00+01:00",
+      "end": "2026-12-31T16:00:00+01:00",
+      "category": "Izložbe",
+      "venue": "Knežev dvor",
+      "free": false,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Izložbe, Knežev dvor, 31.12. u 09:00."
+    },
+    {
+      "title": "NEVENKA ĐORĐEVIĆ-TOMAŠEVIĆ (1899. - 1975.): DONIRANE SLIKE",
+      "url": "https://experiencedubrovnik.com/dogadanja/10060-nevenka-dordevic-tomasevic-1899-1975-donirane-slike-20261231-tzkn",
+      "start": "2026-12-31T09:00:00+01:00",
+      "end": "2026-12-31T20:00:00+01:00",
+      "category": "Izložbe",
+      "venue": "Galerija Dulčić Masle Pulitika",
+      "free": false,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Izložbe, Galerija Dulčić Masle Pulitika, 31.12. u 09:00."
+    },
+    {
+      "title": "ROMANA MILUTIN FABRIS: RETROSPEKTIVNA IZLOŽBA",
+      "url": "https://experiencedubrovnik.com/dogadanja/10376-romana-milutin-fabris-retrospektivna-izlozba-20261231-krUz",
+      "start": "2026-12-31T09:00:00+01:00",
+      "end": "2026-12-31T20:00:00+01:00",
+      "category": "Izložbe",
+      "venue": "Umjetnička galerija Dubrovnik",
+      "free": false,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Izložbe, Umjetnička galerija Dubrovnik, 31.12. u 09:00."
+    },
+    {
+      "title": "Dječji doček Nove godine Minea",
+      "url": "https://experiencedubrovnik.com/dogadanja/8408-djecji-docek-nove-godine-minea",
+      "start": "2026-12-31T11:00:00+01:00",
+      "end": "2026-12-31",
+      "category": "Koncerti",
+      "venue": "Stradun",
+      "free": false,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Koncerti, Stradun, 31.12. u 11:00."
     }
   ],
   "counts": {
     "total": 24,
-    "today": 24,
+    "today": 0,
     "events": 40,
-    "eventsToday": 15
+    "eventsToday": 13
   },
   "sources": [
     {
@@ -806,7 +806,7 @@
       "home": "https://dubrovnikdanas.com/kalendar-dogadanja-dubrovnik/",
       "ok": true,
       "count": 40,
-      "note": "76 u kalendaru, 40 od danas nadalje"
+      "note": "73 u kalendaru, 40 od danas nadalje"
     }
   ]
 }
