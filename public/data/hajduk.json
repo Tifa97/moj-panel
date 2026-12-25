@@ -1,8 +1,17 @@
 {
-  "generatedAt": "2026-12-25T16:19:37.369Z",
+  "generatedAt": "2026-12-25T21:27:34.557Z",
   "live": false,
   "club": "HNK Hajduk Split",
   "news": [
+    {
+      "title": "Najdraži gol Frane Matošića: Hajduk se revanširao Britancima jedan dan nakon Božića",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/najdrazi-gol-frane-matosica-hajduk-se-revansirao-britancima-jedan-dan-nakon-bozica-1597502",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-25T20:18:00.000Z",
+      "summary": "Dan poslije Božića, 26. prosinca 1944. godine odigrao se poseban nogometni susret na Starom placu. Hajduk je ugostio u revanš utakmici momčad Britanske armije, HŠK…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/25/16870194.jpg"
+    },
     {
       "title": "Ovakav cirkus ne zaslužuju ni Hajduk ni Livaja! Dosta više, ako ne možete više zajedno, barem se raziđite u miru",
       "link": "https://slobodnadalmacija.hr/sport/hajduk/ovakav-cirkus-ne-zasluzuju-ni-hajduk-ni-livaja-dosta-vise-ako-ne-mozete-vise-zajedno-barem-se-razidite-u-miru-1597457",
@@ -173,15 +182,6 @@
       "publishedAt": "2026-12-23T07:18:00.000Z",
       "summary": "Marko Livaja godinama je najbolji igrač Hajduka, a ove sezone izgubio je status prvotimca. Zadnji službeni nastup za Bijele upisao je 5. studenoga, kada je protiv…",
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/23/33015627.jpg"
-    },
-    {
-      "title": "Nekadašnji veznjak Hajduka optmističan uoči nove sezone u Gremiju, što od njega u igri traži trener",
-      "link": "https://slobodnadalmacija.hr/sport/domaci-nogomet/nekadasnji-veznjak-hajduka-optmistican-uoci-nove-sezone-u-gremiju-sto-od-njega-u-igri-trazi-trener-1597103",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-22T22:28:51.000Z",
-      "summary": "Hrvatski vezni nogometaš Filip Krovinović otputovao je u Hrvatsku na odmor, a prije odlaska razgovarao je s brazilskim portalom ge.globo o prva četiri mjeseca u Gremiju…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/22/32961164.jpg"
     }
   ],
   "nextMatch": {
