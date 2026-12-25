@@ -1,8 +1,26 @@
 {
-  "generatedAt": "2026-12-25T01:35:35.486Z",
+  "generatedAt": "2026-12-25T08:43:18.442Z",
   "live": false,
   "club": "HNK Hajduk Split",
   "news": [
+    {
+      "title": "Hajdukov dragulj sve traženiji, mogao bi donijeti veliku zaradu. Zna se što je Graf rekao",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/hajdukov-dragulj-sve-trazeniji-mogao-bi-donijeti-veliku-zaradu-zna-se-sto-je-graf-rekao-1597421",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-25T08:22:00.000Z",
+      "summary": "Šimun Hrgović profilirao se kao jedan od najvažnijih mladih igrača Hajduka te bi mogao biti jedan od sljedećih velikih izlaznih transfera splitskog kluba. Njegova…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/25/33016699.jpg"
+    },
+    {
+      "title": "Velik je interes za bivšeg hajdukovca. Bio bi to dobar posao, i bez odštete",
+      "link": "https://slobodnadalmacija.hr/sport/strani-nogomet/velik-je-interes-za-bivseg-hajdukovca-bio-bi-to-dobar-posao-i-bez-odstete-1597412",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-25T07:17:00.000Z",
+      "summary": "Kako javlja novinar Sky Sportsa Lyall Thomas, hrvatski reprezentativac Josip Juranović mogao bi u siječnju napustiti Union Berlin. Kako navodi, njemački klub spreman ga…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/25/27417734.jpg"
+    },
     {
       "title": "Vejić nahvalio mladog hajdukovca na posudbi: ‘Zaslužio je da se vrati. Da je ovo napravio Modrić...‘",
       "link": "https://slobodnadalmacija.hr/sport/domaci-nogomet/vejic-nahvalio-mladog-hajdukovca-na-posudbi-zasluzio-je-da-se-vrati-da-je-ovo-napravio-modric-1597397",
@@ -164,24 +182,6 @@
       "publishedAt": "2026-12-22T20:17:13.000Z",
       "summary": "Hajdukov je veliki problem infrastruktura, stvari su se počeli odmicati od \"mrtve točke\", rade se planovi na zgradnju Kampa, a otvorena je priča stadiona. Hajdukov je…",
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/22/33057493.jpg"
-    },
-    {
-      "title": "Hajduk ne treba zamjenu za Šotičeka, logičnije je talentu otvoriti vrata. Treba prestati ‘bacati‘ stotine tisuće eura",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/hajduk-ne-treba-zamjenu-za-soticeka-logicnije-je-talentu-otvoriti-vrata-treba-prestati-bacati-stotine-tisuce-eura-1597075",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-22T19:35:00.000Z",
-      "summary": "Alarmantan pad Hajduka u finišu polusezone, koji je dijelom pokvario dojam inače u globalu uspješne jeseni, stigao je po svemu sudeći kao produkt spleta okolnosti. Na…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/22/33054137.jpg"
-    },
-    {
-      "title": "Ljubo Pavasović Visković otkrio detalje ugovora koji je ponuđen Livaji: ‘Imam ogroman problem s njegovim agentom‘",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/ljubo-pavasovic-viskovic-otkrio-detalje-ugovora-koji-je-ponuden-livaji-imam-ogroman-problem-s-njegovim-agentom-1597073",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-22T19:09:00.000Z",
-      "summary": "Ugovor Marka Livaje, odnosno pitanje njegova produljenja, trenutačno je tema oko koje se lome koplja hajdučke javnosti. Livaja je ušao u posljednjih šest mjeseci…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/22/33057485.jpg"
     }
   ],
   "nextMatch": {
@@ -1014,7 +1014,7 @@
       "name": "hajduk.hr",
       "home": "https://hajduk.hr",
       "ok": true,
-      "count": 35
+      "count": 0
     },
     {
       "name": "Slobodna Dalmacija",
@@ -1026,20 +1026,23 @@
     {
       "name": "hajduk.hr/raspored",
       "home": "https://hajduk.hr/utakmice",
-      "ok": true,
-      "count": 19
+      "ok": false,
+      "count": 0,
+      "error": "GET https://hajduk.hr/json/ova_sezona/raspored.json failed: HTTP 403 Forbidden"
     },
     {
       "name": "hajduk.hr/poredak",
       "home": "https://hajduk.hr/utakmice",
-      "ok": true,
-      "count": 10
+      "ok": false,
+      "count": 0,
+      "error": "GET https://hajduk.hr/json/ova_sezona/prvenstvo_poredak.json failed: HTTP 403 Forbidden"
     },
     {
       "name": "hajduk.hr/strijelci",
       "home": "https://hajduk.hr/utakmice",
-      "ok": true,
-      "count": 22
+      "ok": false,
+      "count": 0,
+      "error": "GET https://hajduk.hr/json/ova_sezona/sve_utakmice.json failed: HTTP 403 Forbidden"
     }
   ]
 }
