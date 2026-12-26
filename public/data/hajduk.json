@@ -1,8 +1,17 @@
 {
-  "generatedAt": "2026-12-26T08:18:43.086Z",
+  "generatedAt": "2026-12-26T15:07:08.752Z",
   "live": false,
   "club": "HNK Hajduk Split",
   "news": [
+    {
+      "title": "Kustić otkrio planove za iduću godinu, dotaknuo se i Poljuda: ‘Dinamo i Hajduk apsolutno zaslužuju nove stadione‘",
+      "link": "https://slobodnadalmacija.hr/sport/domaci-nogomet/kustic-otkrio-planove-za-iducu-godinu-dotaknuo-se-i-poljuda-dinamo-i-hajduk-apsolutno-zasluzuju-nove-stadione-1597550",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-26T10:15:51.000Z",
+      "summary": "Predsjednik Hrvatskog nogometnog saveza Marijan Kustić gostovao je u HRT-ovim Sportskim minutama, gdje je govorio o stanju hrvatskog nogometa, infrastrukturnim…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/26/32141500.jpg"
+    },
     {
       "title": "Najdraži gol Frane Matošića: Hajduk se revanširao Britancima jedan dan nakon Božića",
       "link": "https://slobodnadalmacija.hr/sport/hajduk/najdrazi-gol-frane-matosica-hajduk-se-revansirao-britancima-jedan-dan-nakon-bozica-1597502",
@@ -173,15 +182,6 @@
       "publishedAt": "2026-12-23T12:22:00.000Z",
       "summary": "Kada je u ljeto 2023. godine nogometaš Leon Dajaku stigao na Poljud i potpisao za Hajduk, s njim je u Split došla i njegova tadašnja djevojka Leonie June. Iako je…",
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/23/33059808.png"
-    },
-    {
-      "title": "Većina se slaže: ‘Da, pustite Livaju na miru napokon‘",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/vecina-se-slaze-da-pustite-livaju-na-miru-napokon-1597121",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-23T07:18:00.000Z",
-      "summary": "Marko Livaja godinama je najbolji igrač Hajduka, a ove sezone izgubio je status prvotimca. Zadnji službeni nastup za Bijele upisao je 5. studenoga, kada je protiv…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/23/33015627.jpg"
     }
   ],
   "nextMatch": {
@@ -1014,7 +1014,7 @@
       "name": "hajduk.hr",
       "home": "https://hajduk.hr",
       "ok": true,
-      "count": 35
+      "count": 0
     },
     {
       "name": "Slobodna Dalmacija",
@@ -1026,20 +1026,23 @@
     {
       "name": "hajduk.hr/raspored",
       "home": "https://hajduk.hr/utakmice",
-      "ok": true,
-      "count": 19
+      "ok": false,
+      "count": 0,
+      "error": "GET https://hajduk.hr/json/ova_sezona/raspored.json failed: HTTP 403 Forbidden"
     },
     {
       "name": "hajduk.hr/poredak",
       "home": "https://hajduk.hr/utakmice",
-      "ok": true,
-      "count": 10
+      "ok": false,
+      "count": 0,
+      "error": "GET https://hajduk.hr/json/ova_sezona/prvenstvo_poredak.json failed: HTTP 403 Forbidden"
     },
     {
       "name": "hajduk.hr/strijelci",
       "home": "https://hajduk.hr/utakmice",
-      "ok": true,
-      "count": 22
+      "ok": false,
+      "count": 0,
+      "error": "GET https://hajduk.hr/json/ova_sezona/sve_utakmice.json failed: HTTP 403 Forbidden"
     }
   ]
 }
