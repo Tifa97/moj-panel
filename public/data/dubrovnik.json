@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T21:27:34.557Z",
+  "generatedAt": "2026-12-26T01:34:31.986Z",
   "live": false,
   "city": "Dubrovnik",
   "items": [
@@ -222,18 +222,18 @@
   ],
   "events": [
     {
-      "title": "The sound of ‘80s & ‘90s by Vego & Miro",
-      "url": "https://experiencedubrovnik.com/dogadanja/10437-the-sound-of-80s-90s-by-vego-miro",
-      "start": "2026-12-25",
+      "title": "Moto mrazovi",
+      "url": "https://experiencedubrovnik.com/dogadanja/8713-moto-mrazovi",
+      "start": "2026-12-26",
       "end": "2026-12-26",
       "category": "Ostala događanja",
-      "venue": "Club Lazareti Dubrovnik",
+      "venue": "Stradun",
       "free": false,
       "price": null,
       "currency": "EUR",
       "cancelled": false,
       "ongoing": false,
-      "summary": "Ostala događanja, Club Lazareti Dubrovnik, 25.12."
+      "summary": "Ostala događanja, Stradun, 26.12."
     },
     {
       "title": "The sound of ‘80s & ‘90s by Vego & Miro",
@@ -246,7 +246,7 @@
       "price": null,
       "currency": "EUR",
       "cancelled": false,
-      "ongoing": false,
+      "ongoing": true,
       "summary": "Ostala događanja, Club Lazareti Dubrovnik, 25.12."
     },
     {
@@ -362,60 +362,18 @@
       "summary": "Izložbe, Dom Marina Držića, 10.12. u 19:00."
     },
     {
-      "title": "BADNJAK U LAZARETIMA ZOOKEY i FOX",
-      "url": "https://experiencedubrovnik.com/dogadanja/10438-badnjak-u-lazaretima-zookey-i-fox",
-      "start": "2026-12-24T23:00:00+01:00",
-      "end": "2026-12-25",
+      "title": "BOŽIĆNI KAZIN / 25.12.",
+      "url": "https://experiencedubrovnik.com/dogadanja/10440-bozicni-kazin",
+      "start": "2026-12-25T22:30:00+01:00",
+      "end": "2026-12-25T05:30:00+01:00",
       "category": "Ostala događanja",
-      "venue": "Club Lazareti Dubrovnik",
+      "venue": "Culture Club Revelin",
       "free": false,
-      "price": null,
+      "price": 20,
       "currency": "EUR",
       "cancelled": false,
       "ongoing": true,
-      "summary": "Ostala događanja, Club Lazareti Dubrovnik, 24.12. u 23:00."
-    },
-    {
-      "title": "BOŽIĆNI KAZIN / 25.12.",
-      "url": "https://experiencedubrovnik.com/dogadanja/10440-bozicni-kazin",
-      "start": "2026-12-25T22:30:00+01:00",
-      "end": "2026-12-25T05:30:00+01:00",
-      "category": "Ostala događanja",
-      "venue": "Culture Club Revelin",
-      "free": false,
-      "price": 20,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
       "summary": "Ostala događanja, Culture Club Revelin, 25.12. u 22:30."
-    },
-    {
-      "title": "BOŽIĆNI KAZIN / 25.12.",
-      "url": "https://experiencedubrovnik.com/dogadanja/10440-bozicni-kazin",
-      "start": "2026-12-25T22:30:00+01:00",
-      "end": "2026-12-25T05:30:00+01:00",
-      "category": "Ostala događanja",
-      "venue": "Culture Club Revelin",
-      "free": false,
-      "price": 20,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Ostala događanja, Culture Club Revelin, 25.12. u 22:30."
-    },
-    {
-      "title": "Moto mrazovi",
-      "url": "https://experiencedubrovnik.com/dogadanja/8713-moto-mrazovi",
-      "start": "2026-12-26",
-      "end": "2026-12-26",
-      "category": "Ostala događanja",
-      "venue": "Stradun",
-      "free": false,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Ostala događanja, Stradun, 26.12."
     },
     {
       "title": "Vilina špilja iznad izvora Omble – svetište, stanište i mjesto pokopavanja",
@@ -780,13 +738,55 @@
       "cancelled": false,
       "ongoing": false,
       "summary": "Koncerti, Stradun, 31.12. u 11:00."
+    },
+    {
+      "title": "NEW YEAR’S GALA",
+      "url": "https://experiencedubrovnik.com/dogadanja/8225-new-years-gala",
+      "start": "2026-12-31T18:00:00+01:00",
+      "end": "2026-12-31T19:30:00+01:00",
+      "category": "Koncerti",
+      "venue": "Kazalište Marina Držića",
+      "free": false,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Koncerti, Kazalište Marina Držića, 31.12. u 18:00."
+    },
+    {
+      "title": "DISCO FEVER - Doček Nove godine u Dubrovačkim Vrtovima Sunca",
+      "url": "https://experiencedubrovnik.com/dogadanja/8650-disco-fever-docek-nove-godine-u-dubrovackim-vrtovima-sunca",
+      "start": "2026-12-31T19:15:00+01:00",
+      "end": "2027-01-01",
+      "category": "Ostala događanja",
+      "venue": "Orašac",
+      "free": false,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Ostala događanja, Orašac, 31.12. u 19:15."
+    },
+    {
+      "title": "DISCO FEVER - Doček Nove godine u Dubrovačkim Vrtovima Sunca",
+      "url": "https://experiencedubrovnik.com/dogadanja/8650-disco-fever-docek-nove-godine-u-dubrovackim-vrtovima-sunca",
+      "start": "2026-12-31T19:15:00+01:00",
+      "end": "2027-01-01",
+      "category": "Ostala događanja",
+      "venue": "Orašac",
+      "free": false,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Ostala događanja, Orašac, 31.12. u 19:15."
     }
   ],
   "counts": {
     "total": 24,
-    "today": 23,
+    "today": 0,
     "events": 40,
-    "eventsToday": 13
+    "eventsToday": 15
   },
   "sources": [
     {
@@ -806,7 +806,7 @@
       "home": "https://dubrovnikdanas.com/kalendar-dogadanja-dubrovnik/",
       "ok": true,
       "count": 40,
-      "note": "73 u kalendaru, 40 od danas nadalje"
+      "note": "74 u kalendaru, 40 od danas nadalje"
     }
   ]
 }
