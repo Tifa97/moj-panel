@@ -1,8 +1,26 @@
 {
-  "generatedAt": "2026-12-27T02:46:21.359Z",
+  "generatedAt": "2026-12-27T09:54:56.874Z",
   "live": false,
   "club": "HNK Hajduk Split",
   "news": [
+    {
+      "title": "Bivši hajdukovac oprostio se od suigrača: ‘Počivaj u miru, brate moj‘",
+      "link": "https://slobodnadalmacija.hr/sport/strani-nogomet/bivsi-hajdukovac-oprostio-se-od-suigraca-pocivaj-u-miru-brate-moj-1597684",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-27T09:28:00.000Z",
+      "summary": "Nigerijski nogometaš Godfrey Bitok Stephen preminuo je u 27. godini nakon što se srušio tijekom treninga u rodnom Josu. Unatoč brzoj reakciji suigrača i prijevozu u…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/27/33068483.jpg"
+    },
+    {
+      "title": "Hajduk pronašao vratara za budućnost? Evo zašto bi mogao biti pun pogodak: ‘Ne čudi me što ga žele‘",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/hajduk-pronasao-vratara-za-buducnost-evo-zasto-bi-mogao-biti-pun-pogodak-ne-cudi-me-sto-ga-zele-1597661",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-27T07:11:00.000Z",
+      "summary": "Tek treba vidjeti hoće li se što ozbiljnije dogoditi na liniji Hajduka i Jake Zrneca, ali činjenica je da je on prvo ime koje se konkretno povezuje s Bijelima ove zime…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/27/33068307.jpg"
+    },
     {
       "title": "Srbi se opet sprdaju s Hajdukom, predsjednikom Bilićem, pardon Babićem, a ‘Bijeli‘ osvojili sedam bodova više od Srbije",
       "link": "https://slobodnadalmacija.hr/sport/hajduk/srbi-se-opet-sprdaju-s-hajdukom-predsjednikom-bilicem-pardon-babicem-a-bijeli-osvojili-sedam-bodova-vise-od-srbije-1597631",
@@ -164,24 +182,6 @@
       "publishedAt": "2026-12-23T17:59:00.000Z",
       "summary": "Hajdukov veznjak Alberto Del Moral oglasio se snažnom porukom na Instagramu: We wanted to end the year on a better note, but we look ahead with confidence and ambition…",
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/23/32823753.jpg"
-    },
-    {
-      "title": "Brajković posjetio Šotičeka u bolnici, fotografija dvojice hajdukovaca ima posebnu simboliku",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/brajkovic-posjetio-soticeka-u-bolnici-fotografija-dvojice-hajdukovaca-ima-posebnu-simboliku-1597219",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-23T15:05:00.000Z",
-      "summary": "Roko Brajković pružio je podršku Marinu Šotičeku, koji se oporavlja od teške ozljede koljena. Hajdukov 21-godišnjak posjetio je godinu dana starijeg suigrača u bolnici…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/23/33060216.png"
-    },
-    {
-      "title": "Zaleđeni teren odgodio utakmicu Hajduka, sada je poznato kada će se odigrati",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/zaledeni-teren-odgodio-utakmicu-hajduka-sada-je-poznato-kada-ce-se-odigrati-1597203",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-23T13:20:00.000Z",
-      "summary": "Hrvatski nogometni savez odredio je datume kada će se odigrati odgođene utakmice 16. kola HNL-a Rudeš – Istra 1961 i Slaven Belupo – Hajduk koje su trebale biti odigrane…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/23/32943915.jpg"
     }
   ],
   "nextMatch": {
@@ -1014,35 +1014,32 @@
       "name": "hajduk.hr",
       "home": "https://hajduk.hr",
       "ok": true,
-      "count": 0
+      "count": 35
     },
     {
       "name": "Slobodna Dalmacija",
       "home": "https://www.slobodnadalmacija.hr",
       "ok": true,
-      "count": 1,
-      "note": "1 od 50 članaka spominje Hajduk"
+      "count": 2,
+      "note": "2 od 50 članaka spominje Hajduk"
     },
     {
       "name": "hajduk.hr/raspored",
       "home": "https://hajduk.hr/utakmice",
-      "ok": false,
-      "count": 0,
-      "error": "GET https://hajduk.hr/json/ova_sezona/raspored.json failed: HTTP 403 Forbidden"
+      "ok": true,
+      "count": 19
     },
     {
       "name": "hajduk.hr/poredak",
       "home": "https://hajduk.hr/utakmice",
-      "ok": false,
-      "count": 0,
-      "error": "GET https://hajduk.hr/json/ova_sezona/prvenstvo_poredak.json failed: HTTP 403 Forbidden"
+      "ok": true,
+      "count": 10
     },
     {
       "name": "hajduk.hr/strijelci",
       "home": "https://hajduk.hr/utakmice",
-      "ok": false,
-      "count": 0,
-      "error": "GET https://hajduk.hr/json/ova_sezona/sve_utakmice.json failed: HTTP 403 Forbidden"
+      "ok": true,
+      "count": 22
     }
   ]
 }
