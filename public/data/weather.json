@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T23:26:36.268Z",
+  "generatedAt": "2026-12-27T02:46:21.359Z",
   "live": false,
   "places": [
     {
@@ -12,13 +12,13 @@
         "wind": "km/h"
       },
       "current": {
-        "time": "2026-12-27T00:15",
-        "temp": 11,
+        "time": "2026-12-27T03:45",
+        "temp": 10,
         "feelsLike": 7,
-        "humidity": 43,
+        "humidity": 47,
         "code": 0,
-        "wind": 10,
-        "windDir": 31,
+        "wind": 8,
+        "windDir": 35,
         "isDay": false,
         "precipitation": 0
       },
@@ -30,7 +30,7 @@
           "min": 9,
           "precipProb": 0,
           "precipSum": 0,
-          "windMax": 10,
+          "windMax": 11,
           "sunrise": "2026-12-27T07:16",
           "sunset": "2026-12-27T16:20"
         },
@@ -41,7 +41,7 @@
           "min": 10,
           "precipProb": 0,
           "precipSum": 0,
-          "windMax": 7,
+          "windMax": 6,
           "sunrise": "2026-12-28T07:16",
           "sunset": "2026-12-28T16:21"
         },
@@ -122,7 +122,7 @@
         },
         {
           "time": "2026-12-27T03:00",
-          "temp": 10,
+          "temp": 11,
           "code": 0,
           "precipProb": 0
         },
@@ -146,7 +146,7 @@
         },
         {
           "time": "2026-12-27T07:00",
-          "temp": 9,
+          "temp": 10,
           "code": 0,
           "precipProb": 0
         },
@@ -176,7 +176,7 @@
         },
         {
           "time": "2026-12-27T12:00",
-          "temp": 12,
+          "temp": 13,
           "code": 1,
           "precipProb": 0
         },
@@ -201,19 +201,19 @@
         {
           "time": "2026-12-27T16:00",
           "temp": 12,
-          "code": 0,
+          "code": 1,
           "precipProb": 0
         },
         {
           "time": "2026-12-27T17:00",
           "temp": 12,
-          "code": 0,
+          "code": 3,
           "precipProb": 0
         },
         {
           "time": "2026-12-27T18:00",
           "temp": 11,
-          "code": 2,
+          "code": 3,
           "precipProb": 0
         },
         {
@@ -249,7 +249,7 @@
         {
           "time": "2026-12-28T00:00",
           "temp": 10,
-          "code": 3,
+          "code": 2,
           "precipProb": 0
         },
         {
@@ -261,7 +261,7 @@
         {
           "time": "2026-12-28T02:00",
           "temp": 10,
-          "code": 2,
+          "code": 3,
           "precipProb": 0
         },
         {
@@ -1122,25 +1122,25 @@
         "wind": "km/h"
       },
       "current": {
-        "time": "2026-12-27T00:15",
+        "time": "2026-12-27T03:45",
         "temp": 5,
-        "feelsLike": 4,
-        "humidity": 89,
+        "feelsLike": 3,
+        "humidity": 94,
         "code": 3,
         "wind": 3,
-        "windDir": 247,
+        "windDir": 234,
         "isDay": false,
         "precipitation": 0
       },
       "days": [
         {
           "date": "2026-12-27",
-          "code": 3,
+          "code": 45,
           "max": 7,
-          "min": 4,
+          "min": 5,
           "precipProb": 5,
           "precipSum": 0,
-          "windMax": 5,
+          "windMax": 6,
           "sunrise": "2026-12-27T07:36",
           "sunset": "2026-12-27T16:17"
         },
@@ -1151,7 +1151,7 @@
           "min": 3,
           "precipProb": 5,
           "precipSum": 0,
-          "windMax": 11,
+          "windMax": 9,
           "sunrise": "2026-12-28T07:36",
           "sunset": "2026-12-28T16:18"
         },
@@ -1214,7 +1214,7 @@
       "hours": [
         {
           "time": "2026-12-27T00:00",
-          "temp": 6,
+          "temp": 5,
           "code": 2,
           "precipProb": 0
         },
@@ -1226,14 +1226,14 @@
         },
         {
           "time": "2026-12-27T02:00",
-          "temp": 5,
+          "temp": 6,
           "code": 3,
           "precipProb": 0
         },
         {
           "time": "2026-12-27T03:00",
           "temp": 5,
-          "code": 3,
+          "code": 45,
           "precipProb": 0
         },
         {
@@ -1245,54 +1245,54 @@
         {
           "time": "2026-12-27T05:00",
           "temp": 5,
-          "code": 2,
+          "code": 3,
           "precipProb": 0
         },
         {
           "time": "2026-12-27T06:00",
-          "temp": 4,
-          "code": 2,
+          "temp": 5,
+          "code": 3,
           "precipProb": 0
         },
         {
           "time": "2026-12-27T07:00",
-          "temp": 4,
+          "temp": 5,
           "code": 3,
           "precipProb": 0
         },
         {
           "time": "2026-12-27T08:00",
-          "temp": 4,
+          "temp": 5,
           "code": 2,
           "precipProb": 0
         },
         {
           "time": "2026-12-27T09:00",
-          "temp": 4,
-          "code": 2,
+          "temp": 5,
+          "code": 3,
           "precipProb": 0
         },
         {
           "time": "2026-12-27T10:00",
-          "temp": 4,
-          "code": 2,
+          "temp": 5,
+          "code": 3,
           "precipProb": 0
         },
         {
           "time": "2026-12-27T11:00",
-          "temp": 5,
+          "temp": 6,
           "code": 2,
           "precipProb": 0
         },
         {
           "time": "2026-12-27T12:00",
           "temp": 6,
-          "code": 2,
+          "code": 3,
           "precipProb": 0
         },
         {
           "time": "2026-12-27T13:00",
-          "temp": 6,
+          "temp": 7,
           "code": 3,
           "precipProb": 0
         },
@@ -1316,13 +1316,13 @@
         },
         {
           "time": "2026-12-27T17:00",
-          "temp": 6,
+          "temp": 7,
           "code": 3,
           "precipProb": 0
         },
         {
           "time": "2026-12-27T18:00",
-          "temp": 6,
+          "temp": 7,
           "code": 3,
           "precipProb": 3
         },
@@ -1358,31 +1358,31 @@
         },
         {
           "time": "2026-12-28T00:00",
-          "temp": 5,
+          "temp": 6,
           "code": 3,
           "precipProb": 0
         },
         {
           "time": "2026-12-28T01:00",
-          "temp": 5,
+          "temp": 6,
           "code": 3,
           "precipProb": 0
         },
         {
           "time": "2026-12-28T02:00",
-          "temp": 5,
+          "temp": 6,
           "code": 3,
           "precipProb": 0
         },
         {
           "time": "2026-12-28T03:00",
-          "temp": 4,
+          "temp": 5,
           "code": 3,
           "precipProb": 0
         },
         {
           "time": "2026-12-28T04:00",
-          "temp": 4,
+          "temp": 5,
           "code": 3,
           "precipProb": 0
         },
@@ -1395,37 +1395,37 @@
         {
           "time": "2026-12-28T06:00",
           "temp": 4,
-          "code": 3,
+          "code": 2,
           "precipProb": 0
         },
         {
           "time": "2026-12-28T07:00",
           "temp": 3,
-          "code": 2,
+          "code": 1,
           "precipProb": 0
         },
         {
           "time": "2026-12-28T08:00",
           "temp": 3,
-          "code": 1,
+          "code": 2,
           "precipProb": 0
         },
         {
           "time": "2026-12-28T09:00",
           "temp": 4,
-          "code": 1,
+          "code": 2,
           "precipProb": 0
         },
         {
           "time": "2026-12-28T10:00",
-          "temp": 5,
-          "code": 1,
+          "temp": 4,
+          "code": 2,
           "precipProb": 0
         },
         {
           "time": "2026-12-28T11:00",
           "temp": 6,
-          "code": 1,
+          "code": 2,
           "precipProb": 0
         },
         {
@@ -1436,19 +1436,19 @@
         },
         {
           "time": "2026-12-28T13:00",
-          "temp": 8,
+          "temp": 7,
           "code": 2,
           "precipProb": 0
         },
         {
           "time": "2026-12-28T14:00",
-          "temp": 9,
-          "code": 2,
+          "temp": 8,
+          "code": 3,
           "precipProb": 0
         },
         {
           "time": "2026-12-28T15:00",
-          "temp": 9,
+          "temp": 8,
           "code": 2,
           "precipProb": 0
         },
@@ -1460,49 +1460,49 @@
         },
         {
           "time": "2026-12-28T17:00",
-          "temp": 7,
-          "code": 1,
+          "temp": 9,
+          "code": 3,
           "precipProb": 0
         },
         {
           "time": "2026-12-28T18:00",
-          "temp": 6,
-          "code": 1,
+          "temp": 9,
+          "code": 3,
           "precipProb": 3
         },
         {
           "time": "2026-12-28T19:00",
-          "temp": 6,
-          "code": 2,
+          "temp": 9,
+          "code": 3,
           "precipProb": 5
         },
         {
           "time": "2026-12-28T20:00",
-          "temp": 6,
-          "code": 2,
+          "temp": 8,
+          "code": 3,
           "precipProb": 5
         },
         {
           "time": "2026-12-28T21:00",
-          "temp": 6,
+          "temp": 8,
           "code": 3,
           "precipProb": 4
         },
         {
           "time": "2026-12-28T22:00",
-          "temp": 6,
+          "temp": 7,
           "code": 2,
           "precipProb": 3
         },
         {
           "time": "2026-12-28T23:00",
-          "temp": 5,
+          "temp": 6,
           "code": 2,
           "precipProb": 2
         },
         {
           "time": "2026-12-29T00:00",
-          "temp": 5,
+          "temp": 6,
           "code": 2,
           "precipProb": 1
         },
