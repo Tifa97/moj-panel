@@ -1,8 +1,26 @@
 {
-  "generatedAt": "2026-12-28T08:47:15.467Z",
+  "generatedAt": "2026-12-28T19:51:39.250Z",
   "live": false,
   "club": "HNK Hajduk Split",
   "news": [
+    {
+      "title": "Velika analiza hajdukovaca: dvojica stranaca oduševila su navijače, veliko ime je razočaralo, a jedan je prava enigma",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/velika-analiza-hajdukovaca-dvojica-stranaca-odusevila-su-navijace-veliko-ime-je-razocaralo-a-jedan-je-prava-enigma-1597946",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-28T19:30:00.000Z",
+      "summary": "Krajem sezone ili u ovom slučaju polusezone, običaj je podvući crtu i analizirati ono što je ostvareno. Tako je, gledajući ukupno od lipnja pa do kraja ove godine, iza…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/28/32943821.jpg"
+    },
+    {
+      "title": "Ivan Leko na rubu otkaza: predsjednik kluba upao u svlačionicu, održan i izvanredni sastanak",
+      "link": "https://slobodnadalmacija.hr/sport/strani-nogomet/ivan-leko-na-rubu-otkaza-predsjednik-kluba-upao-u-svlacionicu-odrzan-i-izvanredni-sastanak-1597923",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-28T15:52:00.000Z",
+      "summary": "Bivši trener Hajduka Ivan Leko doživio je novi kiks na klupi Club Bruggea. Njegova je momčad kod kuće ispustila prednost od dva pogotka protiv Charleroija. Belgijski…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/28/33016430.jpg"
+    },
     {
       "title": "Poznati trener ne dvoji: ‘Nema više povratka. Žao mi je Livaje...‘",
       "link": "https://slobodnadalmacija.hr/sport/hajduk/poznati-trener-ne-dvoji-nema-vise-povratka-zao-mi-je-livaje-1597814",
@@ -164,24 +182,6 @@
       "publishedAt": "2026-12-24T14:24:00.000Z",
       "summary": "Veznjak Hajduka Khalil Fayad provodi Badnjak u Sjedinjenim Američkim Državama. Na svom Instagramu Marokonac je objavio kako je u New Yorku. Podijelio je Fayad story iz…",
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/24/32930011.jpg"
-    },
-    {
-      "title": "Opet se ‘kuha‘? Hajduk ne odustaje od talenta iz regije, majka mu je bila europska prvakinja",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/opet-se-kuha-hajduk-ne-odustaje-od-talenta-iz-regije-majka-mu-je-bila-europska-prvakinja-1597358",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-24T13:50:00.000Z",
-      "summary": "Mladog slovenskog vratara Jaku Zrneca ponovno se dovodi u kontekst dolaska u Hajduk. Talentirani 20-godišnji čuvar mreže slovenskog Brinja Grosuplja i dalje je navodno…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/24/32999534.jpg"
-    },
-    {
-      "title": "Nije Marko Livaja jedini, ovo stvarno nije normalno. Je li najveći problem u igračima, menadžerima ili u klubovima?",
-      "link": "https://slobodnadalmacija.hr/sport/domaci-nogomet/nije-marko-livaja-jedini-ovo-stvarno-nije-normalno-je-li-najveci-problem-u-igracima-menadzerima-ili-u-klubovima-1597340",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-24T12:11:39.000Z",
-      "summary": "Slučaj statusa Marka Livaje (33) u Hajduku ponovno je dospio u fokus javnosti nakon intervjua sportskog direktora Bijelih Roberta Grafa te Skupštine kluba i istupa…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/24/23916395.jpg"
     }
   ],
   "nextMatch": {
@@ -1020,8 +1020,8 @@
       "name": "Slobodna Dalmacija",
       "home": "https://www.slobodnadalmacija.hr",
       "ok": true,
-      "count": 1,
-      "note": "1 od 50 članaka spominje Hajduk"
+      "count": 2,
+      "note": "2 od 50 članaka spominje Hajduk"
     },
     {
       "name": "hajduk.hr/raspored",
