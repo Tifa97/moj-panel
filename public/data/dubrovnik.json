@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T21:17:21.992Z",
+  "generatedAt": "2026-12-28T01:30:10.258Z",
   "live": false,
   "city": "Dubrovnik",
   "items": [
@@ -221,76 +221,6 @@
     }
   ],
   "events": [
-    {
-      "title": "Vilina špilja iznad izvora Omble – svetište, stanište i mjesto pokopavanja",
-      "url": "https://experiencedubrovnik.com/dogadanja/9501-vilina-spilja-iznad-izvora-omble-svetiste-staniste-i-mjesto-pokopavanja-20261227-2ffA",
-      "start": "2026-12-27T09:00:00+01:00",
-      "end": "2026-12-27T16:00:00+01:00",
-      "category": "Izložbe",
-      "venue": "Knežev dvor",
-      "free": false,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Izložbe, Knežev dvor, 27.12. u 09:00."
-    },
-    {
-      "title": "NEVENKA ĐORĐEVIĆ-TOMAŠEVIĆ (1899. - 1975.): DONIRANE SLIKE",
-      "url": "https://experiencedubrovnik.com/dogadanja/10057-nevenka-dordevic-tomasevic-1899-1975-donirane-slike-20261227-L0mg",
-      "start": "2026-12-27T09:00:00+01:00",
-      "end": "2026-12-27T20:00:00+01:00",
-      "category": "Izložbe",
-      "venue": "Galerija Dulčić Masle Pulitika",
-      "free": false,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Izložbe, Galerija Dulčić Masle Pulitika, 27.12. u 09:00."
-    },
-    {
-      "title": "ROMANA MILUTIN FABRIS: RETROSPEKTIVNA IZLOŽBA",
-      "url": "https://experiencedubrovnik.com/dogadanja/10372-romana-milutin-fabris-retrospektivna-izlozba-20261227-COha",
-      "start": "2026-12-27T09:00:00+01:00",
-      "end": "2026-12-27T20:00:00+01:00",
-      "category": "Izložbe",
-      "venue": "Umjetnička galerija Dubrovnik",
-      "free": false,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Izložbe, Umjetnička galerija Dubrovnik, 27.12. u 09:00."
-    },
-    {
-      "title": "BOŽIĆNI KONCERT",
-      "url": "https://experiencedubrovnik.com/dogadanja/9011-bozicni-koncert-2",
-      "start": "2026-12-27T20:00:00+01:00",
-      "end": "2026-12-27T21:00:00+01:00",
-      "category": "Koncerti",
-      "venue": "CRKVA MALE BRAĆE",
-      "free": false,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Koncerti, CRKVA MALE BRAĆE, 27.12. u 20:00."
-    },
-    {
-      "title": "Gipsy Kings featuring Tonino Baliardo",
-      "url": "https://experiencedubrovnik.com/dogadanja/8544-gipsy-kings-featuring-tonino-baliardo",
-      "start": "2026-12-27T21:00:00+01:00",
-      "end": "2026-12-27",
-      "category": "Koncerti",
-      "venue": "Stradun",
-      "free": false,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Koncerti, Stradun, 27.12. u 21:00."
-    },
     {
       "title": "Advent na Vojnoviću",
       "url": "https://experiencedubrovnik.com/dogadanja/8691-advent-na-vojnovicu",
@@ -780,13 +710,83 @@
       "cancelled": false,
       "ongoing": false,
       "summary": "Ostala događanja, Club Lazareti, 31.12. u 23:00."
+    },
+    {
+      "title": "Novogodišnji koncert uz kamenice i pjenušac",
+      "url": "https://experiencedubrovnik.com/dogadanja/9007-novogodisnji-koncert-uz-kamenice-i-pjenusac",
+      "start": "2027-01-01T12:00:00+01:00",
+      "end": "2027-01-01",
+      "category": "Koncerti",
+      "venue": "Stradun",
+      "free": false,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Koncerti, Stradun, 1.1. u 12:00."
+    },
+    {
+      "title": "Dražen Zečić",
+      "url": "https://experiencedubrovnik.com/dogadanja/8410-drazen-zecic",
+      "start": "2027-01-01T20:00:00+01:00",
+      "end": "2027-01-01",
+      "category": "Koncerti",
+      "venue": "Stradun",
+      "free": false,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Koncerti, Stradun, 1.1. u 20:00."
+    },
+    {
+      "title": "Vilina špilja iznad izvora Omble – svetište, stanište i mjesto pokopavanja",
+      "url": "https://experiencedubrovnik.com/dogadanja/9505-vilina-spilja-iznad-izvora-omble-svetiste-staniste-i-mjesto-pokopavanja-20270102-S7qd",
+      "start": "2027-01-02T09:00:00+01:00",
+      "end": "2027-01-02T16:00:00+01:00",
+      "category": "Izložbe",
+      "venue": "Knežev dvor",
+      "free": false,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Izložbe, Knežev dvor, 2.1. u 09:00."
+    },
+    {
+      "title": "NEVENKA ĐORĐEVIĆ-TOMAŠEVIĆ (1899. - 1975.): DONIRANE SLIKE",
+      "url": "https://experiencedubrovnik.com/dogadanja/10061-nevenka-dordevic-tomasevic-1899-1975-donirane-slike-20270102-rRyk",
+      "start": "2027-01-02T09:00:00+01:00",
+      "end": "2027-01-02T20:00:00+01:00",
+      "category": "Izložbe",
+      "venue": "Galerija Dulčić Masle Pulitika",
+      "free": false,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Izložbe, Galerija Dulčić Masle Pulitika, 2.1. u 09:00."
+    },
+    {
+      "title": "ROMANA MILUTIN FABRIS: RETROSPEKTIVNA IZLOŽBA",
+      "url": "https://experiencedubrovnik.com/dogadanja/10377-romana-milutin-fabris-retrospektivna-izlozba-20270102-LrnN",
+      "start": "2027-01-02T09:00:00+01:00",
+      "end": "2027-01-02T20:00:00+01:00",
+      "category": "Izložbe",
+      "venue": "Umjetnička galerija Dubrovnik",
+      "free": false,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Izložbe, Umjetnička galerija Dubrovnik, 2.1. u 09:00."
     }
   ],
   "counts": {
     "total": 24,
-    "today": 24,
+    "today": 0,
     "events": 40,
-    "eventsToday": 13
+    "eventsToday": 10
   },
   "sources": [
     {
@@ -806,7 +806,7 @@
       "home": "https://dubrovnikdanas.com/kalendar-dogadanja-dubrovnik/",
       "ok": true,
       "count": 40,
-      "note": "70 u kalendaru, 40 od danas nadalje"
+      "note": "65 u kalendaru, 40 od danas nadalje"
     }
   ]
 }
