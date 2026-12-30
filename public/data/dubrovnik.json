@@ -1,8 +1,35 @@
 {
-  "generatedAt": "2026-12-30T00:13:44.715Z",
+  "generatedAt": "2026-12-30T07:01:25.934Z",
   "live": false,
   "city": "Dubrovnik",
   "items": [
+    {
+      "title": "Crvena, bordo ili zlatna? Evo koje boje odabrati za doček 2027. i kako ih najbolje kombinirati",
+      "link": "https://dulist.hr/crvena-bordo-ili-zlatna-evo-koje-boje-odabrati-za-docek-2027-i-kako-ih-najbolje-kombinirati/1065744/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-12-30T06:47:00.000Z",
+      "summary": "Još samo nekoliko dana dijeli nas od najluđe noći u godini, a s njom dolazi i vječno pitanje – što odjenuti za doček? Hoće li izbor pasti na malu crnu haljinu, nešto svjetlucavo ili odvažnu…",
+      "image": ""
+    },
+    {
+      "title": "Od novih pravila do strožih kazni: Što se mijenja od 1. siječnja 2027.?",
+      "link": "https://www.dubrovniknet.hr/od-novih-pravila-do-strozih-kazni-sto-se-mijenja-od-1-sijecnja-2027/",
+      "source": "DubrovnikNet",
+      "sourceHome": "https://www.dubrovniknet.hr",
+      "publishedAt": "2026-12-30T06:46:39.000Z",
+      "summary": "Poziv Turističkih zajednica iznajmljivačima, obveznicima plaćanja turističke pristojbe da do kraja godine podmire eventualna dugovanja jer bi im se u suprotnom, automatizmom moglo ukinuti…",
+      "image": ""
+    },
+    {
+      "title": "Pješaci u Komolcu dobili sigurniju dionicu, završeni radovi na nogostupu",
+      "link": "https://dulist.hr/pjesaci-u-komolcu-dobili-sigurniju-dionicu-zavrseni-radovi-na-nogostupu/1066407/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2026-12-30T05:56:00.000Z",
+      "summary": "U naselju Komolac završeni su radovi na izvedbi nogostupa na zapadnoj strani nerazvrstane ceste koji se realiziraju u sklopu pobjedničkog projekta Participativnog budžetiranja iz 2025…",
+      "image": "https://cdn.dulist.hr/wp-content/uploads/2026/12/nogostup-komolac-1.jpg"
+    },
     {
       "title": "PBZ obavijestio klijente: OIB-i i e-mail adrese našli se u rukama neovlaštenih osoba",
       "link": "https://dulist.hr/pbz-obavijestio-klijente-oib-i-i-e-mail-adrese-nasli-se-u-rukama-neovlastenih-osoba/1066445/",
@@ -190,33 +217,6 @@
       "sourceHome": "https://dulist.hr",
       "publishedAt": "2026-12-29T14:32:00.000Z",
       "summary": "Svečani valceri, omiljene polke i najljepše operne arije obilježit će posljednje poslijepodne u 2026. godini u Dubrovniku. Dubrovački simfonijski orkestar prvi put organizira poseban…",
-      "image": ""
-    },
-    {
-      "title": "KAMENICE, PJENUŠAC I GLAZBA NA STRADUNU: Dubrovnik priprema tradicionalni novogodišnji koncert",
-      "link": "https://dulist.hr/kamenice-pjenusac-i-glazba-na-stradunu-dubrovnik-priprema-tradicionalni-novogodisnji-koncert/1066390/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-12-29T13:32:00.000Z",
-      "summary": "Dubrovnik će i prvi dan 2027. godine obilježiti u znaku glazbe, dobre atmosfere i tradicionalnih blagdanskih delicija. Na Stradunu će se u petak, 1. siječnja, održati tradicionalni…",
-      "image": "https://cdn.dulist.hr/wp-content/uploads/2026/12/plakat-kamenice-675x1200.jpg"
-    },
-    {
-      "title": "Dubrovnik stipendira 86 novih učenika i studenata: Za stipendije u 2027. godini osigurano 400 tisuća eura",
-      "link": "https://dulist.hr/dubrovnik-stipendira-86-novih-ucenika-i-studenata-za-stipendije-u-2027-godini-osigurano-400-tisuca-eura/1066383/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-12-29T12:49:00.000Z",
-      "summary": "Gradonačelnik Dubrovnika Mato Franković uručio je stipendije učenicima i studentima koji su ostvarili pravo na financijsku potporu za školsku i akademsku godinu 2026./2027. Ukupno je…",
-      "image": "https://cdn.dulist.hr/wp-content/uploads/2026/12/stipendije-1200x800.jpg"
-    },
-    {
-      "title": "U PODNE NA NOVU GODINU Koncert, kamenice i pjenušac na Stradunu",
-      "link": "https://www.dubrovniknet.hr/u-podne-na-novu-godinu-koncert-kamenice-i-pjenusac-na-stradunu/",
-      "source": "DubrovnikNet",
-      "sourceHome": "https://www.dubrovniknet.hr",
-      "publishedAt": "2026-12-29T12:26:50.000Z",
-      "summary": "Turistička zajednica grada Dubrovnika i ove godine organizira tradicionalni novogodišnji koncert na Stradunu, koji će se održati u petak, 1. siječnja 2027. godine, s početkom u 12 sati. Za…",
       "image": ""
     }
   ],
@@ -784,7 +784,7 @@
   ],
   "counts": {
     "total": 24,
-    "today": 0,
+    "today": 3,
     "events": 40,
     "eventsToday": 12
   },
