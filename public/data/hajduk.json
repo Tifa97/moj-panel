@@ -1,8 +1,26 @@
 {
-  "generatedAt": "2026-12-29T18:37:08.635Z",
+  "generatedAt": "2026-12-30T00:13:44.715Z",
   "live": false,
   "club": "HNK Hajduk Split",
   "news": [
+    {
+      "title": "Gdje će Splićani učiti kako voziti? Čak 15 autoškola osuđeno je na jedan parking za vježbu, što je s Poljudom?",
+      "link": "https://slobodnadalmacija.hr/split-i-zupanija/split/gdje-ce-splicani-uciti-kako-voziti-cak-15-autoskola-osudeno-je-na-jedan-parking-za-vjezbu-sto-je-s-poljudom-1598121",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-29T21:15:00.000Z",
+      "summary": "Petnaest autoškola uskoro bi na raspolaganju mogle imati samo jedno jedino prometno vježbalište u Splitu, a trenutačno se provode obuke za približno 3000 kandidata…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/28/33060010.jpg"
+    },
+    {
+      "title": "Vremeplov: Znate li gdje je Hajduk bio za Božić 1923. godine i gdje je dočekao Novu godinu?",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/vremeplov-znate-li-gdje-je-hajduk-bio-za-bozic-1923-godine-i-onda-sretnu-novu-godinu-iduce-godine-1598124",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-29T21:11:00.000Z",
+      "summary": "Znate li da gdje je Hajduk bio za Božić 1923. godine i onda Sretnu Novu godinu 1924... Gdje su nogometaši „bijeli” slavili blagdane prije više od stoljeća? Nije to…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/29/30886162.jpg"
+    },
     {
       "title": "Dobar posao: Hajduk dovodi ubojitog napadača iz Dinama",
       "link": "https://slobodnadalmacija.hr/sport/hajduk/dobar-posao-hajduk-dovodi-ubojitog-napadaca-iz-dinama-1598104",
@@ -164,24 +182,6 @@
       "publishedAt": "2026-12-26T10:15:51.000Z",
       "summary": "Predsjednik Hrvatskog nogometnog saveza Marijan Kustić gostovao je u HRT-ovim Sportskim minutama, gdje je govorio o stanju hrvatskog nogometa, infrastrukturnim…",
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/26/32141500.jpg"
-    },
-    {
-      "title": "Najdraži gol Frane Matošića: Hajduk se revanširao Britancima jedan dan nakon Božića",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/najdrazi-gol-frane-matosica-hajduk-se-revansirao-britancima-jedan-dan-nakon-bozica-1597502",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-25T20:18:00.000Z",
-      "summary": "Dan poslije Božića, 26. prosinca 1944. godine odigrao se poseban nogometni susret na Starom placu. Hajduk je ugostio u revanš utakmici momčad Britanske armije, HŠK…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/25/16870194.jpg"
-    },
-    {
-      "title": "Ovakav cirkus ne zaslužuju ni Hajduk ni Livaja! Dosta više, ako ne možete više zajedno, barem se raziđite u miru",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/ovakav-cirkus-ne-zasluzuju-ni-hajduk-ni-livaja-dosta-vise-ako-ne-mozete-vise-zajedno-barem-se-razidite-u-miru-1597457",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-25T12:43:00.000Z",
-      "summary": "Sapunica oko statusa Marka Livaje u Hajduku koja već predugo puni medijski prostor dobila je nove nastavke. Rekli bismo epizode, ali bilo ih je istog dana dovoljno za…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/23/32373227.jpg"
     }
   ],
   "nextMatch": {
@@ -1020,8 +1020,8 @@
       "name": "Slobodna Dalmacija",
       "home": "https://www.slobodnadalmacija.hr",
       "ok": true,
-      "count": 5,
-      "note": "5 od 50 članaka spominje Hajduk"
+      "count": 6,
+      "note": "6 od 50 članaka spominje Hajduk"
     },
     {
       "name": "hajduk.hr/raspored",
