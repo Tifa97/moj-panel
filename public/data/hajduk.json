@@ -1,8 +1,17 @@
 {
-  "generatedAt": "2026-12-31T02:16:23.048Z",
+  "generatedAt": "2026-12-31T09:44:36.891Z",
   "live": false,
   "club": "HNK Hajduk Split",
   "news": [
+    {
+      "title": "Tko je dinamovac koji dolazi u Hajduk? ‘Fascinira me, veliki je talent, ali ništa još nije sigurno...‘",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/tko-je-dinamovac-koji-dolazi-u-hajduk-fascinira-me-veliki-je-talent-ali-nista-jos-nije-sigurno-1598295",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-31T07:50:00.000Z",
+      "summary": "Osvanula je vijest da je Hajduk iznova, nakon otprilike pola godine, \"zagrabio\" u Dinamovo dvorište. Naime, mladi napadač Plavih, Marin Nekić (16), nije dogovorio…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/31/32749730.jpg"
+    },
     {
       "title": "Hajdukologija: Prava je istina da Bajdo živi vječno u srcima hajdukovaca i ljubitelja baluna, za sva vremena",
       "link": "https://slobodnadalmacija.hr/sport/hajduk/hajdukologija-prava-je-istina-da-bajdo-zivi-vjecno-u-srcima-hajdukovaca-i-ljubitelja-baluna-za-sva-vremena-1598278",
@@ -173,15 +182,6 @@
       "publishedAt": "2026-12-27T11:21:00.000Z",
       "summary": "Dominik Prpić karijeru nastavlja u španjolskom Levanteu. Stigla je službena potvrda, bivši hajdukovac ide na posudbu do kraja sezone, a Porto je objavio financijske…",
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/27/33068722.jpg"
-    },
-    {
-      "title": "Bivši hajdukovac oprostio se od suigrača: ‘Počivaj u miru, brate moj‘",
-      "link": "https://slobodnadalmacija.hr/sport/strani-nogomet/bivsi-hajdukovac-oprostio-se-od-suigraca-pocivaj-u-miru-brate-moj-1597684",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-27T09:28:00.000Z",
-      "summary": "Nigerijski nogometaš Godfrey Bitok Stephen preminuo je u 27. godini nakon što se srušio tijekom treninga u rodnom Josu. Unatoč brzoj reakciji suigrača i prijevozu u…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/27/33068483.jpg"
     }
   ],
   "nextMatch": {
@@ -1020,8 +1020,8 @@
       "name": "Slobodna Dalmacija",
       "home": "https://www.slobodnadalmacija.hr",
       "ok": true,
-      "count": 3,
-      "note": "3 od 50 članaka spominje Hajduk"
+      "count": 4,
+      "note": "4 od 50 članaka spominje Hajduk"
     },
     {
       "name": "hajduk.hr/raspored",
