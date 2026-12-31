@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T21:36:59.293Z",
+  "generatedAt": "2026-12-31T02:16:23.048Z",
   "live": false,
   "city": "Dubrovnik",
   "items": [
@@ -10,6 +10,15 @@
       "sourceHome": "https://dulist.hr",
       "publishedAt": "2026-12-30T21:22:40.000Z",
       "summary": "Dok će se Dubrovčani i ostatak Hrvatske u četvrtak, 31. prosinca, tek pripremati za novogodišnju noć, na drugom kraju svijeta već će se nazdravljati dolasku 2027. godine. Zbog različitih…",
+      "image": ""
+    },
+    {
+      "title": "Porezna uprava poziva: Iskoristite posljednje dane godine i provjerite svoje podatke u Središnjem registru stanovništva",
+      "link": "https://www.dubrovniknet.hr/porezna-uprava-poziva-iskoristite-posljednje-dane-godine-i-provjerite-svoje-podatke-u-sredisnjem-registru-stanovnistva/",
+      "source": "DubrovnikNet",
+      "sourceHome": "https://www.dubrovniknet.hr",
+      "publishedAt": "2026-12-30T21:02:47.000Z",
+      "summary": "Od 1. siječnja 2027. godine socijalna prava građana, poput doplatka za djecu, dopunskog zdravstvenog osiguranja na teret proračuna, stipendija i socijalnih naknada, ostvarivat će se na…",
       "image": ""
     },
     {
@@ -139,15 +148,6 @@
       "image": "https://www.dubrovniknet.hr/wp-content/uploads/2026/12/1000036965-1536x1024.jpg"
     },
     {
-      "title": "Porezna uprava poziva građane: Provjerite svoje podatke u Središnjem registru stanovništva!",
-      "link": "https://dulist.hr/porezna-uprava-poziva-gradane-provjerite-svoje-podatke-u-sredisnjem-registru-stanovnistva/1066555/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2026-12-30T15:16:22.000Z",
-      "summary": "Više od 540 tisuća građana dosad je posjetilo Središnji registar stanovništva (SRS), čime je Porezna uprava ostvarila prvi cilj informiranja javnosti o važnosti provjere podataka. Riječ je…",
-      "image": ""
-    },
-    {
       "title": "ULAZNICE USKORO U PRODAJI Violinistička zvijezda Ray Chen stiže na Dubrovačke ljetne igre",
       "link": "https://dulist.hr/ulaznice-uskoro-u-prodaji-violinisticka-zvijezda-ray-chen-stize-na-dubrovacke-ljetne-igre/1066598/",
       "source": "DuList",
@@ -221,76 +221,6 @@
     }
   ],
   "events": [
-    {
-      "title": "Vilina špilja iznad izvora Omble – svetište, stanište i mjesto pokopavanja",
-      "url": "https://experiencedubrovnik.com/dogadanja/9503-vilina-spilja-iznad-izvora-omble-svetiste-staniste-i-mjesto-pokopavanja-20261230-bA9Y",
-      "start": "2026-12-30T09:00:00+01:00",
-      "end": "2026-12-30T16:00:00+01:00",
-      "category": "Izložbe",
-      "venue": "Knežev dvor",
-      "free": false,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Izložbe, Knežev dvor, 30.12. u 09:00."
-    },
-    {
-      "title": "NEVENKA ĐORĐEVIĆ-TOMAŠEVIĆ (1899. - 1975.): DONIRANE SLIKE",
-      "url": "https://experiencedubrovnik.com/dogadanja/10059-nevenka-dordevic-tomasevic-1899-1975-donirane-slike-20261230-LRQ6",
-      "start": "2026-12-30T09:00:00+01:00",
-      "end": "2026-12-30T20:00:00+01:00",
-      "category": "Izložbe",
-      "venue": "Galerija Dulčić Masle Pulitika",
-      "free": false,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Izložbe, Galerija Dulčić Masle Pulitika, 30.12. u 09:00."
-    },
-    {
-      "title": "ROMANA MILUTIN FABRIS: RETROSPEKTIVNA IZLOŽBA",
-      "url": "https://experiencedubrovnik.com/dogadanja/10375-romana-milutin-fabris-retrospektivna-izlozba-20261230-C2W0",
-      "start": "2026-12-30T09:00:00+01:00",
-      "end": "2026-12-30T20:00:00+01:00",
-      "category": "Izložbe",
-      "venue": "Umjetnička galerija Dubrovnik",
-      "free": false,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Izložbe, Umjetnička galerija Dubrovnik, 30.12. u 09:00."
-    },
-    {
-      "title": "Jelena Rozga",
-      "url": "https://experiencedubrovnik.com/dogadanja/8407-jelena-rozga",
-      "start": "2026-12-30T20:00:00+01:00",
-      "end": "2026-12-30",
-      "category": "Koncerti",
-      "venue": "Stradun",
-      "free": false,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Koncerti, Stradun, 30.12. u 20:00."
-    },
-    {
-      "title": "SAŠA MATIĆ 30.12.2026. @ CULTURE CLUB REVELIN",
-      "url": "https://experiencedubrovnik.com/dogadanja/8515-sasa-matic-30122026-at-culture-club-revelin",
-      "start": "2026-12-30T22:30:00+01:00",
-      "end": "2026-12-30T05:30:00+01:00",
-      "category": "Koncerti",
-      "venue": "Culture Club Revelin",
-      "free": false,
-      "price": 20,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Koncerti, Culture Club Revelin, 30.12. u 22:30."
-    },
     {
       "title": "Advent u Gradu",
       "url": "https://experiencedubrovnik.com/dogadanja/8354-advent-u-gradu",
@@ -780,13 +710,83 @@
       "cancelled": false,
       "ongoing": false,
       "summary": "Izložbe, Umjetnička galerija Dubrovnik, 5.1. u 09:00."
+    },
+    {
+      "title": "Vilina špilja iznad izvora Omble – svetište, stanište i mjesto pokopavanja",
+      "url": "https://experiencedubrovnik.com/dogadanja/9508-vilina-spilja-iznad-izvora-omble-svetiste-staniste-i-mjesto-pokopavanja-20270106-WJvG",
+      "start": "2027-01-06T09:00:00+01:00",
+      "end": "2027-01-06T16:00:00+01:00",
+      "category": "Izložbe",
+      "venue": "Knežev dvor",
+      "free": false,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Izložbe, Knežev dvor, 6.1. u 09:00."
+    },
+    {
+      "title": "NEVENKA ĐORĐEVIĆ-TOMAŠEVIĆ (1899. - 1975.): DONIRANE SLIKE",
+      "url": "https://experiencedubrovnik.com/dogadanja/10064-nevenka-dordevic-tomasevic-1899-1975-donirane-slike-20270106-bD7e",
+      "start": "2027-01-06T09:00:00+01:00",
+      "end": "2027-01-06T20:00:00+01:00",
+      "category": "Izložbe",
+      "venue": "Galerija Dulčić Masle Pulitika",
+      "free": false,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Izložbe, Galerija Dulčić Masle Pulitika, 6.1. u 09:00."
+    },
+    {
+      "title": "ROMANA MILUTIN FABRIS: RETROSPEKTIVNA IZLOŽBA",
+      "url": "https://experiencedubrovnik.com/dogadanja/10380-romana-milutin-fabris-retrospektivna-izlozba-20270106-jisV",
+      "start": "2027-01-06T09:00:00+01:00",
+      "end": "2027-01-06T20:00:00+01:00",
+      "category": "Izložbe",
+      "venue": "Umjetnička galerija Dubrovnik",
+      "free": false,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Izložbe, Umjetnička galerija Dubrovnik, 6.1. u 09:00."
+    },
+    {
+      "title": "Vilina špilja iznad izvora Omble – svetište, stanište i mjesto pokopavanja",
+      "url": "https://experiencedubrovnik.com/dogadanja/9509-vilina-spilja-iznad-izvora-omble-svetiste-staniste-i-mjesto-pokopavanja-20270107-eUAT",
+      "start": "2027-01-07T09:00:00+01:00",
+      "end": "2027-01-07T16:00:00+01:00",
+      "category": "Izložbe",
+      "venue": "Knežev dvor",
+      "free": false,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Izložbe, Knežev dvor, 7.1. u 09:00."
+    },
+    {
+      "title": "NEVENKA ĐORĐEVIĆ-TOMAŠEVIĆ (1899. - 1975.): DONIRANE SLIKE",
+      "url": "https://experiencedubrovnik.com/dogadanja/10065-nevenka-dordevic-tomasevic-1899-1975-donirane-slike-20270107-zPWW",
+      "start": "2027-01-07T09:00:00+01:00",
+      "end": "2027-01-07T20:00:00+01:00",
+      "category": "Izložbe",
+      "venue": "Galerija Dulčić Masle Pulitika",
+      "free": false,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Izložbe, Galerija Dulčić Masle Pulitika, 7.1. u 09:00."
     }
   ],
   "counts": {
     "total": 24,
-    "today": 24,
+    "today": 0,
     "events": 40,
-    "eventsToday": 12
+    "eventsToday": 21
   },
   "sources": [
     {
@@ -806,7 +806,7 @@
       "home": "https://dubrovnikdanas.com/kalendar-dogadanja-dubrovnik/",
       "ok": true,
       "count": 40,
-      "note": "62 u kalendaru, 40 od danas nadalje"
+      "note": "60 u kalendaru, 40 od danas nadalje"
     }
   ]
 }
