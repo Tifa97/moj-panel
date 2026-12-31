@@ -1,8 +1,26 @@
 {
-  "generatedAt": "2026-12-31T17:44:33.866Z",
+  "generatedAt": "2026-12-31T23:15:24.871Z",
   "live": false,
   "club": "HNK Hajduk Split",
   "news": [
+    {
+      "title": "Bio je zlatna rezerva ‘zlatne generacije‘ Hajduka: borac bez mane i straha, u momčadi je bio trenerima omiljen",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/bio-je-zlatna-rezerva-zlatne-generacije-hajduka-borac-bez-mane-i-straha-u-momcadi-je-bio-trenerima-omiljen-1598408",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-31T22:38:49.000Z",
+      "summary": "Nova godina je za hajdukologiju – tužan dan. Prije tri već godine prvi prvoga napustio nas je Kalimero. Mario Boljat, zlatna rezerva „zlatne generacije” Hajduka…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/31/32935555.jpg"
+    },
+    {
+      "title": "Dobre vijesti za nekadašnjeg stopera Hajduka, novi ga trener čeka s nestrpljenjem: ‘Jako smo ga željeli, bit će spreman‘",
+      "link": "https://slobodnadalmacija.hr/sport/strani-nogomet/dobre-vijesti-za-nekadasnjeg-stopera-hajduka-novi-ga-trener-ceka-s-nestrpljenjem-jako-smo-ga-zeljeli-bit-ce-spreman-1598386",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2026-12-31T18:15:00.000Z",
+      "summary": "Hrvatski nogometni branič Dominik Prpić (22) mogao bi već u subotu zaigrati za Levante u gradskom derbiju protiv Valencije, bude li na vrijeme dovršena administrativna…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/31/32756242.jpg"
+    },
     {
       "title": "Bivši hajdukovac dobio je otkaz, a na današnji dan slavili su ga kao ‘dar pod borom‘, a onda je pukla ljubav na Poljudu",
       "link": "https://slobodnadalmacija.hr/sport/hajduk/bivsi-hajdukovac-dobio-je-otkaz-a-na-danasnji-dan-slavili-su-ga-kao-dar-pod-borom-a-onda-je-pukla-ljubav-na-poljudu-1598345",
@@ -164,24 +182,6 @@
       "publishedAt": "2026-12-28T08:01:00.000Z",
       "summary": "Goran Tomić, trener Al Khaldiye, u razgovoru za Sportske novosti govorio je o životu i radu u Bahreinu. Naravno, prati događanja u HNL-u, smatra da Hajduk teško može u…",
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/28/29949599.jpg"
-    },
-    {
-      "title": "Žele Hajdukova talenta. Nije Hrgović jedini, postoji ozbiljan interes iz inozemstva za jednog mladića Bijelih",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/zele-hajdukova-talenta-nije-hrgovic-jedini-postoji-ozbiljan-interes-iz-inozemstva-za-jednog-mladica-bijelih-1597755",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-27T18:05:42.000Z",
-      "summary": "Mnogo toga zanimljivog javnosti i navijačkom puku izrekao je sportski direktor Hajduka Robert Graf u intervjuu za klupsku televiziju prije pet dana. Između ostalog…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/27/29381490.jpg"
-    },
-    {
-      "title": "Graf je najavio na zimu dva nova lica u Hajdukovoj svlačionici, ovo je plan koji je otkrio za budućnost",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/graf-je-najavio-na-zimu-dva-nova-lica-u-hajdukovoj-svlacionici-ovo-je-plan-koji-je-otkrio-za-buducnost-1597729",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-27T14:01:00.000Z",
-      "summary": "Kraj polusezone, intenzivne polusezone, bio je prilika da se na nju osvrne i Hajdukov sportski direktor Robert Graf te odgovori na neka od važnijih pitanja. Među njima…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/22/32369986.jpg"
     }
   ],
   "nextMatch": {
@@ -1020,8 +1020,8 @@
       "name": "Slobodna Dalmacija",
       "home": "https://www.slobodnadalmacija.hr",
       "ok": true,
-      "count": 1,
-      "note": "1 od 50 članaka spominje Hajduk"
+      "count": 2,
+      "note": "2 od 50 članaka spominje Hajduk"
     },
     {
       "name": "hajduk.hr/raspored",
