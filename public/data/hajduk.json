@@ -1,8 +1,26 @@
 {
-  "generatedAt": "2027-01-01T12:22:50.262Z",
+  "generatedAt": "2027-01-01T20:16:54.219Z",
   "live": false,
   "club": "HNK Hajduk Split",
   "news": [
+    {
+      "title": "Traje mrtva trka! Dinamo ima više članova od Hajduka, ali samo zbog jedne cake, brzo će Bijeli...",
+      "link": "https://slobodnadalmacija.hr/sport/hajduk/traje-mrtva-trka-dinamo-ima-vise-clanova-od-hajduka-ali-samo-zbog-jedne-cake-brzo-ce-bijeli-1598491",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2027-01-01T15:02:43.000Z",
+      "summary": "Hajduk je u prvom danu nove godine već probio broj od 20.000 članova. U trenutku pisanja ovog teksta točan broj prema klupskoj stranici iznosio je 20.239. Dinamo također…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2027/01/01/33015538.jpg"
+    },
+    {
+      "title": "Svaki Dinamov bod košta 321.000 eura, Hajdukov puno, puno manje... Analizirali smo kako naši klubovi troše novac",
+      "link": "https://slobodnadalmacija.hr/sport/domaci-nogomet/svaki-dinamov-bod-kosta-321-000-eura-hajdukov-puno-puno-manje-analizirali-smo-kako-nasi-klubovi-trose-novac-1598484",
+      "source": "Slobodna Dalmacija",
+      "official": false,
+      "publishedAt": "2027-01-01T13:38:20.000Z",
+      "summary": "Gotovo 850 milijuna eura! Toliko su u proteklih šest godina iznosili budžeti Dinama, Hajduka, Rijeke i Osijeka. Preciznije, 846 milijuna eura, od čega je više od 285…",
+      "image": "https://static.slobodnadalmacija.hr/images/slike/2027/01/01/32644000.jpg"
+    },
     {
       "title": "Livaja od danas i službeno može pregovarati s drugim klubovima: čeka se rasplet zamršene situacije...",
       "link": "https://slobodnadalmacija.hr/sport/hajduk/livaja-od-danas-i-sluzbeno-moze-pregovarati-s-drugim-klubovima-ceka-se-rasplet-zamrsene-situacije-1598461",
@@ -164,24 +182,6 @@
       "publishedAt": "2026-12-29T13:51:22.000Z",
       "summary": "Portal Maghrebfoot365 objavio je vrlo zanimljivu vijest. Prema njihovim informacijama, u utrku za Mounsefa Bakrara uključio se Hajduk. Bijeli su, piše ovaj portal…",
       "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/29/30704034.jpg"
-    },
-    {
-      "title": "Hajdukovci sljedeći tjedan kreću s pripremama, navijači iščekuju što će biti s Livajom",
-      "link": "https://slobodnadalmacija.hr/sport/hajduk/hajdukovci-sljedeci-tjedan-krecu-s-pripremama-a-navijaci-iscekuju-sto-ce-biti-s-livajom-1598003",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-29T09:16:00.000Z",
-      "summary": "Nogometaši Hajduka još su ovaj tjedan na odmoru, a od ponedjeljka 4. siječnja kreću sa zimskim pripremama uoči nastavka HNL sezone. Nakon drastičnog pada u prosincu…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/28/33031389.jpg"
-    },
-    {
-      "title": "Žele Krovinovića već ove zime, za bivšeg hajdukovca spremni su platiti lijepi iznos",
-      "link": "https://slobodnadalmacija.hr/sport/strani-nogomet/zele-krovinovica-vec-ove-zime-za-bivseg-hajdukovca-spremni-su-platiti-lijepi-iznos-1597981",
-      "source": "Slobodna Dalmacija",
-      "official": false,
-      "publishedAt": "2026-12-29T07:11:00.000Z",
-      "summary": "Filip Krovinović krajem srpnja sporazumno je raskinuo ugovor s Hajdukom nakon pet sezona provedenih na Poljudu. Odlazak bio je dio klupskog plana rasterećenja proračuna…",
-      "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/29/32961164.jpg"
     }
   ],
   "nextMatch": {
@@ -1020,8 +1020,8 @@
       "name": "Slobodna Dalmacija",
       "home": "https://www.slobodnadalmacija.hr",
       "ok": true,
-      "count": 3,
-      "note": "3 od 50 članaka spominje Hajduk"
+      "count": 2,
+      "note": "2 od 50 članaka spominje Hajduk"
     },
     {
       "name": "hajduk.hr/raspored",
