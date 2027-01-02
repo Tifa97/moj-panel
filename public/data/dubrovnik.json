@@ -1,8 +1,35 @@
 {
-  "generatedAt": "2027-01-01T20:16:54.219Z",
+  "generatedAt": "2027-01-02T01:28:02.643Z",
   "live": false,
   "city": "Dubrovnik",
   "items": [
+    {
+      "title": "Od danas nova pravila za taksiste u Hrvatskoj: Propisane maksimalne cijene vožnje, evo koliko ćete najviše platiti",
+      "link": "https://dulist.hr/od-danas-nova-pravila-za-taksiste-u-hrvatskoj-propisane-maksimalne-cijene-voznje-evo-koliko-cete-najvise-platiti/1067083/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2027-01-01T21:14:00.000Z",
+      "summary": "Vožnje taksijem u Hrvatskoj od 1. siječnja podliježu novim cjenovnim ograničenjima. Taksisti više neće moći samostalno određivati cijene bez propisane gornje granice, a nova pravila odnose…",
+      "image": ""
+    },
+    {
+      "title": "Mate Uzinić osvojio drugo mjesto u izboru za pozitivnu osobu 2026. godine",
+      "link": "https://dulist.hr/mate-uzinic-osvojio-drugo-mjesto-u-izboru-za-pozitivnu-osobu-2026-godine/1067081/",
+      "source": "DuList",
+      "sourceHome": "https://dulist.hr",
+      "publishedAt": "2027-01-01T20:19:00.000Z",
+      "summary": "Riječki nadbiskup, a bivši dubrovački biskup, Mate Uzinić osvojio je drugo mjesto u prvom Indexovu izboru za pozitivnu osobu godine. U izboru čitatelja, u kojem je pristiglo ukupno 19.769…",
+      "image": ""
+    },
+    {
+      "title": "Dražen Zečić privukao na Stradun brojnu publiku koja je pjevala njegove hitove",
+      "link": "https://www.dubrovniknet.hr/drazen-zecic-privukao-na-stradun-brojnu-publiku/",
+      "source": "DubrovnikNet",
+      "sourceHome": "https://www.dubrovniknet.hr",
+      "publishedAt": "2027-01-01T20:17:38.000Z",
+      "summary": "Hitovi Dražena Zečića privukli su u Grad brojnu publiku koja je s popularnim pjevačem pjevala i plesala. Za bogati zabavni program koji je organiziran proteklih dana vlada veliki interes…",
+      "image": "https://www.dubrovniknet.hr/wp-content/uploads/2027/01/IMG-20270101-WA0048-768x1024-1.jpg"
+    },
     {
       "title": "EURO DANAS SLAVI 25. ROĐENDAN Pripremaju se nove novčanice, a stiže i digitalna verzija zajedničke valute",
       "link": "https://dulist.hr/euro-danas-slavi-25-rodendan-pripremaju-se-nove-novcanice-a-stize-i-digitalna-verzija-zajednicke-valute/1067085/",
@@ -191,64 +218,9 @@
       "publishedAt": "2027-01-01T08:21:53.000Z",
       "summary": "Dubrovačko-neretvanski župan Blaž Pezo uputio je novogodišnju čestitku svim stanovnicima Dubrovačko-neretvanske županije: Drage sugrađanke i sugrađani, na pragu nove 2027. godine upućujem…",
       "image": ""
-    },
-    {
-      "title": "DESET TISUĆA LJUDI, NIJEDAN IZGRED Dubrovnik mirno uplovio u 2027.",
-      "link": "https://dulist.hr/deset-tisuca-ljudi-nijedan-izgred-dubrovnik-mirno-uplovio-u-2027/1066969/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2027-01-01T08:08:28.000Z",
-      "summary": "Unatoč tome što je gotovo deset tisuća ljudi Novu godinu dočekalo na Stradunu, novogodišnja noć u Dubrovniku protekla je mirno i bez izgreda, potvrdili su nam jutros iz…",
-      "image": ""
-    },
-    {
-      "title": "10 tisuća ljudi nazdravljalo i čestitalo Novu godinu na Stradunu, u najljepšem Gradu na svijetu",
-      "link": "https://www.dubrovniknet.hr/10-tisuca-ljudi-nazdravljalo-i-cestitalo-novu-godinu-na-stradunu-u-najljepsem-gradu-na-svijetu/",
-      "source": "DubrovnikNet",
-      "sourceHome": "https://www.dubrovniknet.hr",
-      "publishedAt": "2027-01-01T06:59:09.000Z",
-      "summary": "Gotovo 10 tisuća ljudi iz Dubrovnika, svih krajeva Hrvatske i regije ispunilo je Stradun kako bi zajedno, u jedinstvenom ambijentu Grada Dubrovnika, proslavili dolazak Nove 2027. godine u…",
-      "image": "https://www.dubrovniknet.hr/wp-content/uploads/2027/01/losa-i-stradun-1024x683.png"
-    },
-    {
-      "title": "HAC upozorava: U nedjelju pojačan promet, zahlađenje i snijeg – ne krećite na put bez zimske opreme!",
-      "link": "https://dulist.hr/hac-upozorava-u-nedjelju-pojacan-promet-zahladenje-i-snijeg-ne-krecite-na-put-bez-zimske-opreme/1066803/",
-      "source": "DuList",
-      "sourceHome": "https://dulist.hr",
-      "publishedAt": "2027-01-01T06:52:00.000Z",
-      "summary": "Tijekom nedjelje, 3. siječnja 2027. godine, na autocestama se očekuje pojačan promet i povećan priljev vozila zbog povratka građana i stranih turista s blagdanskih putovanja, priopćile su…",
-      "image": ""
     }
   ],
   "events": [
-    {
-      "title": "Novogodišnji koncert uz kamenice i pjenušac",
-      "url": "https://experiencedubrovnik.com/dogadanja/9007-novogodisnji-koncert-uz-kamenice-i-pjenusac",
-      "start": "2027-01-01T12:00:00+01:00",
-      "end": "2027-01-01",
-      "category": "Koncerti",
-      "venue": "Stradun",
-      "free": false,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Koncerti, Stradun, 1.1. u 12:00."
-    },
-    {
-      "title": "Dražen Zečić",
-      "url": "https://experiencedubrovnik.com/dogadanja/8410-drazen-zecic",
-      "start": "2027-01-01T20:00:00+01:00",
-      "end": "2027-01-01",
-      "category": "Koncerti",
-      "venue": "Stradun",
-      "free": false,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": false,
-      "summary": "Koncerti, Stradun, 1.1. u 20:00."
-    },
     {
       "title": "Advent u Gradu",
       "url": "https://experiencedubrovnik.com/dogadanja/8354-advent-u-gradu",
@@ -332,48 +304,6 @@
       "cancelled": false,
       "ongoing": true,
       "summary": "Izložbe, Dom Marina Držića, 10.12. u 19:00."
-    },
-    {
-      "title": "DISCO FEVER - Doček Nove godine u Dubrovačkim Vrtovima Sunca",
-      "url": "https://experiencedubrovnik.com/dogadanja/8650-disco-fever-docek-nove-godine-u-dubrovackim-vrtovima-sunca",
-      "start": "2026-12-31T19:15:00+01:00",
-      "end": "2027-01-01",
-      "category": "Ostala događanja",
-      "venue": "Orašac",
-      "free": false,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": true,
-      "summary": "Ostala događanja, Orašac, 31.12. u 19:15."
-    },
-    {
-      "title": "Doček 2027. u Love Baru",
-      "url": "https://experiencedubrovnik.com/dogadanja/9575-docek-2027-u-love-baru",
-      "start": "2026-12-31T21:00:00+01:00",
-      "end": "2026-12-31T04:00:00+01:00",
-      "category": "Ostala događanja",
-      "venue": "Love Bar",
-      "free": false,
-      "price": 60,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": true,
-      "summary": "Ostala događanja, Love Bar, 31.12. u 21:00."
-    },
-    {
-      "title": "GATE 2027 @ LAZARETI",
-      "url": "https://experiencedubrovnik.com/dogadanja/10436-gate-2027-at-lazareti",
-      "start": "2026-12-31T23:00:00+01:00",
-      "end": "2026-12-31T05:00:00+01:00",
-      "category": "Ostala događanja",
-      "venue": "Club Lazareti",
-      "free": false,
-      "price": null,
-      "currency": "EUR",
-      "cancelled": false,
-      "ongoing": true,
-      "summary": "Ostala događanja, Club Lazareti, 31.12. u 23:00."
     },
     {
       "title": "Vilina špilja iznad izvora Omble – svetište, stanište i mjesto pokopavanja",
@@ -780,11 +710,81 @@
       "cancelled": false,
       "ongoing": false,
       "summary": "Izložbe, Knežev dvor, 12.1. u 09:00."
+    },
+    {
+      "title": "NEVENKA ĐORĐEVIĆ-TOMAŠEVIĆ (1899. - 1975.): DONIRANE SLIKE",
+      "url": "https://experiencedubrovnik.com/dogadanja/10069-nevenka-dordevic-tomasevic-1899-1975-donirane-slike-20270112-S73R",
+      "start": "2027-01-12T09:00:00+01:00",
+      "end": "2027-01-12T20:00:00+01:00",
+      "category": "Izložbe",
+      "venue": "Galerija Dulčić Masle Pulitika",
+      "free": false,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Izložbe, Galerija Dulčić Masle Pulitika, 12.1. u 09:00."
+    },
+    {
+      "title": "ROMANA MILUTIN FABRIS: RETROSPEKTIVNA IZLOŽBA",
+      "url": "https://experiencedubrovnik.com/dogadanja/10385-romana-milutin-fabris-retrospektivna-izlozba-20270112-Qz9d",
+      "start": "2027-01-12T09:00:00+01:00",
+      "end": "2027-01-12T20:00:00+01:00",
+      "category": "Izložbe",
+      "venue": "Umjetnička galerija Dubrovnik",
+      "free": false,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Izložbe, Umjetnička galerija Dubrovnik, 12.1. u 09:00."
+    },
+    {
+      "title": "Vilina špilja iznad izvora Omble – svetište, stanište i mjesto pokopavanja",
+      "url": "https://experiencedubrovnik.com/dogadanja/9514-vilina-spilja-iznad-izvora-omble-svetiste-staniste-i-mjesto-pokopavanja-20270113-Qd1L",
+      "start": "2027-01-13T09:00:00+01:00",
+      "end": "2027-01-13T16:00:00+01:00",
+      "category": "Izložbe",
+      "venue": "Knežev dvor",
+      "free": false,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Izložbe, Knežev dvor, 13.1. u 09:00."
+    },
+    {
+      "title": "NEVENKA ĐORĐEVIĆ-TOMAŠEVIĆ (1899. - 1975.): DONIRANE SLIKE",
+      "url": "https://experiencedubrovnik.com/dogadanja/10070-nevenka-dordevic-tomasevic-1899-1975-donirane-slike-20270113-NpVH",
+      "start": "2027-01-13T09:00:00+01:00",
+      "end": "2027-01-13T20:00:00+01:00",
+      "category": "Izložbe",
+      "venue": "Galerija Dulčić Masle Pulitika",
+      "free": false,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Izložbe, Galerija Dulčić Masle Pulitika, 13.1. u 09:00."
+    },
+    {
+      "title": "ROMANA MILUTIN FABRIS: RETROSPEKTIVNA IZLOŽBA",
+      "url": "https://experiencedubrovnik.com/dogadanja/10386-romana-milutin-fabris-retrospektivna-izlozba-20270113-Tzxy",
+      "start": "2027-01-13T09:00:00+01:00",
+      "end": "2027-01-13T20:00:00+01:00",
+      "category": "Izložbe",
+      "venue": "Umjetnička galerija Dubrovnik",
+      "free": false,
+      "price": null,
+      "currency": "EUR",
+      "cancelled": false,
+      "ongoing": false,
+      "summary": "Izložbe, Umjetnička galerija Dubrovnik, 13.1. u 09:00."
     }
   ],
   "counts": {
     "total": 24,
-    "today": 24,
+    "today": 0,
     "events": 40,
     "eventsToday": 11
   },
@@ -806,7 +806,7 @@
       "home": "https://dubrovnikdanas.com/kalendar-dogadanja-dubrovnik/",
       "ok": true,
       "count": 40,
-      "note": "51 u kalendaru, 40 od danas nadalje"
+      "note": "50 u kalendaru, 40 od danas nadalje"
     }
   ]
 }
